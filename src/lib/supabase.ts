@@ -1,7 +1,10 @@
 import {createClient, type SupabaseClient} from '@supabase/supabase-js';
 
-const rawUrl = String(import.meta.env.VITE_SUPABASE_URL ?? '').trim();
-const rawAnonKey = String(import.meta.env.VITE_SUPABASE_ANON_KEY ?? '').trim();
+const fallbackUrl = 'https://niaglpgjxvptwhltrqsi.supabase.co';
+const fallbackAnonKey = 'sb_publishable_NH8a27xTMugij3aFl5Gvzg_C02lJs-E';
+
+const rawUrl = String(import.meta.env.VITE_SUPABASE_URL || fallbackUrl).trim();
+const rawAnonKey = String(import.meta.env.VITE_SUPABASE_ANON_KEY || fallbackAnonKey).trim();
 
 function isValidSupabaseUrl(value: string): boolean {
   if (!value) {
