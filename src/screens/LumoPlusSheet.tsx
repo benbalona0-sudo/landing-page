@@ -3,11 +3,12 @@ import {APP_CONFIG, formatFcfa, type PlanConfig} from '../config/appConfig';
 import {
   buildPaywallWording,
   countLearnedGeneralWords,
+  getFieldPreviewTerms,
   getFieldWordsCount,
-  getFreeVsPlusComparison,
   getLowestDailyPriceFcfa,
   getPendingPayment,
   getPlanDailyPriceFcfa,
+  getPlanSavingsPercent,
 } from '../config/paywall';
 import {
   buildTrialRecapLine,
@@ -48,6 +49,7 @@ import {
 import {trackEvent} from '../services/funnelService';
 import {
   AlertCircleIcon,
+  ArrowLeftIcon,
   BottomSheet,
   Card,
   CheckCircleIcon,
@@ -55,13 +57,12 @@ import {
   Chip,
   ClockIcon,
   DownloadIcon,
+  LockIcon,
   MessageIcon,
   PrimaryButton,
   ProgressBar,
   RefreshIcon,
   SecondaryButton,
-  SelectableCard,
-  SparklesIcon,
   TextButton,
   playSelectSound,
   playTapSound,
@@ -74,6 +75,8 @@ export interface LumoPlusSheetProps {
   onActivated?: () => void;
   trigger?: 'locked_module' | 'lesson_result' | 'trial_ended' | 'account';
 }
+
+type PaywallStep = 'plan' | 'checkout';
 
 export function LumoPlusSheet({
   open,
@@ -126,6 +129,7 @@ export function LumoPlusSheet({
 
   const generalWordsLearned = countLearnedGeneralWords(srs.items);
   const fieldWordsAvailable = getFieldWordsCount(profile.track);
+  const previewTerms = getFieldPreviewTerms(profile.track, 5);
   const lowestDailyPriceFcfa = getLowestDailyPriceFcfa(APP_CONFIG.plans);
 
   const wording = buildPaywallWording({
@@ -135,15 +139,51 @@ export function LumoPlusSheet({
     trackId: profile.track,
     trialEnded: isTrialEnded,
   });
-  const comparison = getFreeVsPlusComparison({
-    fieldWordsAvailable,
-    dailyPriceFcfa: lowestDailyPriceFcfa,
-  });
 
+  const comparisonRows: Array<{
+    feature: string;
+    free: string;
+    plus: string;
+    freeIncluded: boolean;
+  }> = [
+    {
+      feature: `${APP_CONFIG.freeLimits.generalModulesCount} modules d’anglais général`,
+      free: 'Inclus',
+      plus: 'Inclus',
+      freeIncluded: true,
+    },
+    {
+      feature: `Modules de ta filière (${fieldWordsAvailable} mots)`,
+      free: '1 mot',
+      plus: 'Tout',
+      freeIncluded: false,
+    },
+    {
+      feature: 'QCM, traduction et phrases',
+      free: 'Général',
+      plus: 'Complet',
+      freeIncluded: false,
+    },
+    {
+      feature: '« Tes points faibles »',
+      free: 'Bloqué',
+      plus: 'Inclus',
+      freeIncluded: false,
+    },
+    {
+      feature: 'Révision hors ligne',
+      free: 'Général',
+      plus: 'Complet',
+      freeIncluded: false,
+    },
+  ];
+
+  const [step, setStep] = useState<PaywallStep>('plan');
   const [selectedPlanId, setSelectedPlanId] = useState<PlanConfig['id']>('mensuel');
   const [operateur, setOperateur] = useState<string>(APP_CONFIG.payment.operators[0]);
   const [telephonePayeur, setTelephonePayeur] = useState('');
   const [referenceTx, setReferenceTx] = useState('');
+  const [copiedNumber, setCopiedNumber] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [checking, setChecking] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -156,6 +196,22 @@ export function LumoPlusSheet({
     sizeBytes: number;
     rowCount: number;
   } | null>(null);
+  const scrollContainerRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!open) {
+      setStep('plan');
+      setCopiedNumber(false);
+      setErrorMessage(null);
+      setSuccessMessage(null);
+    }
+  }, [open]);
+
+  useEffect(() => {
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTop = 0;
+    }
+  }, [step, open]);
 
   useEffect(() => {
     let active = true;
@@ -176,6 +232,18 @@ export function LumoPlusSheet({
 
   const selectedPlan =
     APP_CONFIG.plans.find((p) => p.id === selectedPlanId) ?? APP_CONFIG.plans[0];
+  const selectedPlanDaily = getPlanDailyPriceFcfa(selectedPlan);
+
+  const handleCopyNumber = async () => {
+    playTapSound();
+    try {
+      await navigator.clipboard.writeText(APP_CONFIG.payment.mobileMoneyNumber);
+      setCopiedNumber(true);
+      window.setTimeout(() => setCopiedNumber(false), 2500);
+    } catch {
+      setCopiedNumber(false);
+    }
+  };
 
   const handleDownloadPlusContent = async () => {
     playTapSound();
@@ -273,6 +341,7 @@ export function LumoPlusSheet({
       trackEvent('payment_request');
       setTelephonePayeur('');
       setReferenceTx('');
+      setStep('plan');
       setSuccessMessage(
         'En attente de vérification. Ton accès Lumo Plus sera activé dès confirmation de ton paiement.',
       );
@@ -282,23 +351,29 @@ export function LumoPlusSheet({
     }
   };
 
+  const sheetTitle = pendingPayment
+    ? 'En attente de vérification'
+    : step === 'checkout'
+      ? 'Paiement Mobile Money'
+      : isSubscribed
+        ? 'Lumo Plus est activé'
+        : wording.headline;
+
   return (
     <BottomSheet
       open={open}
-      title={
-        isSubscribed
-          ? 'Lumo Plus est activé'
-          : pendingPayment
-            ? 'En attente de vérification'
-            : wording.headline
-      }
+      title={sheetTitle}
+      className="sm:max-w-lg"
       onClose={() => {
         playTapSound();
         onClose();
       }}
     >
-      <div className="flex flex-col gap-gutter-lg max-h-[75vh] overflow-y-auto pr-gutter-xs">
-        {isSubscribed ? (
+      <div
+        ref={scrollContainerRef}
+        className="flex flex-col gap-gutter-lg max-h-[60vh] overflow-y-auto pr-gutter-xs"
+      >
+        {isSubscribed && step === 'plan' && (
           <div className="flex flex-col gap-gutter-md">
             <Card variant="success" className="flex flex-col gap-gutter-sm" role="status">
               <div className="flex items-center gap-gutter-sm">
@@ -338,11 +413,11 @@ export function LumoPlusSheet({
                 <h3 className="text-base font-bold text-on-card">
                   Contenu Lumo Plus hors ligne
                 </h3>
-                <Chip variant={plusDownloaded ? 'success' : 'default'}>
+                <span className="text-base font-semibold text-accent-text tabular-nums shrink-0">
                   {plusDownloadedMeta
                     ? formatDownloadSizeFr(plusDownloadedMeta.sizeBytes)
                     : `~${plusSizeLabel}`}
-                </Chip>
+                </span>
               </div>
               {plusDownloaded ? (
                 <p className="text-base text-dim-text leading-6">
@@ -394,52 +469,56 @@ export function LumoPlusSheet({
               )}
             </Card>
           </div>
-        ) : pendingPayment ? (
-          <Card variant="warning" className="flex flex-col gap-gutter-sm" role="status">
-            <div className="flex items-center gap-gutter-sm">
-              <ClockIcon className="w-5 h-5 text-warning shrink-0" />
-              <span className="text-lg font-bold text-on-card">
-                En attente de vérification
-              </span>
-            </div>
-            <p className="text-base text-on-card leading-6">
-              Demande {getPlanLabel(pendingPayment.plan)} ({formatFcfa(pendingPayment.montant)}) ·{' '}
-              {pendingPayment.operateur} · Réf. {pendingPayment.reference_transaction}.
-            </p>
-            <p className="text-base text-dim-text leading-6">
-              Aucun accès provisoire n’est activé avant confirmation.
-              {supportResponseTime
-                ? ` Délai habituel : ${supportResponseTime}.`
-                : ` Délai habituel : ${APP_CONFIG.payment.supportResponseTime}.`}
-            </p>
-            {whatsappUrl ? (
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-surface text-on-surface border border-border-interactive inline-flex items-center justify-center gap-gutter-sm text-base font-semibold text-center leading-5 transition-colors hover:border-accent-lime focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
-              >
-                <MessageIcon className="w-5 h-5 shrink-0" />
-                <span>Envoyer la preuve sur WhatsApp</span>
-              </a>
-            ) : (
-              <div className="flex flex-col gap-gutter-xs">
-                <SecondaryButton
-                  type="button"
-                  disabled
-                  icon={<MessageIcon className="w-5 h-5 shrink-0" />}
-                >
-                  Envoyer la preuve sur WhatsApp
-                </SecondaryButton>
-                <p className="text-sm text-dim-text leading-5">
-                  Numéro WhatsApp à configurer ({APP_CONFIG.payment.whatsappNumber}).
-                </p>
+        )}
+
+        {pendingPayment ? (
+          <div className="flex flex-col gap-gutter-md">
+            <Card variant="warning" className="flex flex-col gap-gutter-sm" role="status">
+              <div className="flex items-center gap-gutter-sm">
+                <ClockIcon className="w-5 h-5 text-warning shrink-0" />
+                <span className="text-lg font-bold text-on-card">
+                  En attente de vérification
+                </span>
               </div>
-            )}
-          </Card>
-        ) : (
+              <p className="text-base text-on-card leading-6">
+                Demande {getPlanLabel(pendingPayment.plan)} ({formatFcfa(pendingPayment.montant)}) ·{' '}
+                {pendingPayment.operateur} · Réf. {pendingPayment.reference_transaction}.
+              </p>
+              <p className="text-base text-dim-text leading-6">
+                Aucun accès provisoire n’est activé avant confirmation.
+                {supportResponseTime
+                  ? ` Délai habituel : ${supportResponseTime}.`
+                  : ` Délai habituel : ${APP_CONFIG.payment.supportResponseTime}.`}
+              </p>
+              {whatsappUrl ? (
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-surface text-on-surface border border-border-interactive inline-flex items-center justify-center gap-gutter-sm text-base font-semibold text-center leading-5 transition-colors hover:border-accent-lime focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
+                >
+                  <MessageIcon className="w-5 h-5 shrink-0" />
+                  <span>Envoyer la preuve sur WhatsApp</span>
+                </a>
+              ) : (
+                <div className="flex flex-col gap-gutter-xs">
+                  <SecondaryButton
+                    type="button"
+                    disabled
+                    icon={<MessageIcon className="w-5 h-5 shrink-0" />}
+                  >
+                    Envoyer la preuve sur WhatsApp
+                  </SecondaryButton>
+                  <p className="text-base text-dim-text leading-6">
+                    Numéro WhatsApp à configurer ({APP_CONFIG.payment.whatsappNumber}).
+                  </p>
+                </div>
+              )}
+            </Card>
+          </div>
+        ) : step === 'plan' ? (
           <>
-            {latestRejectedPayment && (() => {
+            {!isSubscribed && latestRejectedPayment && (() => {
               const statusDisplay = getPaymentStatusDisplay(latestRejectedPayment);
               return (
                 <Card variant="error" className="flex flex-col gap-gutter-xs" role="alert">
@@ -460,59 +539,331 @@ export function LumoPlusSheet({
                 </Card>
               );
             })()}
-            <Card variant="brand" className="flex flex-col gap-gutter-xs">
-              <Chip
-                variant="brand"
-                icon={<SparklesIcon className="w-4 h-4 text-accent-lime shrink-0" />}
-                className="self-start !px-0 !border-0 text-accent-lime"
+
+            {!isSubscribed && (
+              <>
+                <Card variant="brand" className="flex flex-col gap-gutter-sm">
+                  <span className="text-base font-semibold text-accent-lime">
+                    {endedTrial
+                      ? 'Essai gratuit terminé'
+                      : isTrialEnded
+                        ? 'Accès Plus expiré'
+                        : 'Débloque tout le vocabulaire de ta filière'}
+                  </span>
+                  {trialRecapLine && (
+                    <p className="text-base font-semibold text-on-brand-indigo leading-6 tabular-nums">
+                      {trialRecapLine}
+                    </p>
+                  )}
+                  <p className="text-lg font-bold text-on-brand-indigo leading-6 text-pretty">
+                    {wording.body}
+                  </p>
+                  {previewTerms.length > 0 && (
+                    <p className="text-base text-brand-muted leading-6">
+                      Exemples inclus : {previewTerms.join(' · ')}
+                    </p>
+                  )}
+                  <p className="text-base text-accent-lime font-semibold leading-6 tabular-nums">
+                    {wording.priceLine}
+                  </p>
+                </Card>
+
+                <section aria-label="Comparatif Gratuit et Lumo Plus" className="flex flex-col gap-gutter-xs">
+                  <div
+                    role="table"
+                    aria-label="Comparaison des fonctionnalités"
+                    className="w-full rounded-lg border border-border-interactive/40 bg-surface overflow-hidden"
+                  >
+                    <div
+                      role="row"
+                      className="grid grid-cols-[minmax(0,1fr)_auto_auto] gap-gutter-sm items-center px-gutter-md py-gutter-sm border-b border-border-interactive/40 bg-card"
+                    >
+                      <span role="columnheader" className="text-base font-semibold text-dim-text">
+                        Ce que tu obtiens
+                      </span>
+                      <span role="columnheader" className="text-base font-semibold text-dim-text text-right min-w-[68px]">
+                        Gratuit
+                      </span>
+                      <span role="columnheader" className="text-base font-bold text-accent-text text-right min-w-[68px]">
+                        Plus
+                      </span>
+                    </div>
+                    {comparisonRows.map((row, idx) => (
+                      <div
+                        key={row.feature}
+                        role="row"
+                        className={[
+                          'grid grid-cols-[minmax(0,1fr)_auto_auto] gap-gutter-sm items-center px-gutter-md py-gutter-sm',
+                          idx < comparisonRows.length - 1 ? 'border-b border-border-interactive/25' : '',
+                        ].join(' ')}
+                      >
+                        <span role="cell" className="text-base text-on-surface leading-5">
+                          {row.feature}
+                        </span>
+                        <span
+                          role="cell"
+                          className="inline-flex items-center justify-end gap-gutter-xs text-base text-dim-text min-w-[68px]"
+                        >
+                          {row.freeIncluded ? (
+                            <CheckIcon className="w-4 h-4 text-dim-text shrink-0" />
+                          ) : row.free === 'Bloqué' ? (
+                            <LockIcon className="w-4 h-4 text-dim-text shrink-0" />
+                          ) : null}
+                          <span>{row.free === 'Bloqué' ? 'Non' : row.free}</span>
+                        </span>
+                        <span
+                          role="cell"
+                          className="inline-flex items-center justify-end gap-gutter-xs text-base font-semibold text-success min-w-[68px]"
+                        >
+                          <CheckIcon className="w-4 h-4 text-success shrink-0" />
+                          <span>{row.plus}</span>
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              </>
+            )}
+
+            <div className="flex flex-col gap-gutter-sm">
+              <h3 className="text-base font-bold text-on-card">
+                {isSubscribed ? 'Prolonger mon abonnement' : 'Choisis ton offre'}
+              </h3>
+              <div
+                className="flex flex-col gap-gutter-sm"
+                role="radiogroup"
+                aria-label="Choix de l'offre"
               >
-                {endedTrial ? 'Essai gratuit terminé' : isTrialEnded ? 'Accès Plus expiré' : 'Lumo Plus'}
-              </Chip>
-              {trialRecapLine && (
-                <p className="text-base font-semibold text-accent-lime leading-6 tabular-nums">
-                  {trialRecapLine}
-                </p>
-              )}
-              <p className="text-lg font-bold text-on-brand-indigo leading-6 text-pretty">
-                {wording.body}
-              </p>
-              <p className="text-base text-brand-muted leading-6 tabular-nums">
-                {wording.priceLine}
+                {APP_CONFIG.plans.map((plan) => {
+                  const dailyPrice = getPlanDailyPriceFcfa(plan);
+                  const savings = getPlanSavingsPercent(plan, APP_CONFIG.plans);
+                  const isSelected = selectedPlanId === plan.id;
+                  const isBestValue = savings > 0 && plan.id === 'semestriel';
+
+                  return (
+                    <button
+                      key={plan.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={isSelected}
+                      onClick={() => {
+                        playSelectSound();
+                        setSelectedPlanId(plan.id);
+                      }}
+                      className={[
+                        'w-full min-h-[72px] p-gutter-lg rounded-lg flex items-center justify-between gap-gutter-md text-left transition-[transform,background-color,border-color] duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime',
+                        isSelected
+                          ? 'bg-brand-indigo text-on-brand-indigo border-2 border-accent-lime'
+                          : 'bg-surface text-on-surface border border-border-interactive hover:border-accent-lime/70 active:scale-[0.99]',
+                      ].join(' ')}
+                    >
+                      <div className="flex items-start gap-gutter-md min-w-0">
+                        <span
+                          className={[
+                            'mt-0.5 inline-flex items-center justify-center w-6 h-6 rounded-full border-2 shrink-0',
+                            isSelected ? 'border-accent-lime bg-accent-lime text-on-accent-lime' : 'border-border-interactive',
+                          ].join(' ')}
+                          aria-hidden="true"
+                        >
+                          {isSelected && <CheckIcon className="w-4 h-4" />}
+                        </span>
+                        <div className="flex flex-col gap-gutter-xs min-w-0">
+                          <div className="flex flex-wrap items-center gap-gutter-xs">
+                            <span className="text-lg font-bold leading-6 whitespace-nowrap">
+                              {plan.label}
+                            </span>
+                            {plan.highlight && (
+                              <Chip variant="accent" className="whitespace-nowrap">Populaire</Chip>
+                            )}
+                          </div>
+                          <span
+                            className={[
+                              'text-base leading-5 tabular-nums',
+                              isSelected ? 'text-brand-muted' : 'text-dim-text',
+                            ].join(' ')}
+                          >
+                            {plan.durationDays} jours
+                            {savings > 0 ? ` · -${savings} %` : ''}
+                            {isBestValue && !plan.highlight ? ' · Meilleur tarif' : ''}
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="flex flex-col items-end shrink-0 tabular-nums">
+                        <span className="text-lg font-bold leading-6">
+                          {formatFcfa(plan.priceFcfa)}
+                        </span>
+                        <span
+                          className={[
+                            'text-base leading-5 font-semibold',
+                            isSelected ? 'text-accent-lime' : 'text-dim-text',
+                          ].join(' ')}
+                        >
+                          {formatFcfa(dailyPrice)} / j
+                        </span>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {!isSubscribed && (
+              <Card variant="base" className="flex flex-col gap-gutter-xs bg-surface/70">
+                <span className="text-base font-bold text-on-card">
+                  Comment se passe l’activation
+                </span>
+                <ol className="flex flex-col gap-gutter-xs text-base text-dim-text leading-6">
+                  <li>1. Choisis ton offre — sans prélèvement automatique.</li>
+                  <li>2. Envoie par {APP_CONFIG.payment.operators.join(', ')}.</li>
+                  <li>3. Activation après vérification manuelle de ta référence.</li>
+                </ol>
+              </Card>
+            )}
+          </>
+        ) : (
+          <div className="flex flex-col gap-gutter-md">
+            <Card variant="brand" className="flex items-center justify-between gap-gutter-md">
+              <div className="flex flex-col gap-gutter-xs min-w-0">
+                <span className="text-lg font-bold text-on-brand-indigo leading-6">
+                  {selectedPlan.label} · {formatFcfa(selectedPlan.priceFcfa)}
+                </span>
+                <span className="text-base text-brand-muted leading-5 tabular-nums">
+                  {selectedPlan.durationDays} jours · {formatFcfa(selectedPlanDaily)} / jour
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  playTapSound();
+                  setStep('plan');
+                }}
+                className="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface text-on-surface border border-border-interactive text-base font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
+              >
+                <ArrowLeftIcon className="w-4 h-4 shrink-0" />
+                <span>Changer</span>
+              </button>
+            </Card>
+
+            <Card variant="outlined" className="flex flex-col gap-gutter-sm">
+              <h3 className="text-base font-bold text-on-card">
+                1. Envoie {formatFcfa(selectedPlan.priceFcfa)} par Mobile Money
+              </h3>
+              <div className="flex items-center justify-between gap-gutter-sm flex-wrap">
+                <div className="flex flex-col">
+                  <span className="text-base text-dim-text leading-5">Numéro</span>
+                  <strong className="text-lg text-on-card select-all tabular-nums">
+                    {APP_CONFIG.payment.mobileMoneyNumber}
+                  </strong>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => void handleCopyNumber()}
+                  className="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface text-on-surface border border-border-interactive text-base font-semibold whitespace-nowrap shrink-0 transition-colors hover:border-accent-lime focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
+                >
+                  {copiedNumber && <CheckIcon className="w-4 h-4 text-success shrink-0" />}
+                  <span>{copiedNumber ? 'Copié' : 'Copier'}</span>
+                </button>
+              </div>
+              <p className="text-base text-dim-text leading-6">
+                Bénéficiaire :{' '}
+                <strong className="text-on-card">
+                  {APP_CONFIG.payment.beneficiaryName}
+                </strong>
               </p>
             </Card>
 
-            <section aria-label="Comparatif Gratuit et Lumo Plus" className="grid grid-cols-1 gap-gutter-sm">
-              <Card variant="base" className="flex flex-col gap-gutter-xs">
-                <div className="flex items-center justify-between gap-gutter-sm">
-                  <h3 className="text-base font-bold text-on-card">{comparison.free.title}</h3>
-                  <Chip variant="default">{comparison.free.price}</Chip>
-                </div>
-                <ul className="flex flex-col gap-gutter-xs pt-gutter-xs">
-                  {comparison.free.items.map((item) => (
-                    <li key={item} className="flex items-start gap-gutter-sm text-base text-dim-text leading-6">
-                      <CheckIcon className="w-4 h-4 text-dim-text shrink-0 mt-1" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </Card>
+            <form
+              onSubmit={handleSubmitPayment}
+              className="flex flex-col gap-gutter-md"
+              noValidate
+            >
+              <h3 className="text-base font-bold text-on-card">
+                2. Indique ta référence de transfert
+              </h3>
 
-              <Card variant="outlined" className="flex flex-col gap-gutter-xs">
-                <div className="flex items-center justify-between gap-gutter-sm">
-                  <h3 className="text-base font-bold text-on-card">{comparison.plus.title}</h3>
-                  <Chip variant="accent">{comparison.plus.price}</Chip>
+              <div className="flex flex-col gap-gutter-xs">
+                <span className="text-base font-semibold text-on-card">Opérateur</span>
+                <div
+                  className="grid grid-cols-3 gap-gutter-xs"
+                  role="radiogroup"
+                  aria-label="Opérateur Mobile Money"
+                >
+                  {APP_CONFIG.payment.operators.map((op) => {
+                    const active = operateur === op;
+                    return (
+                      <button
+                        key={op}
+                        type="button"
+                        role="radio"
+                        aria-checked={active}
+                        onClick={() => {
+                          playSelectSound();
+                          setOperateur(op);
+                        }}
+                        className={[
+                          'min-h-[44px] px-gutter-xs rounded-md text-sm sm:text-base font-semibold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime',
+                          active
+                            ? 'bg-brand-indigo text-on-brand-indigo border-2 border-accent-lime'
+                            : 'bg-surface text-on-surface border border-border-interactive',
+                        ].join(' ')}
+                      >
+                        {op}
+                      </button>
+                    );
+                  })}
                 </div>
-                <ul className="flex flex-col gap-gutter-xs pt-gutter-xs">
-                  {comparison.plus.items.map((item) => (
-                    <li key={item} className="flex items-start gap-gutter-sm text-base text-on-card leading-6">
-                      <CheckIcon className="w-4 h-4 text-success shrink-0 mt-1" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </Card>
-            </section>
-          </>
+              </div>
+
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="pay-phone"
+                  className="text-base font-semibold text-on-card"
+                >
+                  Numéro ayant payé
+                </label>
+                <input
+                  id="pay-phone"
+                  type="tel"
+                  required
+                  value={telephonePayeur}
+                  onChange={(e) => setTelephonePayeur(e.target.value)}
+                  placeholder="Ex. 01 97 00 00 00"
+                  className="w-full min-h-[48px] px-gutter-md rounded-md bg-surface text-on-surface border border-border-interactive text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
+                />
+              </div>
+
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="pay-ref"
+                  className="text-base font-semibold text-on-card"
+                >
+                  Référence / ID de transaction
+                </label>
+                <input
+                  id="pay-ref"
+                  type="text"
+                  required
+                  value={referenceTx}
+                  onChange={(e) => setReferenceTx(e.target.value)}
+                  placeholder="Ex. MP260123.1234.A12345"
+                  className="w-full min-h-[48px] px-gutter-md rounded-md bg-surface text-on-surface border border-border-interactive text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
+                />
+              </div>
+
+              <p className="text-base text-dim-text leading-6">
+                Aucun prélèvement automatique. Aucun accès provisoire avant vérification manuelle.
+              </p>
+
+              <PrimaryButton
+                type="submit"
+                loading={submitting}
+                loadingLabel="Envoi en cours…"
+              >
+                Envoyer ma demande ({formatFcfa(selectedPlan.priceFcfa)})
+              </PrimaryButton>
+            </form>
+          </div>
         )}
 
         {errorMessage && (
@@ -529,212 +880,85 @@ export function LumoPlusSheet({
           </Card>
         )}
 
-        {!auth.user ? (
-          <Card variant="warning" className="flex flex-col gap-gutter-md">
-            <p className="text-base text-on-card leading-6">
-              Tu dois être connecté à ton compte pour demander ou vérifier un abonnement Lumo Plus.
-            </p>
+        {auth.user && auth.payments.length > 0 && step === 'plan' && (
+          <div className="flex flex-col gap-gutter-sm">
+            <h3 className="text-base font-bold text-on-card">
+              Mes dernières demandes
+            </h3>
+            {auth.payments.slice(0, 4).map((p) => {
+              const statusDisplay = getPaymentStatusDisplay(p);
+              return (
+                <Card
+                  key={p.id}
+                  variant="base"
+                  className="flex flex-col gap-gutter-xs"
+                >
+                  <div className="flex items-center justify-between gap-gutter-sm">
+                    <div className="flex flex-col min-w-0">
+                      <span className="text-base font-semibold text-on-card truncate">
+                        {getPlanLabel(p.plan)} · {formatFcfa(p.montant)}
+                      </span>
+                      <span className="text-base text-dim-text truncate">
+                        {p.operateur} · {p.reference_transaction}
+                      </span>
+                    </div>
+                    <Chip variant={statusDisplay.tone}>
+                      {statusDisplay.shortLabel}
+                    </Chip>
+                  </div>
+                  <span className="text-base text-dim-text leading-5">
+                    {statusDisplay.label}
+                    {statusDisplay.reason ? ` — ${statusDisplay.reason}` : ''}
+                  </span>
+                </Card>
+              );
+            })}
+          </div>
+        )}
+
+        {auth.user && step === 'plan' && (
+          <SecondaryButton
+            type="button"
+            loading={checking}
+            loadingLabel="Vérification…"
+            onClick={handleRefreshStatus}
+            icon={<RefreshIcon className="w-5 h-5 shrink-0" />}
+          >
+            Vérifier mon statut d’abonnement
+          </SecondaryButton>
+        )}
+      </div>
+
+      <div className="flex flex-col gap-gutter-xs pt-gutter-md border-t border-border-interactive/30 shrink-0">
+        {!pendingPayment && step === 'plan' && (
+          auth.user ? (
             <PrimaryButton
+              type="button"
               onClick={() => {
                 playTapSound();
-                onClose();
-                disablePreviewBypass();
+                setErrorMessage(null);
+                setStep('checkout');
               }}
             >
-              Se connecter
+              Continuer avec {selectedPlan.label} ({formatFcfa(selectedPlan.priceFcfa)})
             </PrimaryButton>
-          </Card>
-        ) : (
-          <>
-            {!pendingPayment && (
-              <>
-                <div className="flex flex-col gap-gutter-sm">
-                  <h3 className="text-base font-bold text-on-card">
-                    {isSubscribed ? 'Prolonger mon abonnement' : '1. Choisis ton offre'}
-                  </h3>
-                  <div
-                    className="flex flex-col gap-gutter-sm"
-                    role="radiogroup"
-                    aria-label="Choix de l'offre"
-                  >
-                    {APP_CONFIG.plans.map((plan) => {
-                      const dailyPrice = getPlanDailyPriceFcfa(plan);
-                      return (
-                        <SelectableCard
-                          key={plan.id}
-                          title={`${plan.label} · ${formatFcfa(plan.priceFcfa)}`}
-                          badge={
-                            plan.highlight ? (
-                              <Chip variant="accent">Populaire · {formatFcfa(dailyPrice)} / j</Chip>
-                            ) : (
-                              <Chip variant="default">{formatFcfa(dailyPrice)} / j</Chip>
-                            )
-                          }
-                          description={`${plan.description} (${plan.durationDays} jours, soit ${formatFcfa(dailyPrice)} / jour)`}
-                          selected={selectedPlanId === plan.id}
-                          onClick={() => {
-                            playSelectSound();
-                            setSelectedPlanId(plan.id);
-                          }}
-                        />
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <Card variant="outlined" className="flex flex-col gap-gutter-xs">
-                  <h3 className="text-base font-bold text-on-card">
-                    2. Envoie {formatFcfa(selectedPlan.priceFcfa)} par Mobile Money
-                  </h3>
-                  <p className="text-base text-dim-text leading-6">
-                    Numéro :{' '}
-                    <strong className="text-on-card select-all">
-                      {APP_CONFIG.payment.mobileMoneyNumber}
-                    </strong>
-                  </p>
-                  <p className="text-base text-dim-text leading-6">
-                    Bénéficiaire :{' '}
-                    <strong className="text-on-card">
-                      {APP_CONFIG.payment.beneficiaryName}
-                    </strong>
-                  </p>
-                </Card>
-
-                <form
-                  onSubmit={handleSubmitPayment}
-                  className="flex flex-col gap-gutter-md"
-                  noValidate
-                >
-                  <h3 className="text-base font-bold text-on-card">
-                    3. Envoie ta preuve de transfert
-                  </h3>
-
-                  <div className="flex flex-col gap-gutter-xs">
-                    <span className="text-base font-semibold text-on-card">Opérateur</span>
-                    <div
-                      className="grid grid-cols-3 gap-gutter-xs"
-                      role="radiogroup"
-                      aria-label="Opérateur Mobile Money"
-                    >
-                      {APP_CONFIG.payment.operators.map((op) => {
-                        const active = operateur === op;
-                        return (
-                          <button
-                            key={op}
-                            type="button"
-                            role="radio"
-                            aria-checked={active}
-                            onClick={() => {
-                              playSelectSound();
-                              setOperateur(op);
-                            }}
-                            className={[
-                              'min-h-[44px] px-gutter-sm rounded-md text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime',
-                              active
-                                ? 'bg-brand-indigo text-on-brand-indigo border-2 border-accent-lime'
-                                : 'bg-surface text-on-surface border border-border-interactive',
-                            ].join(' ')}
-                          >
-                            {op}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div className="flex flex-col gap-gutter-xs">
-                    <label
-                      htmlFor="pay-phone"
-                      className="text-base font-semibold text-on-card"
-                    >
-                      Numéro ayant payé
-                    </label>
-                    <input
-                      id="pay-phone"
-                      type="tel"
-                      required
-                      value={telephonePayeur}
-                      onChange={(e) => setTelephonePayeur(e.target.value)}
-                      placeholder="Ex. 01 97 00 00 00"
-                      className="w-full min-h-[48px] px-gutter-md rounded-md bg-surface text-on-surface border border-border-interactive text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
-                    />
-                  </div>
-
-                  <div className="flex flex-col gap-gutter-xs">
-                    <label
-                      htmlFor="pay-ref"
-                      className="text-base font-semibold text-on-card"
-                    >
-                      Référence / ID de transaction
-                    </label>
-                    <input
-                      id="pay-ref"
-                      type="text"
-                      required
-                      value={referenceTx}
-                      onChange={(e) => setReferenceTx(e.target.value)}
-                      placeholder="Ex. MP260123.1234.A12345"
-                      className="w-full min-h-[48px] px-gutter-md rounded-md bg-surface text-on-surface border border-border-interactive text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
-                    />
-                  </div>
-
-                  <PrimaryButton
-                    type="submit"
-                    loading={submitting}
-                    loadingLabel="Envoi en cours…"
-                  >
-                    Envoyer ma demande ({formatFcfa(selectedPlan.priceFcfa)})
-                  </PrimaryButton>
-                </form>
-              </>
-            )}
-
-            {auth.payments.length > 0 && (
-              <div className="flex flex-col gap-gutter-sm">
-                <h3 className="text-base font-bold text-on-card">
-                  Mes dernières demandes
-                </h3>
-                {auth.payments.slice(0, 4).map((p) => {
-                  const statusDisplay = getPaymentStatusDisplay(p);
-                  return (
-                    <Card
-                      key={p.id}
-                      variant="base"
-                      className="flex flex-col gap-gutter-xs"
-                    >
-                      <div className="flex items-center justify-between gap-gutter-sm">
-                        <div className="flex flex-col min-w-0">
-                          <span className="text-base font-semibold text-on-card truncate">
-                            {getPlanLabel(p.plan)} · {formatFcfa(p.montant)}
-                          </span>
-                          <span className="text-sm text-dim-text truncate">
-                            {p.operateur} · {p.reference_transaction}
-                          </span>
-                        </div>
-                        <Chip variant={statusDisplay.tone}>
-                          {statusDisplay.shortLabel}
-                        </Chip>
-                      </div>
-                      <span className="text-sm text-dim-text leading-5">
-                        {statusDisplay.label}
-                        {statusDisplay.reason ? ` — ${statusDisplay.reason}` : ''}
-                      </span>
-                    </Card>
-                  );
-                })}
-              </div>
-            )}
-
-            <SecondaryButton
-              type="button"
-              loading={checking}
-              loadingLabel="Vérification…"
-              onClick={handleRefreshStatus}
-              icon={<RefreshIcon className="w-5 h-5 shrink-0" />}
-            >
-              Vérifier mon statut d’abonnement
-            </SecondaryButton>
-          </>
+          ) : (
+            <div className="flex flex-col gap-gutter-xs">
+              <PrimaryButton
+                type="button"
+                onClick={() => {
+                  playTapSound();
+                  onClose();
+                  disablePreviewBypass();
+                }}
+              >
+                Se connecter pour activer ({formatFcfa(selectedPlan.priceFcfa)})
+              </PrimaryButton>
+              <p className="text-base text-dim-text text-center leading-6">
+                Ton compte permet de retrouver ton accès sur ton téléphone.
+              </p>
+            </div>
+          )
         )}
 
         <div className="flex justify-center">

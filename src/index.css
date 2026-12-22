@@ -134,6 +134,41 @@
   animation: lumo-confetti-burst 850ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.lumo-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lumo-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lumo-flip-scene {
+  perspective: 1000px;
+}
+
+.lumo-flip-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lumo-flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.lumo-flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.lumo-flip-back {
+  transform: rotateY(180deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-lumo-enter,
   .animate-lumo-sheet,
@@ -143,5 +178,13 @@
   .animate-lumo-glow,
   .lumo-confetti-dot {
     animation: none;
+  }
+  .lumo-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .lumo-flip-card {
+    transition: none;
   }
 }

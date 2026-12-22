@@ -70,6 +70,55 @@ export function getWeeklyPriceLabel(
   return `${formatFcfa(weekly.priceFcfa)} / ${weekly.label.toLowerCase()}`;
 }
 
+export function getPlanSavingsPercent(
+  plan: Pick<PlanConfig, 'priceFcfa' | 'durationDays'>,
+  plans: readonly PlanConfig[] = APP_CONFIG.plans,
+): number {
+  const baseline = plans.reduce<PlanConfig | null>((shortest, candidate) => {
+    if (!shortest || candidate.durationDays < shortest.durationDays) {
+      return candidate;
+    }
+    return shortest;
+  }, null);
+
+  if (!baseline || plan.durationDays <= baseline.durationDays) {
+    return 0;
+  }
+
+  const baseDaily = baseline.priceFcfa / Math.max(1, baseline.durationDays);
+  const planDaily = plan.priceFcfa / Math.max(1, plan.durationDays);
+  if (baseDaily <= 0 || planDaily >= baseDaily) {
+    return 0;
+  }
+
+  return Math.round((1 - planDaily / baseDaily) * 100);
+}
+
+export function getFieldPreviewTerms(
+  trackOrFieldId: string | null | undefined,
+  limit = 6,
+): string[] {
+  const normalized = normalizeContentFieldId(trackOrFieldId ?? 'informatique');
+  const targetField =
+    normalized === 'general' ? (APP_CONFIG.openTracks[0] ?? 'informatique') : normalized;
+  const prefix = `${targetField}/`;
+  const result: string[] = [];
+  const seen = new Set<string>();
+
+  for (const [key, preview] of Object.entries(MODULE_PREVIEWS)) {
+    if (!key.startsWith(prefix)) continue;
+    const candidate = preview.previewTerms[0] ?? preview.sample.term_en;
+    const clean = candidate.trim();
+    const lower = clean.toLowerCase();
+    if (!clean || seen.has(lower)) continue;
+    seen.add(lower);
+    result.push(clean);
+    if (result.length >= limit) break;
+  }
+
+  return result;
+}
+
 function getGeneralWordKeyFromId(questionId: string): string {
   const match = questionId.match(/^(en-\d+)(?:-|$)/i);
   if (match) {

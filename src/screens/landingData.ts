@@ -25,6 +25,123 @@ export interface LandingFaqItem {
   answer: string;
 }
 
+export interface LandingWordDemo {
+  id: 'deadline' | 'lecturer' | 'compiler';
+  termEn: string;
+  phonetic: string;
+  partOfSpeech: string;
+  termFr: string;
+  definitionFr: string;
+  exampleEn: string;
+  exampleFr: string;
+  context: string;
+  quizChoices: string[];
+  correctIndex: number;
+}
+
+export const LANDING_WORD_DEMOS: LandingWordDemo[] = [
+  {
+    id: 'deadline',
+    termEn: 'deadline',
+    phonetic: '/ˈdedlaɪn/',
+    partOfSpeech: 'nom',
+    termFr: 'date limite',
+    definitionFr: 'Date avant laquelle un travail doit être rendu.',
+    exampleEn: 'The deadline for the assignment is Friday.',
+    exampleFr: 'La date limite du devoir est vendredi.',
+    context: 'Anglais général',
+    quizChoices: ['date limite', 'emploi du temps', 'bibliothèque'],
+    correctIndex: 0,
+  },
+  {
+    id: 'lecturer',
+    termEn: 'lecturer',
+    phonetic: '/ˈlektʃərər/',
+    partOfSpeech: 'nom',
+    termFr: 'chargé de cours',
+    definitionFr: "Personne qui enseigne à l'université.",
+    exampleEn: 'Our lecturer explains everything clearly.',
+    exampleFr: 'Notre chargé de cours explique tout clairement.',
+    context: 'Anglais général',
+    quizChoices: ['bourse', 'chargé de cours', 'salle de TP'],
+    correctIndex: 1,
+  },
+  {
+    id: 'compiler',
+    termEn: 'compiler',
+    phonetic: '/kəmˈpaɪlər/',
+    partOfSpeech: 'nom',
+    termFr: 'compilateur',
+    definitionFr: 'Programme qui traduit le code source en langage exécutable par la machine.',
+    exampleEn: 'The compiler shows a clear syntax error.',
+    exampleFr: 'Le compilateur affiche une erreur de syntaxe claire.',
+    context: 'Informatique',
+    quizChoices: ['clavier', 'base de données', 'compilateur'],
+    correctIndex: 2,
+  },
+];
+
+export const LANDING_PAIN_POINTS = [
+  {
+    id: 'pdf',
+    label: 'Un PDF en anglais arrive en cours et tu perds le fil',
+  },
+  {
+    id: 'translate',
+    label: 'Tu passes 20 minutes à traduire mot par mot sur Google',
+  },
+  {
+    id: 'block',
+    label: "Tu connais l'idée en français, mais le terme anglais te bloque",
+  },
+  {
+    id: 'wifi',
+    label: 'Tu veux réviser le soir, mais la connexion coupe',
+  },
+] as const;
+
+export const LANDING_CONTRAST = {
+  without: [
+    'Des listes de mots au hasard qui ne tombent jamais en amphi',
+    'Impossible de réviser quand le réseau ou le forfait coupe',
+    'Tu relis tes notes… et tu oublies 3 jours plus tard',
+    'Des applications pleines de pubs qui te distraient',
+  ],
+  withLumo: [
+    'Uniquement le vocabulaire de ta vie étudiante et de ta filière',
+    'Fonctionne hors ligne dès que tes leçons sont chargées',
+    'Les mots que tu rates reviennent automatiquement au bon moment',
+    '5 minutes par jour, zéro pub, interface directe en français',
+  ],
+} as const;
+
+export const LANDING_OBJECTIONS = [
+  {
+    id: 'data',
+    doubt: "« Je n'ai pas toujours de forfait internet »",
+    answer:
+      "C'est exactement pour ça que Lumo existe. Après le premier chargement, tes leçons et révisions fonctionnent même en mode avion.",
+  },
+  {
+    id: 'phone',
+    doubt: '« Mon téléphone a peu de mémoire »',
+    answer:
+      'Aucune vidéo lourde ni animation inutile. Lumo est pensé pour rester léger et lisible sur un écran de 360 px ([taille réelle]).',
+  },
+  {
+    id: 'time',
+    doubt: "« Je n'ai pas le temps avec les cours »",
+    answer:
+      'Une séance dure 5 minutes. Tu peux réviser entre deux cours, dans le taxi ou avant de dormir.',
+  },
+  {
+    id: 'card',
+    doubt: "« Je n'ai pas de carte bancaire »",
+    answer:
+      "Aucune carte n'est demandée. Tu commences gratuitement sur le parcours d'anglais général, sans publicité.",
+  },
+] as const;
+
 export const LANDING_FAQ_ITEMS: LandingFaqItem[] = [
   {
     id: 'offline',
@@ -104,10 +221,4 @@ export const INSTALL_STEPS = [
     title: 'Ouvre Lumo',
     description: 'Termine l’installation, ouvre Lumo et lance ta première leçon, même en mode avion.',
   },
-] as const;
-
-export const RECENT_WORDS_PREVIEW = [
-  {termEn: 'deadline', termFr: 'date limite', context: 'Anglais général'},
-  {termEn: 'lecturer', termFr: 'chargé de cours', context: 'Anglais général'},
-  {termEn: 'compiler', termFr: 'compilateur', context: 'Informatique'},
 ] as const;

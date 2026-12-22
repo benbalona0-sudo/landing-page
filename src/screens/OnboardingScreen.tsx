@@ -1,6 +1,13 @@
 import {useEffect, useState, type FormEvent} from 'react';
 import {navigate, replaceRoute} from '../app/router';
 import {APP_CONFIG, isTrackOpen, type FiliereId} from '../config/appConfig';
+import {
+  ONBOARDING_MICRO_DEMO,
+  buildOnboardingRoadmap,
+  getDailyGoalMeta,
+  getLevelAdaptation,
+  getTrackHighlight,
+} from '../config/onboarding';
 import {setLocalRemoteProfileCache, useAuth} from '../data/authStore';
 import {
   completeOnboarding,
@@ -27,7 +34,8 @@ import {
   BottomSheet,
   Card,
   CheckCircleIcon,
-  Chip,
+  CheckIcon,
+  CloseIcon,
   CodeIcon,
   GlobeIcon,
   HeartIcon,
@@ -39,8 +47,13 @@ import {
   SunIcon,
   TextButton,
   Toast,
+  VolumeIcon,
+  isSpeechSupported,
+  playCorrectSound,
   playSelectSound,
   playTapSound,
+  playWrongSound,
+  speakEnglish,
 } from '../ui';
 
 export type OnboardingStep = 1 | 2 | 3 | 4;
@@ -48,39 +61,28 @@ export type OnboardingStep = 1 | 2 | 3 | 4;
 function OnboardingProgress({step}: {step: OnboardingStep}) {
   const profile = useProfile();
   const isLight = profile.theme === 'light';
+  const percent = Math.round((step / 4) * 100);
 
   return (
-    <header className="flex items-center justify-between pt-gutter-xs gap-gutter-sm">
-      <div
-        className="flex items-center gap-gutter-sm"
-        role="progressbar"
-        aria-valuenow={step}
-        aria-valuemin={1}
-        aria-valuemax={4}
-        aria-label={`Étape ${step} sur 4`}
-      >
-        {([1, 2, 3, 4] as const).map((dot) => {
-          const isActive = dot === step;
-          const isCompleted = dot < step;
-          return (
-            <span
-              key={dot}
-              aria-current={isActive ? 'step' : undefined}
-              className={[
-                'h-2.5 rounded-full transition-all duration-150 ease-out',
-                isActive
-                  ? 'w-8 bg-accent-lime'
-                  : isCompleted
-                    ? 'w-2.5 bg-border-interactive'
-                    : 'w-2.5 bg-card border border-border-interactive',
-              ].join(' ')}
-            />
-          );
-        })}
+    <header className="flex items-center justify-between pt-gutter-xs gap-gutter-md">
+      <div className="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+        <div
+          className="h-2.5 w-full rounded-full bg-card overflow-hidden border border-border-interactive/40"
+          role="progressbar"
+          aria-valuenow={step}
+          aria-valuemin={1}
+          aria-valuemax={4}
+          aria-label={`Étape ${step} sur 4`}
+        >
+          <div
+            className="h-full bg-accent-lime rounded-full transition-all duration-300 ease-out"
+            style={{width: `${percent}%`}}
+          />
+        </div>
       </div>
 
-      <div className="flex items-center gap-gutter-sm">
-        <span className="font-bold text-base text-dim-text tabular-nums">
+      <div className="flex items-center gap-gutter-sm shrink-0">
+        <span className="font-bold text-base text-dim-text tabular-nums whitespace-nowrap">
           {step} / 4
         </span>
         <button
@@ -104,67 +106,149 @@ function OnboardingProgress({step}: {step: OnboardingStep}) {
 }
 
 function WelcomeStep() {
+  const [selectedChoiceId, setSelectedChoiceId] = useState<string | null>(null);
+  const speechOk = isSpeechSupported();
+
+  const selectedChoice = ONBOARDING_MICRO_DEMO.choices.find(
+    (c) => c.id === selectedChoiceId,
+  );
+  const answeredCorrectly = Boolean(selectedChoice?.isCorrect);
+  const answeredWrongly = Boolean(selectedChoice && !selectedChoice.isCorrect);
+
+  const handlePickChoice = (choiceId: string, isCorrect: boolean) => {
+    setSelectedChoiceId(choiceId);
+    if (isCorrect) {
+      playCorrectSound();
+    } else {
+      playWrongSound();
+    }
+  };
+
   return (
-    <div className="min-h-screen flex flex-col justify-between gap-gutter-xl bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+    <div className="min-h-screen flex flex-col justify-between gap-gutter-xl bg-surface text-on-surface max-w-lg mx-auto px-page-margin py-gutter-xl">
       <OnboardingProgress step={1} />
 
-      <main className="flex-1 flex flex-col justify-center gap-gutter-xl animate-lumo-enter">
-        <div className="flex flex-col items-start gap-gutter-lg">
-          <div
-            className="w-24 h-24 rounded-xl bg-brand-indigo flex items-center justify-center shrink-0 animate-lumo-victory animate-lumo-glow"
-            aria-hidden="true"
-          >
-            <LightbulbIcon className="w-14 h-14 text-accent-lime" strokeWidth={2} />
+      <main className="flex-1 flex flex-col justify-center gap-gutter-lg animate-lumo-enter">
+        <div className="flex flex-col items-start gap-gutter-md">
+          <div className="flex items-center gap-gutter-md">
+            <div
+              className="w-14 h-14 rounded-xl bg-brand-indigo flex items-center justify-center shrink-0"
+              aria-hidden="true"
+            >
+              <LightbulbIcon className="w-8 h-8 text-accent-lime" strokeWidth={2.1} />
+            </div>
+            <span className="text-lg font-bold text-on-surface tracking-tight">
+              Lumo
+            </span>
           </div>
 
           <div className="flex flex-col gap-gutter-sm">
             <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
-              Apprends l&apos;anglais et ta filière
+              Maîtrise l&apos;anglais de tes cours et examens
             </h1>
             <p className="text-base leading-6 text-dim-text text-pretty">
-              Des quiz courts adaptés à tes études.
+              Des leçons courtes de 5 minutes, conçues pour réviser même sans connexion.
             </p>
           </div>
         </div>
 
-        <Card variant="outlined" className="p-gutter-lg animate-lumo-pop">
-          <ul className="flex flex-col gap-gutter-md" aria-label="Avantages clés">
-            <li className="flex items-center gap-gutter-md">
-              <span
-                className="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0 text-accent-text"
-                aria-hidden="true"
+        <Card
+          variant="brand"
+          className="flex flex-col gap-gutter-md p-gutter-lg"
+          aria-label="Essai rapide d’une question"
+        >
+          <div className="flex items-center justify-between gap-gutter-sm">
+            <span className="text-base font-semibold text-brand-muted">
+              Essaie 1 mot maintenant
+            </span>
+            {speechOk && (
+              <button
+                type="button"
+                onClick={() => {
+                  playTapSound();
+                  speakEnglish(ONBOARDING_MICRO_DEMO.termEn);
+                }}
+                aria-label={`Écouter ${ONBOARDING_MICRO_DEMO.termEn} en anglais`}
+                className="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface text-on-surface border border-border-interactive/60 text-base font-semibold whitespace-nowrap shrink-0 transition-colors hover:border-accent-lime focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime"
               >
-                <GlobeIcon className="w-5 h-5" />
-              </span>
-              <span className="text-base text-on-card leading-6">
-                Anglais général ou filière
-              </span>
-            </li>
+                <VolumeIcon className="w-5 h-5 text-accent-lime shrink-0" />
+                <span>Écouter</span>
+              </button>
+            )}
+          </div>
 
-            <li className="flex items-center gap-gutter-md">
-              <span
-                className="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0 text-accent-text"
-                aria-hidden="true"
-              >
-                <CheckCircleIcon className="w-5 h-5" />
-              </span>
-              <span className="text-base text-on-card leading-6">
-                Essai gratuit · dès 300 F / semaine
-              </span>
-            </li>
-          </ul>
+          <p className="text-2xl font-bold text-on-brand-indigo tracking-tight">
+            {ONBOARDING_MICRO_DEMO.termEn}
+          </p>
+
+          <div
+            className="flex flex-col gap-gutter-xs"
+            role="group"
+            aria-label={`Traduction de ${ONBOARDING_MICRO_DEMO.termEn}`}
+          >
+            {ONBOARDING_MICRO_DEMO.choices.map((choice) => {
+              const isSelected = selectedChoiceId === choice.id;
+              const isCorrect = isSelected && choice.isCorrect;
+              const isWrong = isSelected && !choice.isCorrect;
+
+              return (
+                <button
+                  key={choice.id}
+                  type="button"
+                  onClick={() => handlePickChoice(choice.id, choice.isCorrect)}
+                  aria-pressed={isSelected}
+                  className={[
+                    'w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-lg flex items-center justify-between gap-gutter-sm text-left text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime',
+                    isCorrect
+                      ? 'bg-success-surface text-on-success-surface border-2 border-success'
+                      : isWrong
+                        ? 'bg-error-surface text-on-error-surface border-2 border-error'
+                        : 'bg-surface text-on-surface border border-border-interactive/60 hover:border-accent-lime',
+                  ].join(' ')}
+                >
+                  <span>{choice.label}</span>
+                  {isCorrect && (
+                    <span className="inline-flex items-center gap-gutter-xs text-success shrink-0">
+                      <CheckIcon className="w-5 h-5" />
+                      <span>Correct</span>
+                    </span>
+                  )}
+                  {isWrong && (
+                    <span className="inline-flex items-center gap-gutter-xs text-error shrink-0">
+                      <CloseIcon className="w-5 h-5" />
+                      <span>Réessaie</span>
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {answeredCorrectly && (
+            <p className="text-base text-on-brand-indigo leading-6" role="status">
+              Bravo ! {ONBOARDING_MICRO_DEMO.contextHint}
+            </p>
+          )}
+          {answeredWrongly && (
+            <p className="text-base text-brand-muted leading-6" role="status">
+              Pas tout à fait. Touche une autre réponse pour vérifier.
+            </p>
+          )}
         </Card>
       </main>
 
-      <footer className="flex flex-col items-center gap-gutter-md pb-gutter-xs">
+      <footer className="flex flex-col items-center gap-gutter-sm pb-gutter-xs">
         <PrimaryButton
           onClick={() => {
             playTapSound();
             navigate('/onboarding/filiere');
           }}
         >
-          Commencer
+          {answeredCorrectly ? 'Continuer — choisir ma filière' : 'Personnaliser mon parcours'}
         </PrimaryButton>
+        <p className="text-base text-dim-text text-center leading-6">
+          Gratuit pour commencer · Sans pub · Hors ligne
+        </p>
       </footer>
     </div>
   );
@@ -179,6 +263,9 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
   const [waitlistLoading, setWaitlistLoading] = useState(false);
   const [waitlistError, setWaitlistError] = useState<string | null>(null);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+
+  const infoHighlight = getTrackHighlight('informatique');
+  const generalHighlight = getTrackHighlight('anglais-general');
 
   useEffect(() => {
     if (!toastMessage) {
@@ -237,18 +324,27 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
     waitlistTrack === 'sante' ? 'Santé' : 'Finance / Comptabilité';
 
   return (
-    <div className="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+    <div className="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-lg mx-auto px-page-margin py-gutter-xl">
       <OnboardingProgress step={2} />
 
       <main className="flex-1 flex flex-col gap-gutter-lg pt-gutter-sm animate-lumo-enter">
-        <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
-          Choisis ta filière
-        </h1>
+        <div className="flex flex-col gap-gutter-xs">
+          <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
+            Quelle filière veux-tu préparer ?
+          </h1>
+          <p className="text-base leading-6 text-dim-text">
+            L’anglais général reste gratuit et accessible à tout moment.
+          </p>
+        </div>
 
-        <div className="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Choix de la filière">
+        <div
+          className="flex flex-col gap-gutter-md"
+          role="radiogroup"
+          aria-label="Choix de la filière"
+        >
           <SelectableCard
-            title="Anglais · Informatique"
-            description="Filière ouverte · Mots techniques et exercices pratiques"
+            title="Informatique"
+            description={`${infoHighlight.summary} · ${infoHighlight.themes.join(', ')}`}
             selected={selectedTrack === 'informatique'}
             onClick={() => {
               playSelectSound();
@@ -271,7 +367,7 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
 
           <SelectableCard
             title={APP_CONFIG.generalEnglishModule.label}
-            description={APP_CONFIG.generalEnglishModule.description}
+            description={`${generalHighlight.summary} · ${generalHighlight.themes.join(', ')}`}
             selected={selectedTrack === 'anglais-general'}
             onClick={() => {
               playSelectSound();
@@ -308,9 +404,9 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
                   <span className="text-lg font-bold text-dim-text leading-6">
                     Santé
                   </span>
-                  <Chip variant={profile.notifiedTracks.includes('sante') ? 'success' : 'warning'}>
-                    {profile.notifiedTracks.includes('sante') ? 'Inscrit' : 'Bientôt'}
-                  </Chip>
+                  <span className="text-base text-warning font-semibold">
+                    · {profile.notifiedTracks.includes('sante') ? 'Inscrit' : 'Bientôt'}
+                  </span>
                 </div>
                 <TextButton
                   onClick={() => openWaitlist('sante')}
@@ -340,9 +436,9 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
                   <span className="text-lg font-bold text-dim-text leading-6">
                     Finance / comptabilité
                   </span>
-                  <Chip variant={profile.notifiedTracks.includes('finance') ? 'success' : 'warning'}>
-                    {profile.notifiedTracks.includes('finance') ? 'Inscrit' : 'Bientôt'}
-                  </Chip>
+                  <span className="text-base text-warning font-semibold">
+                    · {profile.notifiedTracks.includes('finance') ? 'Inscrit' : 'Bientôt'}
+                  </span>
                 </div>
                 <TextButton
                   onClick={() => openWaitlist('finance')}
@@ -436,27 +532,11 @@ function TrackStep({savedTrack}: {savedTrack: TrackId | null}) {
 const LEVEL_OPTIONS: Array<{
   id: LevelId;
   title: string;
-  description: string;
   bars: 1 | 2 | 3;
 }> = [
-  {
-    id: 'debutant',
-    title: 'Débutant',
-    description: 'Je découvre',
-    bars: 1,
-  },
-  {
-    id: 'intermediaire',
-    title: 'Intermédiaire',
-    description: "J'ai les bases",
-    bars: 2,
-  },
-  {
-    id: 'avance',
-    title: 'Avancé',
-    description: "Je veux m'entraîner à fond",
-    bars: 3,
-  },
+  {id: 'debutant', title: 'Débutant', bars: 1},
+  {id: 'intermediaire', title: 'Intermédiaire', bars: 2},
+  {id: 'avance', title: 'Avancé', bars: 3},
 ];
 
 function LevelStep({
@@ -486,13 +566,18 @@ function LevelStep({
   };
 
   return (
-    <div className="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+    <div className="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-lg mx-auto px-page-margin py-gutter-xl">
       <OnboardingProgress step={3} />
 
       <main className="flex-1 flex flex-col gap-gutter-lg pt-gutter-sm animate-lumo-enter">
-        <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
-          Ton niveau ?
-        </h1>
+        <div className="flex flex-col gap-gutter-xs">
+          <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
+            Où en es-tu en anglais ?
+          </h1>
+          <p className="text-base leading-6 text-dim-text">
+            On adapte tes rappels pour ne pas perdre de temps sur ce que tu sais déjà.
+          </p>
+        </div>
 
         <div
           className="flex flex-col gap-gutter-md"
@@ -505,7 +590,7 @@ function LevelStep({
               <SelectableCard
                 key={option.id}
                 title={option.title}
-                description={option.description}
+                description={getLevelAdaptation(option.id)}
                 selected={isSelected}
                 onClick={() => {
                   playSelectSound();
@@ -574,6 +659,13 @@ function GoalStep({
     }
   }, [savedTrack, savedLevel]);
 
+  const roadmap = buildOnboardingRoadmap({
+    track: savedTrack,
+    level: savedLevel,
+    dailyGoal: selectedGoal,
+  });
+  const trackName = TRACK_LABELS[savedTrack ?? 'anglais-general'];
+
   const handleFinish = async () => {
     if (!selectedGoal || !savedTrack || !savedLevel) {
       return;
@@ -606,53 +698,84 @@ function GoalStep({
   };
 
   return (
-    <div className="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+    <div className="min-h-screen flex flex-col justify-between gap-gutter-md bg-surface text-on-surface max-w-lg mx-auto px-page-margin py-gutter-lg">
       <OnboardingProgress step={4} />
 
-      <main className="flex-1 flex flex-col gap-gutter-lg pt-gutter-sm animate-lumo-enter">
-        <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
-          Ton objectif du jour
-        </h1>
+      <main className="flex-1 flex flex-col gap-gutter-md pt-gutter-xs animate-lumo-enter">
+        <div className="flex flex-col gap-gutter-xs">
+          <h1 className="text-[28px] leading-[34px] tracking-[-0.3px] font-bold text-on-surface text-balance">
+            Ton rythme au quotidien
+          </h1>
+          <p className="text-base leading-6 text-dim-text">
+            Choisis un objectif réaliste que tu peux tenir chaque jour.
+          </p>
+        </div>
 
         <div
-          className="flex flex-col gap-gutter-md"
+          className="flex flex-col gap-gutter-sm"
           role="radiogroup"
           aria-label="Objectif quotidien en minutes"
         >
-          <SelectableCard
-            title={`${APP_CONFIG.onboarding.dailyMinutesOptions[0]} min / jour`}
-            badge={<Chip variant="default">Tranquille</Chip>}
-            selected={selectedGoal === 1}
-            onClick={() => {
-              playSelectSound();
-              setSelectedGoal(1);
-            }}
-          />
-
-          <SelectableCard
-            title={`${APP_CONFIG.onboarding.dailyMinutesOptions[1]} min / jour`}
-            badge={
-              <Chip variant="brand" className="text-accent-lime">
-                Régulier
-              </Chip>
-            }
-            selected={selectedGoal === 2}
-            onClick={() => {
-              playSelectSound();
-              setSelectedGoal(2);
-            }}
-          />
-
-          <SelectableCard
-            title={`${APP_CONFIG.onboarding.dailyMinutesOptions[2]} min / jour`}
-            badge={<Chip variant="accent">Sérieux</Chip>}
-            selected={selectedGoal === 3}
-            onClick={() => {
-              playSelectSound();
-              setSelectedGoal(3);
-            }}
-          />
+          {([1, 2, 3] as const).map((goalId) => {
+            const meta = getDailyGoalMeta(goalId);
+            const subtitle = `${meta.subtitle.charAt(0).toLowerCase()}${meta.subtitle.slice(1)}`;
+            return (
+              <SelectableCard
+                key={goalId}
+                title={`${meta.minutesPerDay} min / jour · ${meta.label}`}
+                description={`Environ ${meta.wordsPerDay} mots par jour — ${subtitle}`}
+                selected={selectedGoal === goalId}
+                onClick={() => {
+                  playSelectSound();
+                  setSelectedGoal(goalId);
+                }}
+              />
+            );
+          })}
         </div>
+
+        <Card
+          variant="brand"
+          className="flex flex-col gap-gutter-md"
+          aria-live="polite"
+          aria-label="Ton plan personnalisé"
+        >
+          <div className="flex items-center gap-gutter-sm">
+            <CheckCircleIcon className="w-5 h-5 text-accent-lime shrink-0" />
+            <h2 className="text-lg font-bold text-on-brand-indigo">
+              Ton plan · {trackName}
+            </h2>
+          </div>
+
+          <p className="text-base text-brand-muted leading-6">
+            {roadmap.levelAdaptation}
+          </p>
+
+          <dl className="grid grid-cols-3 gap-gutter-sm pt-gutter-xs border-t border-border-interactive/30">
+            <div className="flex flex-col gap-gutter-xs">
+              <dt className="text-sm text-brand-muted leading-5">Rythme</dt>
+              <dd className="text-lg font-bold text-accent-lime tabular-nums">
+                {roadmap.wordsPerDay} mots/j
+              </dd>
+            </div>
+            <div className="flex flex-col gap-gutter-xs">
+              <dt className="text-sm text-brand-muted leading-5">Base gratuite</dt>
+              <dd className="text-lg font-bold text-on-brand-indigo tabular-nums">
+                ~{roadmap.daysToFinishGeneral} jours
+              </dd>
+            </div>
+            <div className="flex flex-col gap-gutter-xs">
+              <dt className="text-sm text-brand-muted leading-5">Filière Plus</dt>
+              <dd className="text-lg font-bold text-on-brand-indigo tabular-nums">
+                {roadmap.fieldWordsWaiting} mots
+              </dd>
+            </div>
+          </dl>
+
+          <p className="text-base text-brand-muted leading-6">
+            Tu démarres avec les {roadmap.generalWordsTotal} mots d’anglais général offerts, même hors ligne.
+          </p>
+        </Card>
       </main>
 
       <footer className="flex flex-col items-center gap-gutter-sm pt-gutter-sm">
@@ -662,7 +785,7 @@ function GoalStep({
           loadingLabel="Enregistrement…"
           onClick={handleFinish}
         >
-          C&apos;est parti !
+          Lancer mon parcours
         </PrimaryButton>
         <TextButton
           onClick={() => {

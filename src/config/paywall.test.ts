@@ -4,24 +4,36 @@ import {APP_CONFIG} from './appConfig';
 import {
   buildPaywallWording,
   countLearnedGeneralWords,
+  getFieldPreviewTerms,
   getFieldWordsCount,
   getFreeVsPlusComparison,
   getLowestDailyPriceFcfa,
   getPendingPayment,
   getPlanDailyPriceFcfa,
+  getPlanSavingsPercent,
   getWeeklyPriceLabel,
   shouldShowLessonResultPaywall,
 } from './paywall';
 import type {SrsItem} from '../engine/srs.js';
 import type {PaymentRequestRecord} from '../services/subscriptionService';
 
-test('computes daily prices and weekly price label directly from APP_CONFIG.plans', () => {
+test('computes daily prices, savings percent, and weekly price label directly from APP_CONFIG.plans', () => {
   const [hebdo, mensuel, semestriel] = APP_CONFIG.plans;
   assert.equal(getPlanDailyPriceFcfa(hebdo), Math.round(300 / 7));
   assert.equal(getPlanDailyPriceFcfa(mensuel), Math.round(1000 / 30));
   assert.equal(getPlanDailyPriceFcfa(semestriel), Math.round(4500 / 180));
+  assert.equal(getPlanSavingsPercent(hebdo), 0);
+  assert.equal(getPlanSavingsPercent(mensuel), 22);
+  assert.equal(getPlanSavingsPercent(semestriel), 42);
   assert.equal(getLowestDailyPriceFcfa(), 25);
   assert.equal(getWeeklyPriceLabel(), '300 F / semaine');
+});
+
+test('getFieldPreviewTerms returns real unique preview terms from bundled MODULE_PREVIEWS', () => {
+  const terms = getFieldPreviewTerms('informatique', 5);
+  assert.equal(terms.length, 5);
+  assert.equal(new Set(terms.map((t) => t.toLowerCase())).size, 5);
+  assert.equal(terms[0], 'hardware');
 });
 
 test('countLearnedGeneralWords counts unique learned general words only', () => {
