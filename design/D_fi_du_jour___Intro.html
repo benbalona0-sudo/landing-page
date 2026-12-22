@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Défi du jour — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg">
+
+    <!-- Top Contextual Header: Back Button + 0 XP Chip -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au parcours" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums shrink-0">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span data-design-text-token="label-md">0 XP</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl pt-gutter-sm">
+
+      <!-- Title & Subtitle -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="w-14 h-14 rounded-lg bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+        </div>
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Défi du jour
+        </h1>
+        <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+          Une série de questions mélangées, rien que pour aujourd&#39;hui
+        </p>
+      </div>
+
+      <!-- Info Card (30% Brand Indigo) -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+        <ul class="flex flex-col gap-gutter-md" aria-label="Détails du défi du jour">
+          <li class="flex items-center gap-gutter-md">
+            <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+            </div>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">10 questions</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">environ 5 minutes</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <span class="font-body text-body-lg text-on-brand-indigo text-pretty" data-design-text-token="body-lg">compte pour 1 de tes 2 séances gratuites</span>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Primary Lime CTA -->
+      <!-- COMPONENT: button-with-icon -->
+      <a href="../lesson-question/Question.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+        <span data-design-text-token="label-lg">Relever le défi</span>
+      </a>
+
+      <!-- State Variant: Défi déjà relevé aujourd'hui -->
+      <section aria-label="Variante : défi déjà relevé aujourd&#39;hui" class="pt-gutter-sm flex flex-col gap-gutter-sm">
+        <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+          État : Défi déjà relevé aujourd&#39;hui
+        </span>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border-2 border-success p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full bg-success text-on-success flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md text-success" data-design-text-token="title-md">
+                Défi déjà relevé aujourd&#39;hui
+              </h2>
+              <p class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">
+                Reviens demain pour un nouveau défi
+              </p>
+            </div>
+          </div>
+
+          <footer>
+            <!-- COMPONENT: button-secondary -->
+            <a href="../parcours/Parcours.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-brand-indigo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+              <span data-design-text-token="label-lg">Retour au parcours</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

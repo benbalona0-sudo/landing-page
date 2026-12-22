@@ -1,0 +1,603 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parcours — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface max-w-md mx-auto relative">
+
+    <!-- Brand Header Band (30% Indigo) -->
+    <header class="sticky top-0 z-30 bg-brand-indigo text-on-brand-indigo px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <!-- Brand Logo: Lightbulb + Lumo -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6"></path>
+              <path d="M10 22h4"></path>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            </svg>
+          </div>
+          <span class="font-headline text-headline-md text-on-brand-indigo tracking-tight" data-design-text-token="headline-md">Lumo</span>
+        </div>
+
+        <!-- Streak & XP Chips (10% Lime accent, 0 counters) -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Série actuelle : 0 jour" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 jour</span>
+          </button>
+
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 XP</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-28 flex flex-col gap-section">
+
+      <!-- Daily Goal & Daily Challenge Section -->
+      <section aria-label="Objectif et défi du jour" class="flex flex-col gap-gutter-lg">
+
+        <!-- Key Card: Objectif du jour (30% Indigo) -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-title text-title-md text-on-brand-indigo text-balance" data-design-text-token="title-md">
+              Objectif du jour : <span class="tabular-nums">0 / 2</span> leçons
+            </h1>
+            <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+              0 / 2 séances gratuites aujourd&#39;hui
+            </p>
+          </div>
+
+          <!-- Progress Ring (0 / 2 = 0%) -->
+          <div class="relative w-16 h-16 shrink-0 flex items-center justify-center" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="2" aria-label="0 leçon sur 2 terminée">
+            <svg class="w-16 h-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" class="text-surface"></circle>
+              <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="163.36" class="text-accent-lime"></circle>
+            </svg>
+            <span class="absolute font-label text-label-md text-on-brand-indigo tabular-nums" data-design-text-token="label-md">0 / 2</span>
+          </div>
+        </article>
+
+        <!-- Key Card: Défi du jour (30% Indigo + Lime CTA) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md text-on-brand-indigo" data-design-text-token="title-md">Défi du jour</h2>
+              <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+                Un quiz rapide de 3 minutes pour tester tes réflexes en informatique.
+              </p>
+            </div>
+            <div class="w-10 h-10 rounded-md bg-surface flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+          </header>
+          <footer>
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              <span data-design-text-token="label-lg">Relever le défi</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Learning Path Section: 4 Axes -->
+      <section aria-labelledby="parcours-heading" class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="parcours-heading" class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+            Parcours
+          </h2>
+          <p class="font-body text-body-lg text-dim-text" data-design-text-token="body-lg">
+            Filière Informatique · Leçons de 3 à 5 min
+          </p>
+        </div>
+
+        <!-- AXE 1: Culture informatique -->
+        <section aria-labelledby="axe-culture" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="axe-culture" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Culture informatique
+            </h3>
+            <span class="font-label text-label-md text-dim-text tabular-nums" data-design-text-token="label-md">0 / 3</span>
+          </div>
+
+          <div class="flex flex-col">
+            <!-- Module 1: Unlocked with Lime Commencer button -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">1</div>
+                <div class="w-0.5 flex-1 bg-border-interactive my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <!-- COMPONENT: card-action -->
+                <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Comment fonctionne un ordinateur
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      4 min · 0 XP
+                    </p>
+                  </header>
+                  <footer>
+                    <!-- COMPONENT: button-primary -->
+                    <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+                      <span data-design-text-token="label-lg">Commencer</span>
+                    </button>
+                  </footer>
+                </article>
+              </div>
+            </div>
+
+            <!-- Module 2: Unlocked -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-on-card border border-border-interactive flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">2</div>
+                <div class="w-0.5 flex-1 bg-border-interactive/40 my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <!-- COMPONENT: card-interactive -->
+                <a href="#culture-module-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Systèmes d&#39;exploitation et fichiers
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      4 min · Débloqué
+                    </p>
+                  </header>
+                  <svg class="w-5 h-5 text-on-card shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Module 3: Locked with Lumo Plus -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-dim-text border border-border-interactive/40 flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="flex-1">
+                <!-- COMPONENT: card-interactive-2 -->
+                <div role="button" tabindex="0" aria-disabled="true" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-dim-text text-balance" data-design-text-token="title-md">
+                      Architecture mémoire et réseaux
+                    </h4>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface text-warning border border-border-interactive font-label text-label-md" data-design-text-token="label-md">
+                        Lumo Plus
+                      </span>
+                    </div>
+                  </header>
+                  <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AXE 2: Python -->
+        <section aria-labelledby="axe-python" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="axe-python" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Python
+            </h3>
+            <span class="font-label text-label-md text-dim-text tabular-nums" data-design-text-token="label-md">0 / 3</span>
+          </div>
+
+          <div class="flex flex-col">
+            <!-- Module 1: Unlocked with Lime Commencer button -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">1</div>
+                <div class="w-0.5 flex-1 bg-border-interactive my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Variables et affichage avec print
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      3 min · 0 XP
+                    </p>
+                  </header>
+                  <footer>
+                    <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+                      <span data-design-text-token="label-lg">Commencer</span>
+                    </button>
+                  </footer>
+                </article>
+              </div>
+            </div>
+
+            <!-- Module 2: Unlocked -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-on-card border border-border-interactive flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">2</div>
+                <div class="w-0.5 flex-1 bg-border-interactive/40 my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <a href="#python-module-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Conditions et boucles simples
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      5 min · Débloqué
+                    </p>
+                  </header>
+                  <svg class="w-5 h-5 text-on-card shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Module 3: Locked with Lumo Plus -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-dim-text border border-border-interactive/40 flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="flex-1">
+                <div role="button" tabindex="0" aria-disabled="true" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-dim-text text-balance" data-design-text-token="title-md">
+                      Fonctions et listes en Python
+                    </h4>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface text-warning border border-border-interactive font-label text-label-md" data-design-text-token="label-md">
+                        Lumo Plus
+                      </span>
+                    </div>
+                  </header>
+                  <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AXE 3: Web -->
+        <section aria-labelledby="axe-web" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="axe-web" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Web
+            </h3>
+            <span class="font-label text-label-md text-dim-text tabular-nums" data-design-text-token="label-md">0 / 3</span>
+          </div>
+
+          <div class="flex flex-col">
+            <!-- Module 1: Unlocked with Lime Commencer button -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">1</div>
+                <div class="w-0.5 flex-1 bg-border-interactive my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Structure d&#39;une page HTML
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      3 min · 0 XP
+                    </p>
+                  </header>
+                  <footer>
+                    <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+                      <span data-design-text-token="label-lg">Commencer</span>
+                    </button>
+                  </footer>
+                </article>
+              </div>
+            </div>
+
+            <!-- Module 2: Unlocked -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-on-card border border-border-interactive flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">2</div>
+                <div class="w-0.5 flex-1 bg-border-interactive/40 my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <a href="#web-module-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Mise en forme avec CSS
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      4 min · Débloqué
+                    </p>
+                  </header>
+                  <svg class="w-5 h-5 text-on-card shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Module 3: Locked with Lumo Plus -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-dim-text border border-border-interactive/40 flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="flex-1">
+                <div role="button" tabindex="0" aria-disabled="true" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-dim-text text-balance" data-design-text-token="title-md">
+                      Interactivité avec JavaScript
+                    </h4>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface text-warning border border-border-interactive font-label text-label-md" data-design-text-token="label-md">
+                        Lumo Plus
+                      </span>
+                    </div>
+                  </header>
+                  <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AXE 4: Logique et binaire -->
+        <section aria-labelledby="axe-logique" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="axe-logique" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Logique et binaire
+            </h3>
+            <span class="font-label text-label-md text-dim-text tabular-nums" data-design-text-token="label-md">0 / 3</span>
+          </div>
+
+          <div class="flex flex-col">
+            <!-- Module 1: Unlocked with Lime Commencer button -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">1</div>
+                <div class="w-0.5 flex-1 bg-border-interactive my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Compter en binaire (0 et 1)
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      4 min · 0 XP
+                    </p>
+                  </header>
+                  <footer>
+                    <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+                      <span data-design-text-token="label-lg">Commencer</span>
+                    </button>
+                  </footer>
+                </article>
+              </div>
+            </div>
+
+            <!-- Module 2: Unlocked -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-on-card border border-border-interactive flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">2</div>
+                <div class="w-0.5 flex-1 bg-border-interactive/40 my-gutter-xs"></div>
+              </div>
+              <div class="flex-1 pb-gutter-md">
+                <a href="#logique-module-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                      Portes logiques ET, OU, NON
+                    </h4>
+                    <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                      5 min · Débloqué
+                    </p>
+                  </header>
+                  <svg class="w-5 h-5 text-on-card shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Module 3: Locked with Lumo Plus -->
+            <div class="flex gap-gutter-md">
+              <div class="flex flex-col items-center">
+                <div class="w-8 h-8 rounded-full bg-card text-dim-text border border-border-interactive/40 flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="flex-1">
+                <div role="button" tabindex="0" aria-disabled="true" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h4 class="font-title text-title-md text-dim-text text-balance" data-design-text-token="title-md">
+                      Algèbre de Boole appliquée
+                    </h4>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface text-warning border border-border-interactive font-label text-label-md" data-design-text-token="label-md">
+                        Lumo Plus
+                      </span>
+                    </div>
+                  </header>
+                  <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Bar (30% Indigo) -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-brand-indigo text-on-brand-indigo border-t border-border-interactive/40 px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <!-- Tab 1: Parcours (Active) -->
+        <a href="#parcours" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg bg-surface text-accent-lime px-gutter-sm py-gutter-xs">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="6" cy="19" r="3"></circle>
+            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+            <circle cx="18" cy="5" r="3"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Parcours</span>
+        </a>
+
+        <!-- Tab 2: Progression -->
+        <a href="#progression" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 20V10"></path>
+            <path d="M12 20V4"></path>
+            <path d="M6 20v-6"></path>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Progression</span>
+        </a>
+
+        <!-- Tab 3: Profil -->
+        <a href="#profil" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Profil</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

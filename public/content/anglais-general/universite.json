@@ -1,0 +1,4312 @@
+{
+  "track": "anglais-general",
+  "axis": "universite",
+  "version": 3,
+  "questions": [
+    {
+      "id": "en-universite-quiz-1",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « deadline » ?",
+      "choices": [
+        "Date limite",
+        "Bourse",
+        "Emploi du temps",
+        "Résumé"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "Bonne réponse : « Date limite »."
+    },
+    {
+      "id": "en-universite-quiz-2",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bibliothèque » en anglais ?",
+      "choices": [
+        "bookshop",
+        "library",
+        "lecture",
+        "campus"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « library »."
+    },
+    {
+      "id": "en-universite-quiz-3",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « scholarship » ?",
+      "choices": [
+        "Frais de scolarité",
+        "Camarade",
+        "Bourse d'études",
+        "Manuel"
+      ],
+      "answer_index": 2,
+      "explanation_fr": "Bonne réponse : « Bourse d'études »."
+    },
+    {
+      "id": "en-universite-quiz-4",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quel verbe veut dire « emprunter » ?",
+      "choices": [
+        "lend",
+        "borrow",
+        "attend",
+        "revise"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « borrow »."
+    },
+    {
+      "id": "en-universite-quiz-5",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I hope to ___ my exams.",
+      "accepted_answers": [
+        "pass"
+      ],
+      "explanation_fr": "Bonne réponse : « pass »."
+    },
+    {
+      "id": "en-001-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « deadline » ?",
+      "choices": [
+        "date limite",
+        "chargé de cours",
+        "matière",
+        "étudiant de premier cycle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« deadline » (/ˈdedlaɪn/) = date limite. Ex. : « The deadline for the assignment is Friday. » (La date limite du devoir est vendredi.)",
+      "englishTerm": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "audioText": "deadline",
+      "exampleEn": "The deadline for the assignment is Friday.",
+      "exampleFr": "La date limite du devoir est vendredi."
+    },
+    {
+      "id": "en-001-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « date limite » en anglais ?",
+      "choices": [
+        "deadline",
+        "revise",
+        "grade",
+        "research"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« date limite » = « deadline » (/ˈdedlaɪn/). Ex. : « The deadline for the assignment is Friday. »",
+      "englishTerm": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "audioText": "deadline",
+      "hint": "Date avant laquelle un travail doit être rendu.",
+      "exampleEn": "The deadline for the assignment is Friday.",
+      "exampleFr": "La date limite du devoir est vendredi."
+    },
+    {
+      "id": "en-001-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The ___ for the assignment is Friday.",
+      "accepted_answers": [
+        "deadline"
+      ],
+      "explanation_fr": "« The deadline for the assignment is Friday. » — La date limite du devoir est vendredi.",
+      "englishTerm": "deadline",
+      "audioText": "The deadline for the assignment is Friday.",
+      "exampleEn": "The deadline for the assignment is Friday.",
+      "exampleFr": "La date limite du devoir est vendredi.",
+      "hint": "Traduction : « La date limite du devoir est vendredi. »"
+    },
+    {
+      "id": "en-001-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "date limite",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "deadline"
+      ],
+      "explanation_fr": "« date limite » = « deadline » (/ˈdedlaɪn/). Ex. : « The deadline for the assignment is Friday. »",
+      "englishTerm": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "audioText": "deadline",
+      "hint": "Exemple : La date limite du devoir est vendredi.",
+      "exampleEn": "The deadline for the assignment is Friday.",
+      "exampleFr": "La date limite du devoir est vendredi."
+    },
+    {
+      "id": "en-002-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « assignment » ?",
+      "choices": [
+        "devoir",
+        "obtention du diplôme",
+        "bourse d'études",
+        "emprunter"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« assignment » (/əˈsaɪnmənt/) = devoir. Ex. : « I have to finish my assignment tonight. » (Je dois finir mon devoir ce soir.)",
+      "englishTerm": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "audioText": "assignment",
+      "exampleEn": "I have to finish my assignment tonight.",
+      "exampleFr": "Je dois finir mon devoir ce soir."
+    },
+    {
+      "id": "en-002-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « devoir » en anglais ?",
+      "choices": [
+        "assignment",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« devoir » = « assignment » (/əˈsaɪnmənt/). Ex. : « I have to finish my assignment tonight. »",
+      "englishTerm": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "audioText": "assignment",
+      "hint": "Travail donné à un étudiant.",
+      "exampleEn": "I have to finish my assignment tonight.",
+      "exampleFr": "Je dois finir mon devoir ce soir."
+    },
+    {
+      "id": "en-002-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Je dois finir mon devoir ce soir.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I have to finish my assignment tonight.",
+        "I have to finish my assignment tonight"
+      ],
+      "explanation_fr": "« I have to finish my assignment tonight. » — Je dois finir mon devoir ce soir.",
+      "englishTerm": "assignment",
+      "audioText": "I have to finish my assignment tonight.",
+      "exampleEn": "I have to finish my assignment tonight.",
+      "exampleFr": "Je dois finir mon devoir ce soir."
+    },
+    {
+      "id": "en-002-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "assignment",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "devoir"
+      ],
+      "explanation_fr": "« devoir » = « assignment » (/əˈsaɪnmənt/). Ex. : « I have to finish my assignment tonight. »",
+      "englishTerm": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "audioText": "assignment",
+      "hint": "Exemple : Je dois finir mon devoir ce soir.",
+      "exampleEn": "I have to finish my assignment tonight.",
+      "exampleFr": "Je dois finir mon devoir ce soir."
+    },
+    {
+      "id": "en-003-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « lecture » ?",
+      "choices": [
+        "cours magistral",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« lecture » (/ˈlektʃər/) = cours magistral. Ex. : « The history lecture starts at nine. » (Le cours magistral d'histoire commence à neuf heures.)",
+      "englishTerm": "lecture",
+      "phonetic": "/ˈlektʃər/",
+      "audioText": "lecture",
+      "exampleEn": "The history lecture starts at nine.",
+      "exampleFr": "Le cours magistral d'histoire commence à neuf heures."
+    },
+    {
+      "id": "en-003-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « cours magistral » en anglais ?",
+      "choices": [
+        "lecture",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cours magistral » = « lecture » (/ˈlektʃər/). Ex. : « The history lecture starts at nine. »",
+      "englishTerm": "lecture",
+      "phonetic": "/ˈlektʃər/",
+      "audioText": "lecture",
+      "hint": "Cours donné par un enseignant devant de nombreux étudiants.",
+      "exampleEn": "The history lecture starts at nine.",
+      "exampleFr": "Le cours magistral d'histoire commence à neuf heures."
+    },
+    {
+      "id": "en-003-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The history ___ starts at nine.",
+      "accepted_answers": [
+        "lecture"
+      ],
+      "explanation_fr": "« The history lecture starts at nine. » — Le cours magistral d'histoire commence à neuf heures.",
+      "englishTerm": "lecture",
+      "audioText": "The history lecture starts at nine.",
+      "exampleEn": "The history lecture starts at nine.",
+      "exampleFr": "Le cours magistral d'histoire commence à neuf heures.",
+      "hint": "Traduction : « Le cours magistral d'histoire commence à neuf heures. »"
+    },
+    {
+      "id": "en-003-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cours magistral",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "lecture"
+      ],
+      "explanation_fr": "« cours magistral » = « lecture » (/ˈlektʃər/). Ex. : « The history lecture starts at nine. »",
+      "englishTerm": "lecture",
+      "phonetic": "/ˈlektʃər/",
+      "audioText": "lecture",
+      "hint": "Exemple : Le cours magistral d'histoire commence à neuf heures.",
+      "exampleEn": "The history lecture starts at nine.",
+      "exampleFr": "Le cours magistral d'histoire commence à neuf heures."
+    },
+    {
+      "id": "en-004-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « lecturer » ?",
+      "choices": [
+        "chargé de cours",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« lecturer » (/ˈlektʃərər/) = chargé de cours. Ex. : « Our lecturer explains everything clearly. » (Notre chargé de cours explique tout clairement.)",
+      "englishTerm": "lecturer",
+      "phonetic": "/ˈlektʃərər/",
+      "audioText": "lecturer",
+      "exampleEn": "Our lecturer explains everything clearly.",
+      "exampleFr": "Notre chargé de cours explique tout clairement."
+    },
+    {
+      "id": "en-004-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « chargé de cours » en anglais ?",
+      "choices": [
+        "lecturer",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« chargé de cours » = « lecturer » (/ˈlektʃərər/). Ex. : « Our lecturer explains everything clearly. »",
+      "englishTerm": "lecturer",
+      "phonetic": "/ˈlektʃərər/",
+      "audioText": "lecturer",
+      "hint": "Personne qui enseigne à l'université.",
+      "exampleEn": "Our lecturer explains everything clearly.",
+      "exampleFr": "Notre chargé de cours explique tout clairement."
+    },
+    {
+      "id": "en-004-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Our lecturer explains everything clearly.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Notre chargé de cours explique tout clairement.",
+        "Notre chargé de cours explique tout clairement"
+      ],
+      "explanation_fr": "« Our lecturer explains everything clearly. » — Notre chargé de cours explique tout clairement.",
+      "englishTerm": "lecturer",
+      "audioText": "Our lecturer explains everything clearly.",
+      "exampleEn": "Our lecturer explains everything clearly.",
+      "exampleFr": "Notre chargé de cours explique tout clairement."
+    },
+    {
+      "id": "en-004-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "chargé de cours",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "lecturer"
+      ],
+      "explanation_fr": "« chargé de cours » = « lecturer » (/ˈlektʃərər/). Ex. : « Our lecturer explains everything clearly. »",
+      "englishTerm": "lecturer",
+      "phonetic": "/ˈlektʃərər/",
+      "audioText": "lecturer",
+      "hint": "Exemple : Notre chargé de cours explique tout clairement.",
+      "exampleEn": "Our lecturer explains everything clearly.",
+      "exampleFr": "Notre chargé de cours explique tout clairement."
+    },
+    {
+      "id": "en-005-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « tutorial » ?",
+      "choices": [
+        "travaux dirigés",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« tutorial » (/tuːˈtɔːriəl/) = travaux dirigés. Ex. : « We solve exercises during the tutorial. » (Nous résolvons des exercices pendant les travaux dirigés.)",
+      "englishTerm": "tutorial",
+      "phonetic": "/tuːˈtɔːriəl/",
+      "audioText": "tutorial",
+      "exampleEn": "We solve exercises during the tutorial.",
+      "exampleFr": "Nous résolvons des exercices pendant les travaux dirigés."
+    },
+    {
+      "id": "en-005-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « travaux dirigés » en anglais ?",
+      "choices": [
+        "tutorial",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« travaux dirigés » = « tutorial » (/tuːˈtɔːriəl/). Ex. : « We solve exercises during the tutorial. »",
+      "englishTerm": "tutorial",
+      "phonetic": "/tuːˈtɔːriəl/",
+      "audioText": "tutorial",
+      "hint": "Séance en petit groupe pour pratiquer et poser des questions.",
+      "exampleEn": "We solve exercises during the tutorial.",
+      "exampleFr": "Nous résolvons des exercices pendant les travaux dirigés."
+    },
+    {
+      "id": "en-005-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "We solve exercises during the ___.",
+      "accepted_answers": [
+        "tutorial"
+      ],
+      "explanation_fr": "« We solve exercises during the tutorial. » — Nous résolvons des exercices pendant les travaux dirigés.",
+      "englishTerm": "tutorial",
+      "audioText": "We solve exercises during the tutorial.",
+      "exampleEn": "We solve exercises during the tutorial.",
+      "exampleFr": "Nous résolvons des exercices pendant les travaux dirigés.",
+      "hint": "Traduction : « Nous résolvons des exercices pendant les travaux dirigés. »"
+    },
+    {
+      "id": "en-005-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tutorial",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "travaux dirigés"
+      ],
+      "explanation_fr": "« travaux dirigés » = « tutorial » (/tuːˈtɔːriəl/). Ex. : « We solve exercises during the tutorial. »",
+      "englishTerm": "tutorial",
+      "phonetic": "/tuːˈtɔːriəl/",
+      "audioText": "tutorial",
+      "hint": "Exemple : Nous résolvons des exercices pendant les travaux dirigés.",
+      "exampleEn": "We solve exercises during the tutorial.",
+      "exampleFr": "Nous résolvons des exercices pendant les travaux dirigés."
+    },
+    {
+      "id": "en-006-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « course » ?",
+      "choices": [
+        "cours",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« course » (/kɔːrs/) = cours. Ex. : « I am taking an English course. » (Je suis un cours d'anglais.)",
+      "englishTerm": "course",
+      "phonetic": "/kɔːrs/",
+      "audioText": "course",
+      "exampleEn": "I am taking an English course.",
+      "exampleFr": "Je suis un cours d'anglais."
+    },
+    {
+      "id": "en-006-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « cours » en anglais ?",
+      "choices": [
+        "course",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cours » = « course » (/kɔːrs/). Ex. : « I am taking an English course. »",
+      "englishTerm": "course",
+      "phonetic": "/kɔːrs/",
+      "audioText": "course",
+      "hint": "Ensemble de leçons sur une matière.",
+      "exampleEn": "I am taking an English course.",
+      "exampleFr": "Je suis un cours d'anglais."
+    },
+    {
+      "id": "en-006-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Je suis un cours d'anglais.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I am taking an English course.",
+        "I am taking an English course"
+      ],
+      "explanation_fr": "« I am taking an English course. » — Je suis un cours d'anglais.",
+      "englishTerm": "course",
+      "audioText": "I am taking an English course.",
+      "exampleEn": "I am taking an English course.",
+      "exampleFr": "Je suis un cours d'anglais."
+    },
+    {
+      "id": "en-006-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cours",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "course"
+      ],
+      "explanation_fr": "« cours » = « course » (/kɔːrs/). Ex. : « I am taking an English course. »",
+      "englishTerm": "course",
+      "phonetic": "/kɔːrs/",
+      "audioText": "course",
+      "hint": "Exemple : Je suis un cours d'anglais.",
+      "exampleEn": "I am taking an English course.",
+      "exampleFr": "Je suis un cours d'anglais."
+    },
+    {
+      "id": "en-007-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « subject » ?",
+      "choices": [
+        "matière",
+        "espèces",
+        "dépenser",
+        "repas"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« subject » (/ˈsʌbdʒɪkt/) = matière. Ex. : « Math is my favourite subject. » (Les maths sont ma matière préférée.)",
+      "englishTerm": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "audioText": "subject",
+      "exampleEn": "Math is my favourite subject.",
+      "exampleFr": "Les maths sont ma matière préférée."
+    },
+    {
+      "id": "en-007-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « matière » en anglais ?",
+      "choices": [
+        "subject",
+        "tired",
+        "queue",
+        "application"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« matière » = « subject » (/ˈsʌbdʒɪkt/). Ex. : « Math is my favourite subject. »",
+      "englishTerm": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "audioText": "subject",
+      "hint": "Domaine que l'on étudie.",
+      "exampleEn": "Math is my favourite subject.",
+      "exampleFr": "Les maths sont ma matière préférée."
+    },
+    {
+      "id": "en-007-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Math is my favourite ___.",
+      "accepted_answers": [
+        "subject"
+      ],
+      "explanation_fr": "« Math is my favourite subject. » — Les maths sont ma matière préférée.",
+      "englishTerm": "subject",
+      "audioText": "Math is my favourite subject.",
+      "exampleEn": "Math is my favourite subject.",
+      "exampleFr": "Les maths sont ma matière préférée.",
+      "hint": "Traduction : « Les maths sont ma matière préférée. »"
+    },
+    {
+      "id": "en-007-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "matière",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "subject"
+      ],
+      "explanation_fr": "« matière » = « subject » (/ˈsʌbdʒɪkt/). Ex. : « Math is my favourite subject. »",
+      "englishTerm": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "audioText": "subject",
+      "hint": "Exemple : Les maths sont ma matière préférée.",
+      "exampleEn": "Math is my favourite subject.",
+      "exampleFr": "Les maths sont ma matière préférée."
+    },
+    {
+      "id": "en-008-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « major » ?",
+      "choices": [
+        "spécialité",
+        "cuisiner",
+        "meubles",
+        "trajet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« major » (/ˈmeɪdʒər/) = spécialité. Ex. : « Her major is economics. » (Sa spécialité est l'économie.)",
+      "englishTerm": "major",
+      "phonetic": "/ˈmeɪdʒər/",
+      "audioText": "major",
+      "exampleEn": "Her major is economics.",
+      "exampleFr": "Sa spécialité est l'économie."
+    },
+    {
+      "id": "en-008-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « spécialité » en anglais ?",
+      "choices": [
+        "major",
+        "apply",
+        "interview",
+        "salary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« spécialité » = « major » (/ˈmeɪdʒər/). Ex. : « Her major is economics. »",
+      "englishTerm": "major",
+      "phonetic": "/ˈmeɪdʒər/",
+      "audioText": "major",
+      "hint": "Matière principale d'un étudiant, surtout en anglais américain.",
+      "exampleEn": "Her major is economics.",
+      "exampleFr": "Sa spécialité est l'économie."
+    },
+    {
+      "id": "en-008-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Her major is economics.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Sa spécialité est l'économie.",
+        "Sa spécialité est l'économie"
+      ],
+      "explanation_fr": "« Her major is economics. » — Sa spécialité est l'économie.",
+      "englishTerm": "major",
+      "audioText": "Her major is economics.",
+      "exampleEn": "Her major is economics.",
+      "exampleFr": "Sa spécialité est l'économie."
+    },
+    {
+      "id": "en-008-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "major",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "spécialité"
+      ],
+      "explanation_fr": "« spécialité » = « major » (/ˈmeɪdʒər/). Ex. : « Her major is economics. »",
+      "englishTerm": "major",
+      "phonetic": "/ˈmeɪdʒər/",
+      "audioText": "major",
+      "hint": "Exemple : Sa spécialité est l'économie.",
+      "exampleEn": "Her major is economics.",
+      "exampleFr": "Sa spécialité est l'économie."
+    },
+    {
+      "id": "en-009-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « degree » ?",
+      "choices": [
+        "diplôme universitaire",
+        "billet",
+        "temps (météo)",
+        "pharmacie"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« degree » (/dɪˈɡriː/) = diplôme universitaire. Ex. : « He has a degree in biology. » (Il a un diplôme en biologie.)",
+      "englishTerm": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "audioText": "degree",
+      "exampleEn": "He has a degree in biology.",
+      "exampleFr": "Il a un diplôme en biologie."
+    },
+    {
+      "id": "en-009-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « diplôme universitaire » en anglais ?",
+      "choices": [
+        "degree",
+        "skill",
+        "meeting",
+        "team"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« diplôme universitaire » = « degree » (/dɪˈɡriː/). Ex. : « He has a degree in biology. »",
+      "englishTerm": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "audioText": "degree",
+      "hint": "Titre obtenu après des études à l'université.",
+      "exampleEn": "He has a degree in biology.",
+      "exampleFr": "Il a un diplôme en biologie."
+    },
+    {
+      "id": "en-009-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "He has a ___ in biology.",
+      "accepted_answers": [
+        "degree"
+      ],
+      "explanation_fr": "« He has a degree in biology. » — Il a un diplôme en biologie.",
+      "englishTerm": "degree",
+      "audioText": "He has a degree in biology.",
+      "exampleEn": "He has a degree in biology.",
+      "exampleFr": "Il a un diplôme en biologie.",
+      "hint": "Traduction : « Il a un diplôme en biologie. »"
+    },
+    {
+      "id": "en-009-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "diplôme universitaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "degree"
+      ],
+      "explanation_fr": "« diplôme universitaire » = « degree » (/dɪˈɡriː/). Ex. : « He has a degree in biology. »",
+      "englishTerm": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "audioText": "degree",
+      "hint": "Exemple : Il a un diplôme en biologie.",
+      "exampleEn": "He has a degree in biology.",
+      "exampleFr": "Il a un diplôme en biologie."
+    },
+    {
+      "id": "en-010-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « undergraduate » ?",
+      "choices": [
+        "étudiant de premier cycle",
+        "fatigué",
+        "file d'attente",
+        "candidature"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« undergraduate » (/ˌʌndərˈɡrædʒuət/) = étudiant de premier cycle. Ex. : « She is an undergraduate at this university. » (Elle est étudiante de premier cycle dans cette université.)",
+      "englishTerm": "undergraduate",
+      "phonetic": "/ˌʌndərˈɡrædʒuət/",
+      "audioText": "undergraduate",
+      "exampleEn": "She is an undergraduate at this university.",
+      "exampleFr": "Elle est étudiante de premier cycle dans cette université."
+    },
+    {
+      "id": "en-010-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « étudiant de premier cycle » en anglais ?",
+      "choices": [
+        "undergraduate",
+        "manager",
+        "email",
+        "request"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« étudiant de premier cycle » = « undergraduate » (/ˌʌndərˈɡrædʒuət/). Ex. : « She is an undergraduate at this university. »",
+      "englishTerm": "undergraduate",
+      "phonetic": "/ˌʌndərˈɡrædʒuət/",
+      "audioText": "undergraduate",
+      "hint": "Étudiant qui prépare un premier diplôme universitaire.",
+      "exampleEn": "She is an undergraduate at this university.",
+      "exampleFr": "Elle est étudiante de premier cycle dans cette université."
+    },
+    {
+      "id": "en-010-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Elle est étudiante de premier cycle dans cette université.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "She is an undergraduate at this university.",
+        "She is an undergraduate at this university"
+      ],
+      "explanation_fr": "« She is an undergraduate at this university. » — Elle est étudiante de premier cycle dans cette université.",
+      "englishTerm": "undergraduate",
+      "audioText": "She is an undergraduate at this university.",
+      "exampleEn": "She is an undergraduate at this university.",
+      "exampleFr": "Elle est étudiante de premier cycle dans cette université."
+    },
+    {
+      "id": "en-010-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "étudiant de premier cycle",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "undergraduate"
+      ],
+      "explanation_fr": "« étudiant de premier cycle » = « undergraduate » (/ˌʌndərˈɡrædʒuət/). Ex. : « She is an undergraduate at this university. »",
+      "englishTerm": "undergraduate",
+      "phonetic": "/ˌʌndərˈɡrædʒuət/",
+      "audioText": "undergraduate",
+      "hint": "Exemple : Elle est étudiante de premier cycle dans cette université.",
+      "exampleEn": "She is an undergraduate at this university.",
+      "exampleFr": "Elle est étudiante de premier cycle dans cette université."
+    },
+    {
+      "id": "en-011-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « graduation » ?",
+      "choices": [
+        "obtention du diplôme",
+        "postuler",
+        "entretien",
+        "salaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« graduation » (/ˌɡrædʒuˈeɪʃn/) = obtention du diplôme. Ex. : « My family came to my graduation. » (Ma famille est venue à ma remise de diplôme.)",
+      "englishTerm": "graduation",
+      "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+      "audioText": "graduation",
+      "exampleEn": "My family came to my graduation.",
+      "exampleFr": "Ma famille est venue à ma remise de diplôme."
+    },
+    {
+      "id": "en-011-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « obtention du diplôme » en anglais ?",
+      "choices": [
+        "graduation",
+        "advice",
+        "available",
+        "deadline"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« obtention du diplôme » = « graduation » (/ˌɡrædʒuˈeɪʃn/). Ex. : « My family came to my graduation. »",
+      "englishTerm": "graduation",
+      "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+      "audioText": "graduation",
+      "hint": "Fin des études avec réussite, ou cérémonie de remise des diplômes.",
+      "exampleEn": "My family came to my graduation.",
+      "exampleFr": "Ma famille est venue à ma remise de diplôme."
+    },
+    {
+      "id": "en-011-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "My family came to my ___.",
+      "accepted_answers": [
+        "graduation"
+      ],
+      "explanation_fr": "« My family came to my graduation. » — Ma famille est venue à ma remise de diplôme.",
+      "englishTerm": "graduation",
+      "audioText": "My family came to my graduation.",
+      "exampleEn": "My family came to my graduation.",
+      "exampleFr": "Ma famille est venue à ma remise de diplôme.",
+      "hint": "Traduction : « Ma famille est venue à ma remise de diplôme. »"
+    },
+    {
+      "id": "en-011-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "graduation",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "obtention du diplôme"
+      ],
+      "explanation_fr": "« obtention du diplôme » = « graduation » (/ˌɡrædʒuˈeɪʃn/). Ex. : « My family came to my graduation. »",
+      "englishTerm": "graduation",
+      "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+      "audioText": "graduation",
+      "hint": "Exemple : Ma famille est venue à ma remise de diplôme.",
+      "exampleEn": "My family came to my graduation.",
+      "exampleFr": "Ma famille est venue à ma remise de diplôme."
+    },
+    {
+      "id": "en-012-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « enrol » ?",
+      "choices": [
+        "s'inscrire",
+        "compétence",
+        "réunion",
+        "équipe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« enrol » (/ɪnˈroʊl/) = s'inscrire. Ex. : « I want to enrol in this course. » (Je veux m'inscrire à ce cours.)",
+      "englishTerm": "enrol",
+      "phonetic": "/ɪnˈroʊl/",
+      "audioText": "enrol",
+      "exampleEn": "I want to enrol in this course.",
+      "exampleFr": "Je veux m'inscrire à ce cours."
+    },
+    {
+      "id": "en-012-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « s'inscrire » en anglais ?",
+      "choices": [
+        "enrol",
+        "assignment",
+        "tutorial",
+        "major"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« s'inscrire » = « enrol » (/ɪnˈroʊl/). Ex. : « I want to enrol in this course. »",
+      "englishTerm": "enrol",
+      "phonetic": "/ɪnˈroʊl/",
+      "audioText": "enrol",
+      "hint": "Se faire inscrire à un cours ou dans un établissement (s'écrit aussi « enroll »).",
+      "exampleEn": "I want to enrol in this course.",
+      "exampleFr": "Je veux m'inscrire à ce cours."
+    },
+    {
+      "id": "en-012-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "I want to enrol in this course.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Je veux m'inscrire à ce cours.",
+        "Je veux m'inscrire à ce cours"
+      ],
+      "explanation_fr": "« I want to enrol in this course. » — Je veux m'inscrire à ce cours.",
+      "englishTerm": "enrol",
+      "audioText": "I want to enrol in this course.",
+      "exampleEn": "I want to enrol in this course.",
+      "exampleFr": "Je veux m'inscrire à ce cours."
+    },
+    {
+      "id": "en-012-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "s'inscrire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "enrol"
+      ],
+      "explanation_fr": "« s'inscrire » = « enrol » (/ɪnˈroʊl/). Ex. : « I want to enrol in this course. »",
+      "englishTerm": "enrol",
+      "phonetic": "/ɪnˈroʊl/",
+      "audioText": "enrol",
+      "hint": "Exemple : Je veux m'inscrire à ce cours.",
+      "exampleEn": "I want to enrol in this course.",
+      "exampleFr": "Je veux m'inscrire à ce cours."
+    },
+    {
+      "id": "en-001-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « deadline » signifie « devoir ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « deadline » signifie « date limite », alors que « devoir » se dit « assignment ».",
+      "englishTerm": "deadline",
+      "audioText": "deadline"
+    },
+    {
+      "id": "en-005-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « tutorial » signifie « travaux dirigés ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « tutorial » se traduit bien par « travaux dirigés ». (tutorial = travaux dirigés · course = cours · subject = matière · major = spécialité)",
+      "englishTerm": "tutorial",
+      "audioText": "tutorial"
+    },
+    {
+      "id": "en-009-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « degree » signifie « étudiant de premier cycle ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « degree » signifie « diplôme universitaire », alors que « étudiant de premier cycle » se dit « undergraduate ».",
+      "englishTerm": "degree",
+      "audioText": "degree"
+    },
+    {
+      "id": "en-013-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « tuition fees » ?",
+      "choices": [
+        "frais de scolarité",
+        "chargé de cours",
+        "matière",
+        "étudiant de premier cycle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« tuition fees » (/tuˈɪʃn fiːz/) = frais de scolarité. Ex. : « Tuition fees must be paid in September. » (Les frais de scolarité doivent être payés en septembre.)",
+      "englishTerm": "tuition fees",
+      "phonetic": "/tuˈɪʃn fiːz/",
+      "audioText": "tuition fees",
+      "exampleEn": "Tuition fees must be paid in September.",
+      "exampleFr": "Les frais de scolarité doivent être payés en septembre."
+    },
+    {
+      "id": "en-013-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « frais de scolarité » en anglais ?",
+      "choices": [
+        "tuition fees",
+        "revise",
+        "grade",
+        "research"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« frais de scolarité » = « tuition fees » (/tuˈɪʃn fiːz/). Ex. : « Tuition fees must be paid in September. »",
+      "englishTerm": "tuition fees",
+      "phonetic": "/tuˈɪʃn fiːz/",
+      "audioText": "tuition fees",
+      "hint": "Argent payé pour suivre un enseignement.",
+      "exampleEn": "Tuition fees must be paid in September.",
+      "exampleFr": "Les frais de scolarité doivent être payés en septembre."
+    },
+    {
+      "id": "en-013-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "___ must be paid in September.",
+      "accepted_answers": [
+        "Tuition fees"
+      ],
+      "explanation_fr": "« Tuition fees must be paid in September. » — Les frais de scolarité doivent être payés en septembre.",
+      "englishTerm": "tuition fees",
+      "audioText": "Tuition fees must be paid in September.",
+      "exampleEn": "Tuition fees must be paid in September.",
+      "exampleFr": "Les frais de scolarité doivent être payés en septembre.",
+      "hint": "Traduction : « Les frais de scolarité doivent être payés en septembre. »"
+    },
+    {
+      "id": "en-013-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "frais de scolarité",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "tuition fees"
+      ],
+      "explanation_fr": "« frais de scolarité » = « tuition fees » (/tuˈɪʃn fiːz/). Ex. : « Tuition fees must be paid in September. »",
+      "englishTerm": "tuition fees",
+      "phonetic": "/tuˈɪʃn fiːz/",
+      "audioText": "tuition fees",
+      "hint": "Exemple : Les frais de scolarité doivent être payés en septembre.",
+      "exampleEn": "Tuition fees must be paid in September.",
+      "exampleFr": "Les frais de scolarité doivent être payés en septembre."
+    },
+    {
+      "id": "en-014-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « scholarship » ?",
+      "choices": [
+        "bourse d'études",
+        "obtention du diplôme",
+        "emprunter",
+        "emploi du temps"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« scholarship » (/ˈskɑːlərʃɪp/) = bourse d'études. Ex. : « She won a scholarship to study abroad. » (Elle a obtenu une bourse pour étudier à l'étranger.)",
+      "englishTerm": "scholarship",
+      "phonetic": "/ˈskɑːlərʃɪp/",
+      "audioText": "scholarship",
+      "exampleEn": "She won a scholarship to study abroad.",
+      "exampleFr": "Elle a obtenu une bourse pour étudier à l'étranger."
+    },
+    {
+      "id": "en-014-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bourse d'études » en anglais ?",
+      "choices": [
+        "scholarship",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bourse d'études » = « scholarship » (/ˈskɑːlərʃɪp/). Ex. : « She won a scholarship to study abroad. »",
+      "englishTerm": "scholarship",
+      "phonetic": "/ˈskɑːlərʃɪp/",
+      "audioText": "scholarship",
+      "hint": "Aide financière accordée pour étudier.",
+      "exampleEn": "She won a scholarship to study abroad.",
+      "exampleFr": "Elle a obtenu une bourse pour étudier à l'étranger."
+    },
+    {
+      "id": "en-014-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Elle a obtenu une bourse pour étudier à l'étranger.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "She won a scholarship to study abroad.",
+        "She won a scholarship to study abroad"
+      ],
+      "explanation_fr": "« She won a scholarship to study abroad. » — Elle a obtenu une bourse pour étudier à l'étranger.",
+      "englishTerm": "scholarship",
+      "audioText": "She won a scholarship to study abroad.",
+      "exampleEn": "She won a scholarship to study abroad.",
+      "exampleFr": "Elle a obtenu une bourse pour étudier à l'étranger."
+    },
+    {
+      "id": "en-014-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "scholarship",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "bourse d'études"
+      ],
+      "explanation_fr": "« bourse d'études » = « scholarship » (/ˈskɑːlərʃɪp/). Ex. : « She won a scholarship to study abroad. »",
+      "englishTerm": "scholarship",
+      "phonetic": "/ˈskɑːlərʃɪp/",
+      "audioText": "scholarship",
+      "hint": "Exemple : Elle a obtenu une bourse pour étudier à l'étranger.",
+      "exampleEn": "She won a scholarship to study abroad.",
+      "exampleFr": "Elle a obtenu une bourse pour étudier à l'étranger."
+    },
+    {
+      "id": "en-015-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « campus » ?",
+      "choices": [
+        "campus",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« campus » (/ˈkæmpəs/) = campus. Ex. : « The library is on campus. » (La bibliothèque est sur le campus.)",
+      "englishTerm": "campus",
+      "phonetic": "/ˈkæmpəs/",
+      "audioText": "campus",
+      "exampleEn": "The library is on campus.",
+      "exampleFr": "La bibliothèque est sur le campus."
+    },
+    {
+      "id": "en-015-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « campus » en anglais ?",
+      "choices": [
+        "campus",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« campus » = « campus » (/ˈkæmpəs/). Ex. : « The library is on campus. »",
+      "englishTerm": "campus",
+      "phonetic": "/ˈkæmpəs/",
+      "audioText": "campus",
+      "hint": "Terrain et bâtiments d'une université.",
+      "exampleEn": "The library is on campus.",
+      "exampleFr": "La bibliothèque est sur le campus."
+    },
+    {
+      "id": "en-015-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The library is on ___.",
+      "accepted_answers": [
+        "campus"
+      ],
+      "explanation_fr": "« The library is on campus. » — La bibliothèque est sur le campus.",
+      "englishTerm": "campus",
+      "audioText": "The library is on campus.",
+      "exampleEn": "The library is on campus.",
+      "exampleFr": "La bibliothèque est sur le campus.",
+      "hint": "Traduction : « La bibliothèque est sur le campus. »"
+    },
+    {
+      "id": "en-015-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "campus",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "campus"
+      ],
+      "explanation_fr": "« campus » = « campus » (/ˈkæmpəs/). Ex. : « The library is on campus. »",
+      "englishTerm": "campus",
+      "phonetic": "/ˈkæmpəs/",
+      "audioText": "campus",
+      "hint": "Exemple : La bibliothèque est sur le campus.",
+      "exampleEn": "The library is on campus.",
+      "exampleFr": "La bibliothèque est sur le campus."
+    },
+    {
+      "id": "en-016-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « library » ?",
+      "choices": [
+        "bibliothèque",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« library » (/ˈlaɪbreri/) = bibliothèque. Ex. : « I study in the library. » (J'étudie à la bibliothèque.)",
+      "englishTerm": "library",
+      "phonetic": "/ˈlaɪbreri/",
+      "audioText": "library",
+      "exampleEn": "I study in the library.",
+      "exampleFr": "J'étudie à la bibliothèque."
+    },
+    {
+      "id": "en-016-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bibliothèque » en anglais ?",
+      "choices": [
+        "library",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bibliothèque » = « library » (/ˈlaɪbreri/). Ex. : « I study in the library. »",
+      "englishTerm": "library",
+      "phonetic": "/ˈlaɪbreri/",
+      "audioText": "library",
+      "hint": "Lieu où l'on consulte et emprunte des livres.",
+      "exampleEn": "I study in the library.",
+      "exampleFr": "J'étudie à la bibliothèque."
+    },
+    {
+      "id": "en-016-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "I study in the library.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "J'étudie à la bibliothèque.",
+        "J'étudie à la bibliothèque"
+      ],
+      "explanation_fr": "« I study in the library. » — J'étudie à la bibliothèque.",
+      "englishTerm": "library",
+      "audioText": "I study in the library.",
+      "exampleEn": "I study in the library.",
+      "exampleFr": "J'étudie à la bibliothèque."
+    },
+    {
+      "id": "en-016-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "bibliothèque",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "library"
+      ],
+      "explanation_fr": "« bibliothèque » = « library » (/ˈlaɪbreri/). Ex. : « I study in the library. »",
+      "englishTerm": "library",
+      "phonetic": "/ˈlaɪbreri/",
+      "audioText": "library",
+      "hint": "Exemple : J'étudie à la bibliothèque.",
+      "exampleEn": "I study in the library.",
+      "exampleFr": "J'étudie à la bibliothèque."
+    },
+    {
+      "id": "en-017-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « borrow » ?",
+      "choices": [
+        "emprunter",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« borrow » (/ˈbɑːroʊ/) = emprunter. Ex. : « Can I borrow your pen? » (Puis-je emprunter ton stylo ?)",
+      "englishTerm": "borrow",
+      "phonetic": "/ˈbɑːroʊ/",
+      "audioText": "borrow",
+      "exampleEn": "Can I borrow your pen?",
+      "exampleFr": "Puis-je emprunter ton stylo ?"
+    },
+    {
+      "id": "en-017-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « emprunter » en anglais ?",
+      "choices": [
+        "borrow",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« emprunter » = « borrow » (/ˈbɑːroʊ/). Ex. : « Can I borrow your pen? »",
+      "englishTerm": "borrow",
+      "phonetic": "/ˈbɑːroʊ/",
+      "audioText": "borrow",
+      "hint": "Prendre quelque chose pour un temps avant de le rendre.",
+      "exampleEn": "Can I borrow your pen?",
+      "exampleFr": "Puis-je emprunter ton stylo ?"
+    },
+    {
+      "id": "en-017-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Can I ___ your pen?",
+      "accepted_answers": [
+        "borrow"
+      ],
+      "explanation_fr": "« Can I borrow your pen? » — Puis-je emprunter ton stylo ?",
+      "englishTerm": "borrow",
+      "audioText": "Can I borrow your pen?",
+      "exampleEn": "Can I borrow your pen?",
+      "exampleFr": "Puis-je emprunter ton stylo ?",
+      "hint": "Traduction : « Puis-je emprunter ton stylo ? »"
+    },
+    {
+      "id": "en-017-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "borrow",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "emprunter"
+      ],
+      "explanation_fr": "« emprunter » = « borrow » (/ˈbɑːroʊ/). Ex. : « Can I borrow your pen? »",
+      "englishTerm": "borrow",
+      "phonetic": "/ˈbɑːroʊ/",
+      "audioText": "borrow",
+      "hint": "Exemple : Puis-je emprunter ton stylo ?",
+      "exampleEn": "Can I borrow your pen?",
+      "exampleFr": "Puis-je emprunter ton stylo ?"
+    },
+    {
+      "id": "en-018-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « textbook » ?",
+      "choices": [
+        "manuel",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« textbook » (/ˈtekstbʊk/) = manuel. Ex. : « Open your textbook to page ten. » (Ouvrez votre manuel à la page dix.)",
+      "englishTerm": "textbook",
+      "phonetic": "/ˈtekstbʊk/",
+      "audioText": "textbook",
+      "exampleEn": "Open your textbook to page ten.",
+      "exampleFr": "Ouvrez votre manuel à la page dix."
+    },
+    {
+      "id": "en-018-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « manuel » en anglais ?",
+      "choices": [
+        "textbook",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« manuel » = « textbook » (/ˈtekstbʊk/). Ex. : « Open your textbook to page ten. »",
+      "englishTerm": "textbook",
+      "phonetic": "/ˈtekstbʊk/",
+      "audioText": "textbook",
+      "hint": "Livre utilisé pour étudier une matière.",
+      "exampleEn": "Open your textbook to page ten.",
+      "exampleFr": "Ouvrez votre manuel à la page dix."
+    },
+    {
+      "id": "en-018-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Ouvrez votre manuel à la page dix.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Open your textbook to page ten.",
+        "Open your textbook to page ten"
+      ],
+      "explanation_fr": "« Open your textbook to page ten. » — Ouvrez votre manuel à la page dix.",
+      "englishTerm": "textbook",
+      "audioText": "Open your textbook to page ten.",
+      "exampleEn": "Open your textbook to page ten.",
+      "exampleFr": "Ouvrez votre manuel à la page dix."
+    },
+    {
+      "id": "en-018-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "manuel",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "textbook"
+      ],
+      "explanation_fr": "« manuel » = « textbook » (/ˈtekstbʊk/). Ex. : « Open your textbook to page ten. »",
+      "englishTerm": "textbook",
+      "phonetic": "/ˈtekstbʊk/",
+      "audioText": "textbook",
+      "hint": "Exemple : Ouvrez votre manuel à la page dix.",
+      "exampleEn": "Open your textbook to page ten.",
+      "exampleFr": "Ouvrez votre manuel à la page dix."
+    },
+    {
+      "id": "en-019-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « notes » ?",
+      "choices": [
+        "notes de cours",
+        "espèces",
+        "dépenser",
+        "repas"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« notes » (/noʊts/) = notes de cours. Ex. : « I took notes during the class. » (J'ai pris des notes pendant le cours.)",
+      "englishTerm": "notes",
+      "phonetic": "/noʊts/",
+      "audioText": "notes",
+      "exampleEn": "I took notes during the class.",
+      "exampleFr": "J'ai pris des notes pendant le cours."
+    },
+    {
+      "id": "en-019-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « notes de cours » en anglais ?",
+      "choices": [
+        "notes",
+        "tired",
+        "queue",
+        "application"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« notes de cours » = « notes » (/noʊts/). Ex. : « I took notes during the class. »",
+      "englishTerm": "notes",
+      "phonetic": "/noʊts/",
+      "audioText": "notes",
+      "hint": "Ce que l'on écrit pour se souvenir d'un cours.",
+      "exampleEn": "I took notes during the class.",
+      "exampleFr": "J'ai pris des notes pendant le cours."
+    },
+    {
+      "id": "en-019-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I took ___ during the class.",
+      "accepted_answers": [
+        "notes"
+      ],
+      "explanation_fr": "« I took notes during the class. » — J'ai pris des notes pendant le cours.",
+      "englishTerm": "notes",
+      "audioText": "I took notes during the class.",
+      "exampleEn": "I took notes during the class.",
+      "exampleFr": "J'ai pris des notes pendant le cours.",
+      "hint": "Traduction : « J'ai pris des notes pendant le cours. »"
+    },
+    {
+      "id": "en-019-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "notes de cours",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "notes"
+      ],
+      "explanation_fr": "« notes de cours » = « notes » (/noʊts/). Ex. : « I took notes during the class. »",
+      "englishTerm": "notes",
+      "phonetic": "/noʊts/",
+      "audioText": "notes",
+      "hint": "Exemple : J'ai pris des notes pendant le cours.",
+      "exampleEn": "I took notes during the class.",
+      "exampleFr": "J'ai pris des notes pendant le cours."
+    },
+    {
+      "id": "en-020-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « timetable » ?",
+      "choices": [
+        "emploi du temps",
+        "cuisiner",
+        "meubles",
+        "trajet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« timetable » (/ˈtaɪmteɪbl/) = emploi du temps. Ex. : « Check the timetable for your classes. » (Consultez l'emploi du temps pour vos cours.)",
+      "englishTerm": "timetable",
+      "phonetic": "/ˈtaɪmteɪbl/",
+      "audioText": "timetable",
+      "exampleEn": "Check the timetable for your classes.",
+      "exampleFr": "Consultez l'emploi du temps pour vos cours."
+    },
+    {
+      "id": "en-020-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « emploi du temps » en anglais ?",
+      "choices": [
+        "timetable",
+        "apply",
+        "interview",
+        "salary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« emploi du temps » = « timetable » (/ˈtaɪmteɪbl/). Ex. : « Check the timetable for your classes. »",
+      "englishTerm": "timetable",
+      "phonetic": "/ˈtaɪmteɪbl/",
+      "audioText": "timetable",
+      "hint": "Liste des heures de cours ou d'activités.",
+      "exampleEn": "Check the timetable for your classes.",
+      "exampleFr": "Consultez l'emploi du temps pour vos cours."
+    },
+    {
+      "id": "en-020-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Check the timetable for your classes.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Consultez l'emploi du temps pour vos cours.",
+        "Consultez l'emploi du temps pour vos cours"
+      ],
+      "explanation_fr": "« Check the timetable for your classes. » — Consultez l'emploi du temps pour vos cours.",
+      "englishTerm": "timetable",
+      "audioText": "Check the timetable for your classes.",
+      "exampleEn": "Check the timetable for your classes.",
+      "exampleFr": "Consultez l'emploi du temps pour vos cours."
+    },
+    {
+      "id": "en-020-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "timetable",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "emploi du temps"
+      ],
+      "explanation_fr": "« emploi du temps » = « timetable » (/ˈtaɪmteɪbl/). Ex. : « Check the timetable for your classes. »",
+      "englishTerm": "timetable",
+      "phonetic": "/ˈtaɪmteɪbl/",
+      "audioText": "timetable",
+      "hint": "Exemple : Consultez l'emploi du temps pour vos cours.",
+      "exampleEn": "Check the timetable for your classes.",
+      "exampleFr": "Consultez l'emploi du temps pour vos cours."
+    },
+    {
+      "id": "en-021-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « semester » ?",
+      "choices": [
+        "semestre",
+        "billet",
+        "temps (météo)",
+        "pharmacie"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« semester » (/səˈmestər/) = semestre. Ex. : « The second semester begins in February. » (Le second semestre commence en février.)",
+      "englishTerm": "semester",
+      "phonetic": "/səˈmestər/",
+      "audioText": "semester",
+      "exampleEn": "The second semester begins in February.",
+      "exampleFr": "Le second semestre commence en février."
+    },
+    {
+      "id": "en-021-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « semestre » en anglais ?",
+      "choices": [
+        "semester",
+        "skill",
+        "meeting",
+        "team"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« semestre » = « semester » (/səˈmestər/). Ex. : « The second semester begins in February. »",
+      "englishTerm": "semester",
+      "phonetic": "/səˈmestər/",
+      "audioText": "semester",
+      "hint": "Une des deux grandes périodes de l'année universitaire.",
+      "exampleEn": "The second semester begins in February.",
+      "exampleFr": "Le second semestre commence en février."
+    },
+    {
+      "id": "en-021-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The second ___ begins in February.",
+      "accepted_answers": [
+        "semester"
+      ],
+      "explanation_fr": "« The second semester begins in February. » — Le second semestre commence en février.",
+      "englishTerm": "semester",
+      "audioText": "The second semester begins in February.",
+      "exampleEn": "The second semester begins in February.",
+      "exampleFr": "Le second semestre commence en février.",
+      "hint": "Traduction : « Le second semestre commence en février. »"
+    },
+    {
+      "id": "en-021-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "semestre",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "semester"
+      ],
+      "explanation_fr": "« semestre » = « semester » (/səˈmestər/). Ex. : « The second semester begins in February. »",
+      "englishTerm": "semester",
+      "phonetic": "/səˈmestər/",
+      "audioText": "semester",
+      "hint": "Exemple : Le second semestre commence en février.",
+      "exampleEn": "The second semester begins in February.",
+      "exampleFr": "Le second semestre commence en février."
+    },
+    {
+      "id": "en-022-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « attendance » ?",
+      "choices": [
+        "assiduité",
+        "fatigué",
+        "file d'attente",
+        "candidature"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« attendance » (/əˈtendəns/) = assiduité. Ex. : « Attendance is compulsory. » (La présence est obligatoire.)",
+      "englishTerm": "attendance",
+      "phonetic": "/əˈtendəns/",
+      "audioText": "attendance",
+      "exampleEn": "Attendance is compulsory.",
+      "exampleFr": "La présence est obligatoire."
+    },
+    {
+      "id": "en-022-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « assiduité » en anglais ?",
+      "choices": [
+        "attendance",
+        "manager",
+        "email",
+        "request"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« assiduité » = « attendance » (/əˈtendəns/). Ex. : « Attendance is compulsory. »",
+      "englishTerm": "attendance",
+      "phonetic": "/əˈtendəns/",
+      "audioText": "attendance",
+      "hint": "Fait d'être présent aux cours.",
+      "exampleEn": "Attendance is compulsory.",
+      "exampleFr": "La présence est obligatoire."
+    },
+    {
+      "id": "en-022-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "La présence est obligatoire.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Attendance is compulsory.",
+        "Attendance is compulsory"
+      ],
+      "explanation_fr": "« Attendance is compulsory. » — La présence est obligatoire.",
+      "englishTerm": "attendance",
+      "audioText": "Attendance is compulsory.",
+      "exampleEn": "Attendance is compulsory.",
+      "exampleFr": "La présence est obligatoire."
+    },
+    {
+      "id": "en-022-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "assiduité",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "attendance"
+      ],
+      "explanation_fr": "« assiduité » = « attendance » (/əˈtendəns/). Ex. : « Attendance is compulsory. »",
+      "englishTerm": "attendance",
+      "phonetic": "/əˈtendəns/",
+      "audioText": "attendance",
+      "hint": "Exemple : La présence est obligatoire.",
+      "exampleEn": "Attendance is compulsory.",
+      "exampleFr": "La présence est obligatoire."
+    },
+    {
+      "id": "en-023-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « attend » ?",
+      "choices": [
+        "assister à",
+        "postuler",
+        "entretien",
+        "salaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« attend » (/əˈtend/) = assister à. Ex. : « I attend classes every day. » (J'assiste aux cours tous les jours.)",
+      "englishTerm": "attend",
+      "phonetic": "/əˈtend/",
+      "audioText": "attend",
+      "exampleEn": "I attend classes every day.",
+      "exampleFr": "J'assiste aux cours tous les jours."
+    },
+    {
+      "id": "en-023-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « assister à » en anglais ?",
+      "choices": [
+        "attend",
+        "advice",
+        "available",
+        "tuition fees"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« assister à » = « attend » (/əˈtend/). Ex. : « I attend classes every day. »",
+      "englishTerm": "attend",
+      "phonetic": "/əˈtend/",
+      "audioText": "attend",
+      "hint": "Être présent à un cours ou à un événement.",
+      "exampleEn": "I attend classes every day.",
+      "exampleFr": "J'assiste aux cours tous les jours."
+    },
+    {
+      "id": "en-023-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I ___ classes every day.",
+      "accepted_answers": [
+        "attend"
+      ],
+      "explanation_fr": "« I attend classes every day. » — J'assiste aux cours tous les jours.",
+      "englishTerm": "attend",
+      "audioText": "I attend classes every day.",
+      "exampleEn": "I attend classes every day.",
+      "exampleFr": "J'assiste aux cours tous les jours.",
+      "hint": "Traduction : « J'assiste aux cours tous les jours. »"
+    },
+    {
+      "id": "en-023-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "attend",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "assister à"
+      ],
+      "explanation_fr": "« assister à » = « attend » (/əˈtend/). Ex. : « I attend classes every day. »",
+      "englishTerm": "attend",
+      "phonetic": "/əˈtend/",
+      "audioText": "attend",
+      "hint": "Exemple : J'assiste aux cours tous les jours.",
+      "exampleEn": "I attend classes every day.",
+      "exampleFr": "J'assiste aux cours tous les jours."
+    },
+    {
+      "id": "en-024-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « exam » ?",
+      "choices": [
+        "examen",
+        "compétence",
+        "réunion",
+        "équipe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« exam » (/ɪɡˈzæm/) = examen. Ex. : « The exam lasts two hours. » (L'examen dure deux heures.)",
+      "englishTerm": "exam",
+      "phonetic": "/ɪɡˈzæm/",
+      "audioText": "exam",
+      "exampleEn": "The exam lasts two hours.",
+      "exampleFr": "L'examen dure deux heures."
+    },
+    {
+      "id": "en-024-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « examen » en anglais ?",
+      "choices": [
+        "exam",
+        "scholarship",
+        "borrow",
+        "timetable"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« examen » = « exam » (/ɪɡˈzæm/). Ex. : « The exam lasts two hours. »",
+      "englishTerm": "exam",
+      "phonetic": "/ɪɡˈzæm/",
+      "audioText": "exam",
+      "hint": "Épreuve qui évalue les connaissances.",
+      "exampleEn": "The exam lasts two hours.",
+      "exampleFr": "L'examen dure deux heures."
+    },
+    {
+      "id": "en-024-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "The exam lasts two hours.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "L'examen dure deux heures.",
+        "L'examen dure deux heures"
+      ],
+      "explanation_fr": "« The exam lasts two hours. » — L'examen dure deux heures.",
+      "englishTerm": "exam",
+      "audioText": "The exam lasts two hours.",
+      "exampleEn": "The exam lasts two hours.",
+      "exampleFr": "L'examen dure deux heures."
+    },
+    {
+      "id": "en-024-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "examen",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "exam"
+      ],
+      "explanation_fr": "« examen » = « exam » (/ɪɡˈzæm/). Ex. : « The exam lasts two hours. »",
+      "englishTerm": "exam",
+      "phonetic": "/ɪɡˈzæm/",
+      "audioText": "exam",
+      "hint": "Exemple : L'examen dure deux heures.",
+      "exampleEn": "The exam lasts two hours.",
+      "exampleFr": "L'examen dure deux heures."
+    },
+    {
+      "id": "en-013-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « tuition fees » signifie « frais de scolarité ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « tuition fees » se traduit bien par « frais de scolarité ». (tuition fees = frais de scolarité · scholarship = bourse d'études · campus = campus · library = bibliothèque)",
+      "englishTerm": "tuition fees",
+      "audioText": "tuition fees"
+    },
+    {
+      "id": "en-017-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « borrow » signifie « manuel ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « borrow » signifie « emprunter », alors que « manuel » se dit « textbook ».",
+      "englishTerm": "borrow",
+      "audioText": "borrow"
+    },
+    {
+      "id": "en-021-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « semester » signifie « semestre ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « semester » se traduit bien par « semestre ». (semester = semestre · attendance = assiduité · attend = assister à · exam = examen)",
+      "englishTerm": "semester",
+      "audioText": "semester"
+    },
+    {
+      "id": "en-025-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « revise » ?",
+      "choices": [
+        "réviser",
+        "travaux dirigés",
+        "spécialité",
+        "obtention du diplôme"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« revise » (/rɪˈvaɪz/) = réviser. Ex. : « I need to revise for the test. » (Je dois réviser pour le contrôle.)",
+      "englishTerm": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "audioText": "revise",
+      "exampleEn": "I need to revise for the test.",
+      "exampleFr": "Je dois réviser pour le contrôle."
+    },
+    {
+      "id": "en-025-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réviser » en anglais ?",
+      "choices": [
+        "revise",
+        "pass",
+        "essay",
+        "summary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« réviser » = « revise » (/rɪˈvaɪz/). Ex. : « I need to revise for the test. »",
+      "englishTerm": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "audioText": "revise",
+      "hint": "Revoir une matière avant un examen (usage surtout britannique).",
+      "exampleEn": "I need to revise for the test.",
+      "exampleFr": "Je dois réviser pour le contrôle."
+    },
+    {
+      "id": "en-025-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I need to ___ for the test.",
+      "accepted_answers": [
+        "revise"
+      ],
+      "explanation_fr": "« I need to revise for the test. » — Je dois réviser pour le contrôle.",
+      "englishTerm": "revise",
+      "audioText": "I need to revise for the test.",
+      "exampleEn": "I need to revise for the test.",
+      "exampleFr": "Je dois réviser pour le contrôle.",
+      "hint": "Traduction : « Je dois réviser pour le contrôle. »"
+    },
+    {
+      "id": "en-025-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "réviser",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "revise"
+      ],
+      "explanation_fr": "« réviser » = « revise » (/rɪˈvaɪz/). Ex. : « I need to revise for the test. »",
+      "englishTerm": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "audioText": "revise",
+      "hint": "Exemple : Je dois réviser pour le contrôle.",
+      "exampleEn": "I need to revise for the test.",
+      "exampleFr": "Je dois réviser pour le contrôle."
+    },
+    {
+      "id": "en-026-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « pass » ?",
+      "choices": [
+        "réussir",
+        "s'inscrire",
+        "campus",
+        "manuel"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« pass » (/pæs/) = réussir. Ex. : « I hope to pass my exams. » (J'espère réussir mes examens.)",
+      "englishTerm": "pass",
+      "phonetic": "/pæs/",
+      "audioText": "pass",
+      "exampleEn": "I hope to pass my exams.",
+      "exampleFr": "J'espère réussir mes examens."
+    },
+    {
+      "id": "en-026-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réussir » en anglais ?",
+      "choices": [
+        "pass",
+        "improve",
+        "rent",
+        "neighbour"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« réussir » = « pass » (/pæs/). Ex. : « I hope to pass my exams. »",
+      "englishTerm": "pass",
+      "phonetic": "/pæs/",
+      "audioText": "pass",
+      "hint": "Obtenir un résultat suffisant à un examen.",
+      "exampleEn": "I hope to pass my exams.",
+      "exampleFr": "J'espère réussir mes examens."
+    },
+    {
+      "id": "en-026-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "J'espère réussir mes examens.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I hope to pass my exams.",
+        "I hope to pass my exams"
+      ],
+      "explanation_fr": "« I hope to pass my exams. » — J'espère réussir mes examens.",
+      "englishTerm": "pass",
+      "audioText": "I hope to pass my exams.",
+      "exampleEn": "I hope to pass my exams.",
+      "exampleFr": "J'espère réussir mes examens."
+    },
+    {
+      "id": "en-026-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "pass",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "réussir"
+      ],
+      "explanation_fr": "« réussir » = « pass » (/pæs/). Ex. : « I hope to pass my exams. »",
+      "englishTerm": "pass",
+      "phonetic": "/pæs/",
+      "audioText": "pass",
+      "hint": "Exemple : J'espère réussir mes examens.",
+      "exampleEn": "I hope to pass my exams.",
+      "exampleFr": "J'espère réussir mes examens."
+    },
+    {
+      "id": "en-027-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « fail » ?",
+      "choices": [
+        "échouer",
+        "notes de cours",
+        "assiduité",
+        "réviser"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« fail » (/feɪl/) = échouer. Ex. : « If you fail the test, you can try again. » (Si tu échoues au contrôle, tu peux réessayer.)",
+      "englishTerm": "fail",
+      "phonetic": "/feɪl/",
+      "audioText": "fail",
+      "exampleEn": "If you fail the test, you can try again.",
+      "exampleFr": "Si tu échoues au contrôle, tu peux réessayer."
+    },
+    {
+      "id": "en-027-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « échouer » en anglais ?",
+      "choices": [
+        "fail",
+        "appointment",
+        "price",
+        "cash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« échouer » = « fail » (/feɪl/). Ex. : « If you fail the test, you can try again. »",
+      "englishTerm": "fail",
+      "phonetic": "/feɪl/",
+      "audioText": "fail",
+      "hint": "Ne pas réussir.",
+      "exampleEn": "If you fail the test, you can try again.",
+      "exampleFr": "Si tu échoues au contrôle, tu peux réessayer."
+    },
+    {
+      "id": "en-027-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "échouer",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "fail"
+      ],
+      "explanation_fr": "« échouer » = « fail » (/feɪl/). Ex. : « If you fail the test, you can try again. »",
+      "englishTerm": "fail",
+      "phonetic": "/feɪl/",
+      "audioText": "fail",
+      "hint": "Exemple : Si tu échoues au contrôle, tu peux réessayer.",
+      "exampleEn": "If you fail the test, you can try again.",
+      "exampleFr": "Si tu échoues au contrôle, tu peux réessayer."
+    },
+    {
+      "id": "en-028-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « grade » ?",
+      "choices": [
+        "note",
+        "réussir",
+        "dissertation",
+        "résumé"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« grade » (/ɡreɪd/) = note. Ex. : « She got a good grade in chemistry. » (Elle a eu une bonne note en chimie.)",
+      "englishTerm": "grade",
+      "phonetic": "/ɡreɪd/",
+      "audioText": "grade",
+      "exampleEn": "She got a good grade in chemistry.",
+      "exampleFr": "Elle a eu une bonne note en chimie."
+    },
+    {
+      "id": "en-028-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « note » en anglais ?",
+      "choices": [
+        "grade",
+        "change",
+        "lend",
+        "cook"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« note » = « grade » (/ɡreɪd/). Ex. : « She got a good grade in chemistry. »",
+      "englishTerm": "grade",
+      "phonetic": "/ɡreɪd/",
+      "audioText": "grade",
+      "hint": "Résultat donné à un travail ou à un examen.",
+      "exampleEn": "She got a good grade in chemistry.",
+      "exampleFr": "Elle a eu une bonne note en chimie."
+    },
+    {
+      "id": "en-028-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "She got a good ___ in chemistry.",
+      "accepted_answers": [
+        "grade"
+      ],
+      "explanation_fr": "« She got a good grade in chemistry. » — Elle a eu une bonne note en chimie.",
+      "englishTerm": "grade",
+      "audioText": "She got a good grade in chemistry.",
+      "exampleEn": "She got a good grade in chemistry.",
+      "exampleFr": "Elle a eu une bonne note en chimie.",
+      "hint": "Traduction : « Elle a eu une bonne note en chimie. »"
+    },
+    {
+      "id": "en-028-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "note",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "grade"
+      ],
+      "explanation_fr": "« note » = « grade » (/ɡreɪd/). Ex. : « She got a good grade in chemistry. »",
+      "englishTerm": "grade",
+      "phonetic": "/ɡreɪd/",
+      "audioText": "grade",
+      "hint": "Exemple : Elle a eu une bonne note en chimie.",
+      "exampleEn": "She got a good grade in chemistry.",
+      "exampleFr": "Elle a eu une bonne note en chimie."
+    },
+    {
+      "id": "en-029-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « essay » ?",
+      "choices": [
+        "dissertation",
+        "améliorer",
+        "loyer",
+        "voisin"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« essay » (/ˈeseɪ/) = dissertation. Ex. : « Write an essay of five hundred words. » (Rédigez une dissertation de cinq cents mots.)",
+      "englishTerm": "essay",
+      "phonetic": "/ˈeseɪ/",
+      "audioText": "essay",
+      "exampleEn": "Write an essay of five hundred words.",
+      "exampleFr": "Rédigez une dissertation de cinq cents mots."
+    },
+    {
+      "id": "en-029-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « dissertation » en anglais ?",
+      "choices": [
+        "essay",
+        "laundry",
+        "key",
+        "ticket"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« dissertation » = « essay » (/ˈeseɪ/). Ex. : « Write an essay of five hundred words. »",
+      "englishTerm": "essay",
+      "phonetic": "/ˈeseɪ/",
+      "audioText": "essay",
+      "hint": "Texte rédigé qui traite un sujet.",
+      "exampleEn": "Write an essay of five hundred words.",
+      "exampleFr": "Rédigez une dissertation de cinq cents mots."
+    },
+    {
+      "id": "en-029-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Write an essay of five hundred words.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Rédigez une dissertation de cinq cents mots.",
+        "Rédigez une dissertation de cinq cents mots"
+      ],
+      "explanation_fr": "« Write an essay of five hundred words. » — Rédigez une dissertation de cinq cents mots.",
+      "englishTerm": "essay",
+      "audioText": "Write an essay of five hundred words.",
+      "exampleEn": "Write an essay of five hundred words.",
+      "exampleFr": "Rédigez une dissertation de cinq cents mots."
+    },
+    {
+      "id": "en-029-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "essay",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "dissertation"
+      ],
+      "explanation_fr": "« dissertation » = « essay » (/ˈeseɪ/). Ex. : « Write an essay of five hundred words. »",
+      "englishTerm": "essay",
+      "phonetic": "/ˈeseɪ/",
+      "audioText": "essay",
+      "hint": "Exemple : Rédigez une dissertation de cinq cents mots.",
+      "exampleEn": "Write an essay of five hundred words.",
+      "exampleFr": "Rédigez une dissertation de cinq cents mots."
+    },
+    {
+      "id": "en-030-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « thesis » ?",
+      "choices": [
+        "mémoire ou thèse",
+        "rendez-vous",
+        "prix",
+        "espèces"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« thesis » (/ˈθiːsɪs/) = mémoire ou thèse. Ex. : « He is writing his thesis. » (Il rédige son mémoire.)",
+      "englishTerm": "thesis",
+      "phonetic": "/ˈθiːsɪs/",
+      "audioText": "thesis",
+      "exampleEn": "He is writing his thesis.",
+      "exampleFr": "Il rédige son mémoire."
+    },
+    {
+      "id": "en-030-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « mémoire ou thèse » en anglais ?",
+      "choices": [
+        "thesis",
+        "delay",
+        "health",
+        "tired"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« mémoire ou thèse » = « thesis » (/ˈθiːsɪs/). Ex. : « He is writing his thesis. »",
+      "englishTerm": "thesis",
+      "phonetic": "/ˈθiːsɪs/",
+      "audioText": "thesis",
+      "hint": "Long travail de recherche présenté pour obtenir un diplôme.",
+      "exampleEn": "He is writing his thesis.",
+      "exampleFr": "Il rédige son mémoire."
+    },
+    {
+      "id": "en-030-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "He is writing his ___.",
+      "accepted_answers": [
+        "thesis"
+      ],
+      "explanation_fr": "« He is writing his thesis. » — Il rédige son mémoire.",
+      "englishTerm": "thesis",
+      "audioText": "He is writing his thesis.",
+      "exampleEn": "He is writing his thesis.",
+      "exampleFr": "Il rédige son mémoire.",
+      "hint": "Traduction : « Il rédige son mémoire. »"
+    },
+    {
+      "id": "en-030-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "mémoire ou thèse",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "thesis"
+      ],
+      "explanation_fr": "« mémoire ou thèse » = « thesis » (/ˈθiːsɪs/). Ex. : « He is writing his thesis. »",
+      "englishTerm": "thesis",
+      "phonetic": "/ˈθiːsɪs/",
+      "audioText": "thesis",
+      "hint": "Exemple : Il rédige son mémoire.",
+      "exampleEn": "He is writing his thesis.",
+      "exampleFr": "Il rédige son mémoire."
+    },
+    {
+      "id": "en-031-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « research » ?",
+      "choices": [
+        "recherche",
+        "monnaie rendue",
+        "prêter",
+        "cuisiner"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« research » (/rɪˈsɜːrtʃ/) = recherche. Ex. : « Her research is about water quality. » (Sa recherche porte sur la qualité de l'eau.)",
+      "englishTerm": "research",
+      "phonetic": "/rɪˈsɜːrtʃ/",
+      "audioText": "research",
+      "exampleEn": "Her research is about water quality.",
+      "exampleFr": "Sa recherche porte sur la qualité de l'eau."
+    },
+    {
+      "id": "en-031-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « recherche » en anglais ?",
+      "choices": [
+        "research",
+        "busy",
+        "job",
+        "apply"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« recherche » = « research » (/rɪˈsɜːrtʃ/). Ex. : « Her research is about water quality. »",
+      "englishTerm": "research",
+      "phonetic": "/rɪˈsɜːrtʃ/",
+      "audioText": "research",
+      "hint": "Étude menée pour découvrir ou vérifier des informations.",
+      "exampleEn": "Her research is about water quality.",
+      "exampleFr": "Sa recherche porte sur la qualité de l'eau."
+    },
+    {
+      "id": "en-031-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Sa recherche porte sur la qualité de l'eau.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Her research is about water quality.",
+        "Her research is about water quality"
+      ],
+      "explanation_fr": "« Her research is about water quality. » — Sa recherche porte sur la qualité de l'eau.",
+      "englishTerm": "research",
+      "audioText": "Her research is about water quality.",
+      "exampleEn": "Her research is about water quality.",
+      "exampleFr": "Sa recherche porte sur la qualité de l'eau."
+    },
+    {
+      "id": "en-031-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "recherche",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "research"
+      ],
+      "explanation_fr": "« recherche » = « research » (/rɪˈsɜːrtʃ/). Ex. : « Her research is about water quality. »",
+      "englishTerm": "research",
+      "phonetic": "/rɪˈsɜːrtʃ/",
+      "audioText": "research",
+      "hint": "Exemple : Sa recherche porte sur la qualité de l'eau.",
+      "exampleEn": "Her research is about water quality.",
+      "exampleFr": "Sa recherche porte sur la qualité de l'eau."
+    },
+    {
+      "id": "en-032-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « summary » ?",
+      "choices": [
+        "résumé",
+        "lessive",
+        "clé",
+        "billet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« summary » (/ˈsʌməri/) = résumé. Ex. : « Give a summary of the text. » (Faites un résumé du texte.)",
+      "englishTerm": "summary",
+      "phonetic": "/ˈsʌməri/",
+      "audioText": "summary",
+      "exampleEn": "Give a summary of the text.",
+      "exampleFr": "Faites un résumé du texte."
+    },
+    {
+      "id": "en-032-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « résumé » en anglais ?",
+      "choices": [
+        "summary",
+        "résumé",
+        "employer",
+        "skill"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« résumé » = « summary » (/ˈsʌməri/). Ex. : « Give a summary of the text. »",
+      "englishTerm": "summary",
+      "phonetic": "/ˈsʌməri/",
+      "audioText": "summary",
+      "hint": "Présentation courte des idées principales.",
+      "exampleEn": "Give a summary of the text.",
+      "exampleFr": "Faites un résumé du texte."
+    },
+    {
+      "id": "en-032-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Give a ___ of the text.",
+      "accepted_answers": [
+        "summary"
+      ],
+      "explanation_fr": "« Give a summary of the text. » — Faites un résumé du texte.",
+      "englishTerm": "summary",
+      "audioText": "Give a summary of the text.",
+      "exampleEn": "Give a summary of the text.",
+      "exampleFr": "Faites un résumé du texte.",
+      "hint": "Traduction : « Faites un résumé du texte. »"
+    },
+    {
+      "id": "en-032-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "summary",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "résumé"
+      ],
+      "explanation_fr": "« résumé » = « summary » (/ˈsʌməri/). Ex. : « Give a summary of the text. »",
+      "englishTerm": "summary",
+      "phonetic": "/ˈsʌməri/",
+      "audioText": "summary",
+      "hint": "Exemple : Faites un résumé du texte.",
+      "exampleEn": "Give a summary of the text.",
+      "exampleFr": "Faites un résumé du texte."
+    },
+    {
+      "id": "en-033-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « improve » ?",
+      "choices": [
+        "améliorer",
+        "retard",
+        "santé",
+        "fatigué"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« improve » (/ɪmˈpruːv/) = améliorer. Ex. : « Reading helps you improve your English. » (La lecture aide à améliorer son anglais.)",
+      "englishTerm": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "audioText": "improve",
+      "exampleEn": "Reading helps you improve your English.",
+      "exampleFr": "La lecture aide à améliorer son anglais."
+    },
+    {
+      "id": "en-033-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « améliorer » en anglais ?",
+      "choices": [
+        "improve",
+        "experience",
+        "schedule",
+        "manager"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« améliorer » = « improve » (/ɪmˈpruːv/). Ex. : « Reading helps you improve your English. »",
+      "englishTerm": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "audioText": "improve",
+      "hint": "Rendre ou devenir meilleur.",
+      "exampleEn": "Reading helps you improve your English.",
+      "exampleFr": "La lecture aide à améliorer son anglais."
+    },
+    {
+      "id": "en-033-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Reading helps you improve your English.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "La lecture aide à améliorer son anglais.",
+        "La lecture aide à améliorer son anglais"
+      ],
+      "explanation_fr": "« Reading helps you improve your English. » — La lecture aide à améliorer son anglais.",
+      "englishTerm": "improve",
+      "audioText": "Reading helps you improve your English.",
+      "exampleEn": "Reading helps you improve your English.",
+      "exampleFr": "La lecture aide à améliorer son anglais."
+    },
+    {
+      "id": "en-033-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "améliorer",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "improve"
+      ],
+      "explanation_fr": "« améliorer » = « improve » (/ɪmˈpruːv/). Ex. : « Reading helps you improve your English. »",
+      "englishTerm": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "audioText": "improve",
+      "hint": "Exemple : La lecture aide à améliorer son anglais.",
+      "exampleEn": "Reading helps you improve your English.",
+      "exampleFr": "La lecture aide à améliorer son anglais."
+    },
+    {
+      "id": "en-034-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « knowledge » ?",
+      "choices": [
+        "connaissances",
+        "occupé",
+        "emploi",
+        "postuler"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« knowledge » (/ˈnɑːlɪdʒ/) = connaissances. Ex. : « She has a good knowledge of French. » (Elle a de bonnes connaissances en français.)",
+      "englishTerm": "knowledge",
+      "phonetic": "/ˈnɑːlɪdʒ/",
+      "audioText": "knowledge",
+      "exampleEn": "She has a good knowledge of French.",
+      "exampleFr": "Elle a de bonnes connaissances en français."
+    },
+    {
+      "id": "en-034-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « connaissances » en anglais ?",
+      "choices": [
+        "knowledge",
+        "colleague",
+        "attachment",
+        "advice"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« connaissances » = « knowledge » (/ˈnɑːlɪdʒ/). Ex. : « She has a good knowledge of French. »",
+      "englishTerm": "knowledge",
+      "phonetic": "/ˈnɑːlɪdʒ/",
+      "audioText": "knowledge",
+      "hint": "Ce que l'on sait grâce à l'étude ou à l'expérience.",
+      "exampleEn": "She has a good knowledge of French.",
+      "exampleFr": "Elle a de bonnes connaissances en français."
+    },
+    {
+      "id": "en-034-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "She has a good ___ of French.",
+      "accepted_answers": [
+        "knowledge"
+      ],
+      "explanation_fr": "« She has a good knowledge of French. » — Elle a de bonnes connaissances en français.",
+      "englishTerm": "knowledge",
+      "audioText": "She has a good knowledge of French.",
+      "exampleEn": "She has a good knowledge of French.",
+      "exampleFr": "Elle a de bonnes connaissances en français.",
+      "hint": "Traduction : « Elle a de bonnes connaissances en français. »"
+    },
+    {
+      "id": "en-034-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "connaissances",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "knowledge"
+      ],
+      "explanation_fr": "« connaissances » = « knowledge » (/ˈnɑːlɪdʒ/). Ex. : « She has a good knowledge of French. »",
+      "englishTerm": "knowledge",
+      "phonetic": "/ˈnɑːlɪdʒ/",
+      "audioText": "knowledge",
+      "hint": "Exemple : Elle a de bonnes connaissances en français.",
+      "exampleEn": "She has a good knowledge of French.",
+      "exampleFr": "Elle a de bonnes connaissances en français."
+    },
+    {
+      "id": "en-035-en2fr",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « classmate » ?",
+      "choices": [
+        "camarade de classe",
+        "curriculum vitae",
+        "employeur",
+        "compétence"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« classmate » (/ˈklæsmeɪt/) = camarade de classe. Ex. : « My classmate lent me her notes. » (Ma camarade de classe m'a prêté ses notes.)",
+      "englishTerm": "classmate",
+      "phonetic": "/ˈklæsmeɪt/",
+      "audioText": "classmate",
+      "exampleEn": "My classmate lent me her notes.",
+      "exampleFr": "Ma camarade de classe m'a prêté ses notes."
+    },
+    {
+      "id": "en-035-fr2en",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « camarade de classe » en anglais ?",
+      "choices": [
+        "classmate",
+        "agree",
+        "punctual",
+        "pass"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« camarade de classe » = « classmate » (/ˈklæsmeɪt/). Ex. : « My classmate lent me her notes. »",
+      "englishTerm": "classmate",
+      "phonetic": "/ˈklæsmeɪt/",
+      "audioText": "classmate",
+      "hint": "Personne qui suit les mêmes cours.",
+      "exampleEn": "My classmate lent me her notes.",
+      "exampleFr": "Ma camarade de classe m'a prêté ses notes."
+    },
+    {
+      "id": "en-035-sentence",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Ma camarade de classe m'a prêté ses notes.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "My classmate lent me her notes.",
+        "My classmate lent me her notes"
+      ],
+      "explanation_fr": "« My classmate lent me her notes. » — Ma camarade de classe m'a prêté ses notes.",
+      "englishTerm": "classmate",
+      "audioText": "My classmate lent me her notes.",
+      "exampleEn": "My classmate lent me her notes.",
+      "exampleFr": "Ma camarade de classe m'a prêté ses notes."
+    },
+    {
+      "id": "en-035-typed",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "classmate",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "camarade de classe"
+      ],
+      "explanation_fr": "« camarade de classe » = « classmate » (/ˈklæsmeɪt/). Ex. : « My classmate lent me her notes. »",
+      "englishTerm": "classmate",
+      "phonetic": "/ˈklæsmeɪt/",
+      "audioText": "classmate",
+      "hint": "Exemple : Ma camarade de classe m'a prêté ses notes.",
+      "exampleEn": "My classmate lent me her notes.",
+      "exampleFr": "Ma camarade de classe m'a prêté ses notes."
+    },
+    {
+      "id": "en-025-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « revise » signifie « réussir ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « revise » signifie « réviser », alors que « réussir » se dit « pass ».",
+      "englishTerm": "revise",
+      "audioText": "revise"
+    },
+    {
+      "id": "en-029-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "universite",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "universite",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « essay » signifie « dissertation ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « essay » se traduit bien par « dissertation ». (essay = dissertation · thesis = mémoire ou thèse · research = recherche · summary = résumé)",
+      "englishTerm": "essay",
+      "audioText": "essay"
+    }
+  ]
+}

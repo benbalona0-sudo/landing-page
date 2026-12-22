@@ -1,0 +1,5971 @@
+{
+  "track": "informatique",
+  "axis": "python",
+  "version": 3,
+  "questions": [
+    {
+      "id": "demo-python-01",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "python",
+        "print",
+        "calcul"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Qu'affiche l'instruction Python print(2 + 3) ?",
+      "choices": [
+        "2 + 3",
+        "5",
+        "23",
+        "Erreur"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Python calcule d'abord 2 + 3 puis print() affiche le résultat 5.",
+      "demo": true
+    },
+    {
+      "id": "demo-python-02",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "python",
+        "len",
+        "chaines"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que vaut len(\"abc\") en Python ?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "\"abc\""
+      ],
+      "answer_index": 1,
+      "explanation_fr": "La fonction len() renvoie la longueur de la chaîne : \"abc\" contient 3 caractères.",
+      "demo": true
+    },
+    {
+      "id": "demo-python-03",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "python",
+        "types",
+        "float"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "En Python, quel est le type de 3.14 ?",
+      "choices": [
+        "int",
+        "float",
+        "str",
+        "bool"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Un nombre décimal comme 3.14 est un nombre à virgule flottante de type float.",
+      "demo": true
+    },
+    {
+      "id": "info-141-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « program » ?",
+      "choices": [
+        "programme",
+        "affectation",
+        "condition",
+        "boucle tant que"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« program » = programme. Suite d'instructions qu'un ordinateur peut exécuter, directement ou après traduction.",
+      "englishTerm": "program",
+      "audioText": "program"
+    },
+    {
+      "id": "info-141-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « programme » en anglais ?",
+      "choices": [
+        "program",
+        "computer science",
+        "byte",
+        "decimal system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « program » (programme). Suite d'instructions qu'un ordinateur peut exécuter, directement ou après traduction.",
+      "englishTerm": "program",
+      "audioText": "program",
+      "hint": "Suite d'instructions qu'un ordinateur peut exécuter, directement ou après traduction."
+    },
+    {
+      "id": "info-141-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "programme",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "program"
+      ],
+      "explanation_fr": "« programme » = « program ». Suite d'instructions qu'un ordinateur peut exécuter, directement ou après traduction.",
+      "englishTerm": "program",
+      "audioText": "program",
+      "hint": "Suite d'instructions qu'un ordinateur peut exécuter, directement ou après traduction."
+    },
+    {
+      "id": "info-142-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « programming language » ?",
+      "choices": [
+        "langage de programmation",
+        "itération",
+        "argument",
+        "commentaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« programming language » = langage de programmation. Langage aux règles précises qui sert à écrire des programmes.",
+      "englishTerm": "programming language",
+      "audioText": "programming language"
+    },
+    {
+      "id": "info-142-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « langage de programmation » en anglais ?",
+      "choices": [
+        "programming language",
+        "hexadecimal system",
+        "most significant bit",
+        "integer"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « programming language » (langage de programmation). Langage aux règles précises qui sert à écrire des programmes.",
+      "englishTerm": "programming language",
+      "audioText": "programming language",
+      "hint": "Langage aux règles précises qui sert à écrire des programmes."
+    },
+    {
+      "id": "info-142-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « langage de programmation » se dit : programming ___.",
+      "accepted_answers": [
+        "language",
+        "programming language"
+      ],
+      "explanation_fr": "« langage de programmation » se dit « programming language ». Langage aux règles précises qui sert à écrire des programmes.",
+      "englishTerm": "programming language",
+      "audioText": "programming language",
+      "hint": "Langage aux règles précises qui sert à écrire des programmes."
+    },
+    {
+      "id": "info-143-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « source code » ?",
+      "choices": [
+        "code source",
+        "informatique",
+        "octet",
+        "système décimal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« source code » = code source. Texte d'un programme écrit dans un langage de programmation.",
+      "englishTerm": "source code",
+      "audioText": "source code"
+    },
+    {
+      "id": "info-143-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « code source » en anglais ?",
+      "choices": [
+        "source code",
+        "floating-point number",
+        "string",
+        "Unicode"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « source code » (code source). Texte d'un programme écrit dans un langage de programmation.",
+      "englishTerm": "source code",
+      "audioText": "source code",
+      "hint": "Texte d'un programme écrit dans un langage de programmation."
+    },
+    {
+      "id": "info-143-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "code source",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "source code"
+      ],
+      "explanation_fr": "« code source » se dit « source code ». Texte d'un programme écrit dans un langage de programmation.",
+      "englishTerm": "source code",
+      "audioText": "source code",
+      "hint": "Texte d'un programme écrit dans un langage de programmation."
+    },
+    {
+      "id": "info-144-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « syntax » ?",
+      "choices": [
+        "syntaxe",
+        "système hexadécimal",
+        "bit de poids fort",
+        "nombre entier"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« syntax » = syntaxe. Ensemble des règles d'écriture d'un langage.",
+      "englishTerm": "syntax",
+      "audioText": "syntax"
+    },
+    {
+      "id": "info-144-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « syntaxe » en anglais ?",
+      "choices": [
+        "syntax",
+        "UTF-8",
+        "megabyte",
+        "logic gate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « syntax » (syntaxe). Ensemble des règles d'écriture d'un langage.",
+      "englishTerm": "syntax",
+      "audioText": "syntax",
+      "hint": "Ensemble des règles d'écriture d'un langage."
+    },
+    {
+      "id": "info-144-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "syntax",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "syntaxe"
+      ],
+      "explanation_fr": "« syntaxe » = « syntax ». Ensemble des règles d'écriture d'un langage.",
+      "englishTerm": "syntax",
+      "audioText": "syntax",
+      "hint": "Ensemble des règles d'écriture d'un langage."
+    },
+    {
+      "id": "info-145-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « statement » ?",
+      "choices": [
+        "instruction",
+        "nombre à virgule flottante",
+        "chaîne de caractères",
+        "Unicode"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« statement » = instruction. Élément d'un programme qui ordonne une action.",
+      "englishTerm": "statement",
+      "audioText": "statement"
+    },
+    {
+      "id": "info-145-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « instruction » en anglais ?",
+      "choices": [
+        "statement",
+        "AND operator",
+        "exclusive OR (XOR)",
+        "data compression"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « statement » (instruction). Élément d'un programme qui ordonne une action.",
+      "englishTerm": "statement",
+      "audioText": "statement",
+      "hint": "Élément d'un programme qui ordonne une action."
+    },
+    {
+      "id": "info-145-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "instruction",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "statement"
+      ],
+      "explanation_fr": "« instruction » = « statement ». Élément d'un programme qui ordonne une action.",
+      "englishTerm": "statement",
+      "audioText": "statement",
+      "hint": "Élément d'un programme qui ordonne une action."
+    },
+    {
+      "id": "info-146-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « expression » ?",
+      "choices": [
+        "expression",
+        "UTF-8",
+        "mégaoctet",
+        "porte logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« expression » = expression. Portion de code qui est évaluée pour produire une valeur.",
+      "englishTerm": "expression",
+      "audioText": "expression"
+    },
+    {
+      "id": "info-146-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « expression » en anglais ?",
+      "choices": [
+        "expression",
+        "computer",
+        "core",
+        "register"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « expression » (expression). Portion de code qui est évaluée pour produire une valeur.",
+      "englishTerm": "expression",
+      "audioText": "expression",
+      "hint": "Portion de code qui est évaluée pour produire une valeur."
+    },
+    {
+      "id": "info-146-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "expression",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "expression"
+      ],
+      "explanation_fr": "« expression » = « expression ». Portion de code qui est évaluée pour produire une valeur.",
+      "englishTerm": "expression",
+      "audioText": "expression",
+      "hint": "Portion de code qui est évaluée pour produire une valeur."
+    },
+    {
+      "id": "info-147-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « variable » ?",
+      "choices": [
+        "variable",
+        "opérateur ET",
+        "OU exclusif",
+        "compression de données"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« variable » = variable. Nom qui désigne une valeur pouvant être utilisée et modifiée dans un programme.",
+      "englishTerm": "variable",
+      "audioText": "variable"
+    },
+    {
+      "id": "info-147-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « variable » en anglais ?",
+      "choices": [
+        "variable",
+        "cache memory",
+        "volatile memory",
+        "solid-state drive (SSD)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « variable » (variable). Nom qui désigne une valeur pouvant être utilisée et modifiée dans un programme.",
+      "englishTerm": "variable",
+      "audioText": "variable",
+      "hint": "Nom qui désigne une valeur pouvant être utilisée et modifiée dans un programme."
+    },
+    {
+      "id": "info-147-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "variable",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "variable"
+      ],
+      "explanation_fr": "« variable » = « variable ». Nom qui désigne une valeur pouvant être utilisée et modifiée dans un programme.",
+      "englishTerm": "variable",
+      "audioText": "variable",
+      "hint": "Nom qui désigne une valeur pouvant être utilisée et modifiée dans un programme."
+    },
+    {
+      "id": "info-148-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « constant » ?",
+      "choices": [
+        "constante",
+        "ordinateur",
+        "cœur",
+        "registre"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« constant » = constante. Valeur nommée qui n'est pas censée changer pendant l'exécution.",
+      "englishTerm": "constant",
+      "audioText": "constant"
+    },
+    {
+      "id": "info-148-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « constante » en anglais ?",
+      "choices": [
+        "constant",
+        "motherboard",
+        "graphics processing unit (GPU)",
+        "peripheral"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « constant » (constante). Valeur nommée qui n'est pas censée changer pendant l'exécution.",
+      "englishTerm": "constant",
+      "audioText": "constant",
+      "hint": "Valeur nommée qui n'est pas censée changer pendant l'exécution."
+    },
+    {
+      "id": "info-148-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "constante",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "constant"
+      ],
+      "explanation_fr": "« constante » = « constant ». Valeur nommée qui n'est pas censée changer pendant l'exécution.",
+      "englishTerm": "constant",
+      "audioText": "constant",
+      "hint": "Valeur nommée qui n'est pas censée changer pendant l'exécution."
+    },
+    {
+      "id": "info-149-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « assignment » ?",
+      "choices": [
+        "affectation",
+        "mémoire cache",
+        "mémoire volatile",
+        "disque SSD"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« assignment » = affectation. Opération qui associe une valeur à une variable.",
+      "englishTerm": "assignment",
+      "audioText": "assignment"
+    },
+    {
+      "id": "info-149-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « affectation » en anglais ?",
+      "choices": [
+        "assignment",
+        "input device",
+        "mouse",
+        "scanner"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « assignment » (affectation). Opération qui associe une valeur à une variable.",
+      "englishTerm": "assignment",
+      "audioText": "assignment",
+      "hint": "Opération qui associe une valeur à une variable."
+    },
+    {
+      "id": "info-149-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "affectation",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "assignment"
+      ],
+      "explanation_fr": "« affectation » = « assignment ». Opération qui associe une valeur à une variable.",
+      "englishTerm": "assignment",
+      "audioText": "assignment",
+      "hint": "Opération qui associe une valeur à une variable."
+    },
+    {
+      "id": "info-150-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data type » ?",
+      "choices": [
+        "type de données",
+        "carte mère",
+        "processeur graphique",
+        "périphérique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data type » = type de données. Catégorie d'une valeur, qui détermine les opérations permises sur elle.",
+      "englishTerm": "data type",
+      "audioText": "data type"
+    },
+    {
+      "id": "info-150-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « type de données » en anglais ?",
+      "choices": [
+        "data type",
+        "port",
+        "instruction set",
+        "embedded system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data type » (type de données). Catégorie d'une valeur, qui détermine les opérations permises sur elle.",
+      "englishTerm": "data type",
+      "audioText": "data type",
+      "hint": "Catégorie d'une valeur, qui détermine les opérations permises sur elle."
+    },
+    {
+      "id": "info-150-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « type de données » se dit : data ___.",
+      "accepted_answers": [
+        "type",
+        "data type"
+      ],
+      "explanation_fr": "« type de données » se dit « data type ». Catégorie d'une valeur, qui détermine les opérations permises sur elle.",
+      "englishTerm": "data type",
+      "audioText": "data type",
+      "hint": "Catégorie d'une valeur, qui détermine les opérations permises sur elle."
+    },
+    {
+      "id": "info-151-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « operator » ?",
+      "choices": [
+        "opérateur",
+        "périphérique d'entrée",
+        "souris",
+        "numériseur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« operator » = opérateur. Symbole ou mot qui désigne une opération sur une ou plusieurs valeurs.",
+      "englishTerm": "operator",
+      "audioText": "operator"
+    },
+    {
+      "id": "info-151-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « opérateur » en anglais ?",
+      "choices": [
+        "operator",
+        "operating system",
+        "application",
+        "multitasking"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « operator » (opérateur). Symbole ou mot qui désigne une opération sur une ou plusieurs valeurs.",
+      "englishTerm": "operator",
+      "audioText": "operator",
+      "hint": "Symbole ou mot qui désigne une opération sur une ou plusieurs valeurs."
+    },
+    {
+      "id": "info-151-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "operator",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "opérateur"
+      ],
+      "explanation_fr": "« opérateur » = « operator ». Symbole ou mot qui désigne une opération sur une ou plusieurs valeurs.",
+      "englishTerm": "operator",
+      "audioText": "operator",
+      "hint": "Symbole ou mot qui désigne une opération sur une ou plusieurs valeurs."
+    },
+    {
+      "id": "info-152-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « conditional statement » ?",
+      "choices": [
+        "condition",
+        "port",
+        "jeu d'instructions",
+        "système embarqué"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« conditional statement » = condition. Structure qui exécute du code selon qu'une expression est vraie ou fausse.",
+      "englishTerm": "conditional statement",
+      "audioText": "conditional statement"
+    },
+    {
+      "id": "info-152-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « condition » en anglais ?",
+      "choices": [
+        "conditional statement",
+        "scheduler",
+        "device driver",
+        "paging"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « conditional statement » (condition). Structure qui exécute du code selon qu'une expression est vraie ou fausse.",
+      "englishTerm": "conditional statement",
+      "audioText": "conditional statement",
+      "hint": "Structure qui exécute du code selon qu'une expression est vraie ou fausse."
+    },
+    {
+      "id": "info-152-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "condition",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "conditional statement"
+      ],
+      "explanation_fr": "« condition » se dit « conditional statement ». Structure qui exécute du code selon qu'une expression est vraie ou fausse.",
+      "englishTerm": "conditional statement",
+      "audioText": "conditional statement",
+      "hint": "Structure qui exécute du code selon qu'une expression est vraie ou fausse."
+    },
+    {
+      "id": "info-153-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « loop » ?",
+      "choices": [
+        "boucle",
+        "système d'exploitation",
+        "application",
+        "multitâche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« loop » = boucle. Structure qui répète un bloc d'instructions.",
+      "englishTerm": "loop",
+      "audioText": "loop"
+    },
+    {
+      "id": "info-153-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « boucle » en anglais ?",
+      "choices": [
+        "loop",
+        "deadlock",
+        "directory tree",
+        "file system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « loop » (boucle). Structure qui répète un bloc d'instructions.",
+      "englishTerm": "loop",
+      "audioText": "loop",
+      "hint": "Structure qui répète un bloc d'instructions."
+    },
+    {
+      "id": "info-153-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "boucle",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "loop"
+      ],
+      "explanation_fr": "« boucle » = « loop ». Structure qui répète un bloc d'instructions.",
+      "englishTerm": "loop",
+      "audioText": "loop",
+      "hint": "Structure qui répète un bloc d'instructions."
+    },
+    {
+      "id": "info-154-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « for loop » ?",
+      "choices": [
+        "boucle pour",
+        "ordonnanceur",
+        "pilote",
+        "pagination"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« for loop » = boucle pour. Boucle qui parcourt une suite de valeurs ou compte un nombre de répétitions.",
+      "englishTerm": "for loop",
+      "audioText": "for loop"
+    },
+    {
+      "id": "info-154-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « boucle pour » en anglais ?",
+      "choices": [
+        "for loop",
+        "partition",
+        "command-line interface (CLI)",
+        "administrator"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « for loop » (boucle pour). Boucle qui parcourt une suite de valeurs ou compte un nombre de répétitions.",
+      "englishTerm": "for loop",
+      "audioText": "for loop",
+      "hint": "Boucle qui parcourt une suite de valeurs ou compte un nombre de répétitions."
+    },
+    {
+      "id": "info-154-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « boucle pour » se dit : for ___.",
+      "accepted_answers": [
+        "loop",
+        "for loop"
+      ],
+      "explanation_fr": "« boucle pour » se dit « for loop ». Boucle qui parcourt une suite de valeurs ou compte un nombre de répétitions.",
+      "englishTerm": "for loop",
+      "audioText": "for loop",
+      "hint": "Boucle qui parcourt une suite de valeurs ou compte un nombre de répétitions."
+    },
+    {
+      "id": "info-155-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « while loop » ?",
+      "choices": [
+        "boucle tant que",
+        "interblocage",
+        "arborescence",
+        "système de fichiers"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« while loop » = boucle tant que. Boucle qui se répète tant qu'une condition reste vraie.",
+      "englishTerm": "while loop",
+      "audioText": "while loop"
+    },
+    {
+      "id": "info-155-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « boucle tant que » en anglais ?",
+      "choices": [
+        "while loop",
+        "permissions",
+        "backup",
+        "package manager"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « while loop » (boucle tant que). Boucle qui se répète tant qu'une condition reste vraie.",
+      "englishTerm": "while loop",
+      "audioText": "while loop",
+      "hint": "Boucle qui se répète tant qu'une condition reste vraie."
+    },
+    {
+      "id": "info-155-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "boucle tant que",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "while loop"
+      ],
+      "explanation_fr": "« boucle tant que » se dit « while loop ». Boucle qui se répète tant qu'une condition reste vraie.",
+      "englishTerm": "while loop",
+      "audioText": "while loop",
+      "hint": "Boucle qui se répète tant qu'une condition reste vraie."
+    },
+    {
+      "id": "info-156-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « iteration » ?",
+      "choices": [
+        "itération",
+        "partition",
+        "interface en ligne de commande",
+        "administrateur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« iteration » = itération. Un passage dans une boucle ; désigne aussi le fait de répéter un traitement.",
+      "englishTerm": "iteration",
+      "audioText": "iteration"
+    },
+    {
+      "id": "info-156-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « itération » en anglais ?",
+      "choices": [
+        "iteration",
+        "algorithm",
+        "data structure",
+        "linked list"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « iteration » (itération). Un passage dans une boucle ; désigne aussi le fait de répéter un traitement.",
+      "englishTerm": "iteration",
+      "audioText": "iteration",
+      "hint": "Un passage dans une boucle ; désigne aussi le fait de répéter un traitement."
+    },
+    {
+      "id": "info-156-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "itération",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "iteration"
+      ],
+      "explanation_fr": "« itération » = « iteration ». Un passage dans une boucle ; désigne aussi le fait de répéter un traitement.",
+      "englishTerm": "iteration",
+      "audioText": "iteration",
+      "hint": "Un passage dans une boucle ; désigne aussi le fait de répéter un traitement."
+    },
+    {
+      "id": "info-157-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « function » ?",
+      "choices": [
+        "fonction",
+        "droits d'accès",
+        "sauvegarde",
+        "gestionnaire de paquets"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« function » = fonction. Bloc de code nommé et réutilisable qui réalise une tâche et peut renvoyer un résultat.",
+      "englishTerm": "function",
+      "audioText": "function"
+    },
+    {
+      "id": "info-157-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « fonction » en anglais ?",
+      "choices": [
+        "function",
+        "stack",
+        "hash table",
+        "node"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « function » (fonction). Bloc de code nommé et réutilisable qui réalise une tâche et peut renvoyer un résultat.",
+      "englishTerm": "function",
+      "audioText": "function",
+      "hint": "Bloc de code nommé et réutilisable qui réalise une tâche et peut renvoyer un résultat."
+    },
+    {
+      "id": "info-157-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "function",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "fonction"
+      ],
+      "explanation_fr": "« fonction » = « function ». Bloc de code nommé et réutilisable qui réalise une tâche et peut renvoyer un résultat.",
+      "englishTerm": "function",
+      "audioText": "function",
+      "hint": "Bloc de code nommé et réutilisable qui réalise une tâche et peut renvoyer un résultat."
+    },
+    {
+      "id": "info-158-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « parameter » ?",
+      "choices": [
+        "paramètre",
+        "algorithme",
+        "structure de données",
+        "liste chaînée"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« parameter » = paramètre. Nom déclaré dans la définition d'une fonction pour recevoir une valeur.",
+      "englishTerm": "parameter",
+      "audioText": "parameter"
+    },
+    {
+      "id": "info-158-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « paramètre » en anglais ?",
+      "choices": [
+        "parameter",
+        "root",
+        "binary search tree",
+        "breadth-first search (BFS)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « parameter » (paramètre). Nom déclaré dans la définition d'une fonction pour recevoir une valeur.",
+      "englishTerm": "parameter",
+      "audioText": "parameter",
+      "hint": "Nom déclaré dans la définition d'une fonction pour recevoir une valeur."
+    },
+    {
+      "id": "info-158-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "paramètre",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "parameter"
+      ],
+      "explanation_fr": "« paramètre » = « parameter ». Nom déclaré dans la définition d'une fonction pour recevoir une valeur.",
+      "englishTerm": "parameter",
+      "audioText": "parameter",
+      "hint": "Nom déclaré dans la définition d'une fonction pour recevoir une valeur."
+    },
+    {
+      "id": "info-159-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « argument » ?",
+      "choices": [
+        "argument",
+        "pile",
+        "table de hachage",
+        "nœud"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« argument » = argument. Valeur transmise à une fonction lors de son appel.",
+      "englishTerm": "argument",
+      "audioText": "argument"
+    },
+    {
+      "id": "info-159-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « argument » en anglais ?",
+      "choices": [
+        "argument",
+        "depth-first search (DFS)",
+        "sorting",
+        "selection sort"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « argument » (argument). Valeur transmise à une fonction lors de son appel.",
+      "englishTerm": "argument",
+      "audioText": "argument",
+      "hint": "Valeur transmise à une fonction lors de son appel."
+    },
+    {
+      "id": "info-159-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "argument",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "argument"
+      ],
+      "explanation_fr": "« argument » = « argument ». Valeur transmise à une fonction lors de son appel.",
+      "englishTerm": "argument",
+      "audioText": "argument",
+      "hint": "Valeur transmise à une fonction lors de son appel."
+    },
+    {
+      "id": "info-160-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « return value » ?",
+      "choices": [
+        "valeur de retour",
+        "racine",
+        "arbre binaire de recherche",
+        "parcours en largeur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« return value » = valeur de retour. Résultat qu'une fonction transmet à la partie du programme qui l'a appelée.",
+      "englishTerm": "return value",
+      "audioText": "return value"
+    },
+    {
+      "id": "info-160-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « valeur de retour » en anglais ?",
+      "choices": [
+        "return value",
+        "merge sort",
+        "divide and conquer",
+        "computational complexity"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « return value » (valeur de retour). Résultat qu'une fonction transmet à la partie du programme qui l'a appelée.",
+      "englishTerm": "return value",
+      "audioText": "return value",
+      "hint": "Résultat qu'une fonction transmet à la partie du programme qui l'a appelée."
+    },
+    {
+      "id": "info-160-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « valeur de retour » se dit : return ___.",
+      "accepted_answers": [
+        "value",
+        "return value"
+      ],
+      "explanation_fr": "« valeur de retour » se dit « return value ». Résultat qu'une fonction transmet à la partie du programme qui l'a appelée.",
+      "englishTerm": "return value",
+      "audioText": "return value",
+      "hint": "Résultat qu'une fonction transmet à la partie du programme qui l'a appelée."
+    },
+    {
+      "id": "info-161-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « scope » ?",
+      "choices": [
+        "portée",
+        "parcours en profondeur",
+        "tri",
+        "tri par sélection"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« scope » = portée. Partie d'un programme dans laquelle un nom est accessible.",
+      "englishTerm": "scope",
+      "audioText": "scope"
+    },
+    {
+      "id": "info-161-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « portée » en anglais ?",
+      "choices": [
+        "scope",
+        "program",
+        "syntax",
+        "variable"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « scope » (portée). Partie d'un programme dans laquelle un nom est accessible.",
+      "englishTerm": "scope",
+      "audioText": "scope",
+      "hint": "Partie d'un programme dans laquelle un nom est accessible."
+    },
+    {
+      "id": "info-161-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "scope",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "portée"
+      ],
+      "explanation_fr": "« portée » = « scope ». Partie d'un programme dans laquelle un nom est accessible.",
+      "englishTerm": "scope",
+      "audioText": "scope",
+      "hint": "Partie d'un programme dans laquelle un nom est accessible."
+    },
+    {
+      "id": "info-162-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « comment » ?",
+      "choices": [
+        "commentaire",
+        "tri fusion",
+        "diviser pour régner",
+        "complexité algorithmique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« comment » = commentaire. Texte destiné aux lecteurs du code, ignoré lors de l'exécution.",
+      "englishTerm": "comment",
+      "audioText": "comment"
+    },
+    {
+      "id": "info-162-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « commentaire » en anglais ?",
+      "choices": [
+        "comment",
+        "constant",
+        "operator",
+        "for loop"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « comment » (commentaire). Texte destiné aux lecteurs du code, ignoré lors de l'exécution.",
+      "englishTerm": "comment",
+      "audioText": "comment",
+      "hint": "Texte destiné aux lecteurs du code, ignoré lors de l'exécution."
+    },
+    {
+      "id": "info-162-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "commentaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "comment"
+      ],
+      "explanation_fr": "« commentaire » = « comment ». Texte destiné aux lecteurs du code, ignoré lors de l'exécution.",
+      "englishTerm": "comment",
+      "audioText": "comment",
+      "hint": "Texte destiné aux lecteurs du code, ignoré lors de l'exécution."
+    },
+    {
+      "id": "info-141-pairs-module-1",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « program » signifie « langage de programmation ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « program » signifie « programme », alors que « langage de programmation » se dit « programming language ».",
+      "englishTerm": "program",
+      "audioText": "program"
+    },
+    {
+      "id": "info-145-pairs-module-1",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « statement » signifie « instruction ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « statement » se traduit bien par « instruction ». (statement = instruction · expression = expression · variable = variable · constant = constante)",
+      "englishTerm": "statement",
+      "audioText": "statement"
+    },
+    {
+      "id": "info-149-pairs-module-1",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « assignment » signifie « type de données ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « assignment » signifie « affectation », alors que « type de données » se dit « data type ».",
+      "englishTerm": "assignment",
+      "audioText": "assignment"
+    },
+    {
+      "id": "info-153-pairs-module-1",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « loop » signifie « boucle ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « loop » se traduit bien par « boucle ». (loop = boucle · for loop = boucle pour · while loop = boucle tant que · iteration = itération)",
+      "englishTerm": "loop",
+      "audioText": "loop"
+    },
+    {
+      "id": "info-157-pairs-module-1",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « function » signifie « paramètre ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « function » signifie « fonction », alors que « paramètre » se dit « parameter ».",
+      "englishTerm": "function",
+      "audioText": "function"
+    },
+    {
+      "id": "info-163-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « library » ?",
+      "choices": [
+        "bibliothèque",
+        "méthode",
+        "encapsulation",
+        "pseudo-code"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« library » = bibliothèque. Ensemble de code réutilisable qu'un programme peut appeler.",
+      "englishTerm": "library",
+      "audioText": "library"
+    },
+    {
+      "id": "info-163-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bibliothèque » en anglais ?",
+      "choices": [
+        "library",
+        "dictionary",
+        "tree",
+        "leaf"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « library » (bibliothèque). Ensemble de code réutilisable qu'un programme peut appeler.",
+      "englishTerm": "library",
+      "audioText": "library",
+      "hint": "Ensemble de code réutilisable qu'un programme peut appeler."
+    },
+    {
+      "id": "info-163-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "bibliothèque",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "library"
+      ],
+      "explanation_fr": "« bibliothèque » = « library ». Ensemble de code réutilisable qu'un programme peut appeler.",
+      "englishTerm": "library",
+      "audioText": "library",
+      "hint": "Ensemble de code réutilisable qu'un programme peut appeler."
+    },
+    {
+      "id": "info-164-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « module » ?",
+      "choices": [
+        "module",
+        "organigramme de programmation",
+        "indice",
+        "file d'attente"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« module » = module. Unité de code, souvent un fichier, qui regroupe des éléments réutilisables.",
+      "englishTerm": "module",
+      "audioText": "module"
+    },
+    {
+      "id": "info-164-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « module » en anglais ?",
+      "choices": [
+        "module",
+        "binary tree",
+        "data",
+        "nibble"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « module » (module). Unité de code, souvent un fichier, qui regroupe des éléments réutilisables.",
+      "englishTerm": "module",
+      "audioText": "module",
+      "hint": "Unité de code, souvent un fichier, qui regroupe des éléments réutilisables."
+    },
+    {
+      "id": "info-164-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "module",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "module"
+      ],
+      "explanation_fr": "« module » = « module ». Unité de code, souvent un fichier, qui regroupe des éléments réutilisables.",
+      "englishTerm": "module",
+      "audioText": "module",
+      "hint": "Unité de code, souvent un fichier, qui regroupe des éléments réutilisables."
+    },
+    {
+      "id": "info-165-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « compiler » ?",
+      "choices": [
+        "compilateur",
+        "dictionnaire",
+        "arbre",
+        "feuille"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« compiler » = compilateur. Programme qui traduit du code source en une autre forme, souvent du code machine, avant l'exécution.",
+      "englishTerm": "compiler",
+      "audioText": "compiler"
+    },
+    {
+      "id": "info-165-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « compilateur » en anglais ?",
+      "choices": [
+        "compiler",
+        "binary system",
+        "octal system",
+        "least significant bit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « compiler » (compilateur). Programme qui traduit du code source en une autre forme, souvent du code machine, avant l'exécution.",
+      "englishTerm": "compiler",
+      "audioText": "compiler",
+      "hint": "Programme qui traduit du code source en une autre forme, souvent du code machine, avant l'exécution."
+    },
+    {
+      "id": "info-165-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "compilateur",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "compiler"
+      ],
+      "explanation_fr": "« compilateur » = « compiler ». Programme qui traduit du code source en une autre forme, souvent du code machine, avant l'exécution.",
+      "englishTerm": "compiler",
+      "audioText": "compiler",
+      "hint": "Programme qui traduit du code source en une autre forme, souvent du code machine, avant l'exécution."
+    },
+    {
+      "id": "info-166-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « interpreter » ?",
+      "choices": [
+        "interpréteur",
+        "arbre binaire",
+        "donnée",
+        "quartet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« interpreter » = interpréteur. Programme qui exécute du code sans exiger au préalable sa traduction complète en code machine.",
+      "englishTerm": "interpreter",
+      "audioText": "interpreter"
+    },
+    {
+      "id": "info-166-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « interpréteur » en anglais ?",
+      "choices": [
+        "interpreter",
+        "two's complement",
+        "boolean",
+        "character encoding"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « interpreter » (interpréteur). Programme qui exécute du code sans exiger au préalable sa traduction complète en code machine.",
+      "englishTerm": "interpreter",
+      "audioText": "interpreter",
+      "hint": "Programme qui exécute du code sans exiger au préalable sa traduction complète en code machine."
+    },
+    {
+      "id": "info-166-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "interpréteur",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "interpreter"
+      ],
+      "explanation_fr": "« interpréteur » = « interpreter ». Programme qui exécute du code sans exiger au préalable sa traduction complète en code machine.",
+      "englishTerm": "interpreter",
+      "audioText": "interpreter",
+      "hint": "Programme qui exécute du code sans exiger au préalable sa traduction complète en code machine."
+    },
+    {
+      "id": "info-167-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « machine code » ?",
+      "choices": [
+        "langage machine",
+        "système binaire",
+        "système octal",
+        "bit de poids faible"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« machine code » = langage machine. Instructions binaires directement exécutables par un processeur.",
+      "englishTerm": "machine code",
+      "audioText": "machine code"
+    },
+    {
+      "id": "info-167-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « langage machine » en anglais ?",
+      "choices": [
+        "machine code",
+        "ASCII",
+        "kilobyte",
+        "gigabyte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « machine code » (langage machine). Instructions binaires directement exécutables par un processeur.",
+      "englishTerm": "machine code",
+      "audioText": "machine code",
+      "hint": "Instructions binaires directement exécutables par un processeur."
+    },
+    {
+      "id": "info-167-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « langage machine » se dit : machine ___.",
+      "accepted_answers": [
+        "code",
+        "machine code"
+      ],
+      "explanation_fr": "« langage machine » se dit « machine code ». Instructions binaires directement exécutables par un processeur.",
+      "englishTerm": "machine code",
+      "audioText": "machine code",
+      "hint": "Instructions binaires directement exécutables par un processeur."
+    },
+    {
+      "id": "info-168-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « object-oriented programming » ?",
+      "choices": [
+        "programmation orientée objet",
+        "complément à deux",
+        "booléen",
+        "encodage de caractères"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« object-oriented programming » = programmation orientée objet. Manière de programmer qui organise le code autour d'objets réunissant des données et des comportements.",
+      "englishTerm": "object-oriented programming",
+      "audioText": "object-oriented programming"
+    },
+    {
+      "id": "info-168-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « programmation orientée objet » en anglais ?",
+      "choices": [
+        "object-oriented programming",
+        "Boolean algebra",
+        "OR operator",
+        "truth table"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « object-oriented programming » (programmation orientée objet). Manière de programmer qui organise le code autour d'objets réunissant des données et des comportements.",
+      "englishTerm": "object-oriented programming",
+      "audioText": "object-oriented programming",
+      "hint": "Manière de programmer qui organise le code autour d'objets réunissant des données et des comportements."
+    },
+    {
+      "id": "info-168-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "programmation orientée objet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "object-oriented programming"
+      ],
+      "explanation_fr": "« programmation orientée objet » se dit « object-oriented programming ». Manière de programmer qui organise le code autour d'objets réunissant des données et des comportements.",
+      "englishTerm": "object-oriented programming",
+      "audioText": "object-oriented programming",
+      "hint": "Manière de programmer qui organise le code autour d'objets réunissant des données et des comportements."
+    },
+    {
+      "id": "info-169-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « class » ?",
+      "choices": [
+        "classe",
+        "ASCII",
+        "kilooctet",
+        "gigaoctet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« class » = classe. Modèle qui définit les attributs et les méthodes d'un type d'objets.",
+      "englishTerm": "class",
+      "audioText": "class"
+    },
+    {
+      "id": "info-169-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « classe » en anglais ?",
+      "choices": [
+        "class",
+        "bit shift",
+        "hardware",
+        "arithmetic logic unit (ALU)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « class » (classe). Modèle qui définit les attributs et les méthodes d'un type d'objets.",
+      "englishTerm": "class",
+      "audioText": "class",
+      "hint": "Modèle qui définit les attributs et les méthodes d'un type d'objets."
+    },
+    {
+      "id": "info-169-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "class",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "classe"
+      ],
+      "explanation_fr": "« classe » = « class ». Modèle qui définit les attributs et les méthodes d'un type d'objets.",
+      "englishTerm": "class",
+      "audioText": "class",
+      "hint": "Modèle qui définit les attributs et les méthodes d'un type d'objets."
+    },
+    {
+      "id": "info-170-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « object » ?",
+      "choices": [
+        "objet",
+        "algèbre de Boole",
+        "opérateur OU",
+        "table de vérité"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« object » = objet. Entité d'un programme qui possède un état et des comportements ; en programmation à classes, instance d'une classe.",
+      "englishTerm": "object",
+      "audioText": "object"
+    },
+    {
+      "id": "info-170-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « objet » en anglais ?",
+      "choices": [
+        "object",
+        "control unit",
+        "random access memory (RAM)",
+        "flash memory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « object » (objet). Entité d'un programme qui possède un état et des comportements ; en programmation à classes, instance d'une classe.",
+      "englishTerm": "object",
+      "audioText": "object",
+      "hint": "Entité d'un programme qui possède un état et des comportements ; en programmation à classes, instance d'une classe."
+    },
+    {
+      "id": "info-170-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "objet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "object"
+      ],
+      "explanation_fr": "« objet » = « object ». Entité d'un programme qui possède un état et des comportements ; en programmation à classes, instance d'une classe.",
+      "englishTerm": "object",
+      "audioText": "object",
+      "hint": "Entité d'un programme qui possède un état et des comportements ; en programmation à classes, instance d'une classe."
+    },
+    {
+      "id": "info-171-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « method » ?",
+      "choices": [
+        "méthode",
+        "décalage de bits",
+        "matériel",
+        "unité arithmétique et logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« method » = méthode. Fonction associée à une classe ou à un objet.",
+      "englishTerm": "method",
+      "audioText": "method"
+    },
+    {
+      "id": "info-171-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « méthode » en anglais ?",
+      "choices": [
+        "method",
+        "hard disk drive (HDD)",
+        "bus",
+        "power supply unit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « method » (méthode). Fonction associée à une classe ou à un objet.",
+      "englishTerm": "method",
+      "audioText": "method",
+      "hint": "Fonction associée à une classe ou à un objet."
+    },
+    {
+      "id": "info-171-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "méthode",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "method"
+      ],
+      "explanation_fr": "« méthode » = « method ». Fonction associée à une classe ou à un objet.",
+      "englishTerm": "method",
+      "audioText": "method",
+      "hint": "Fonction associée à une classe ou à un objet."
+    },
+    {
+      "id": "info-172-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « attribute » ?",
+      "choices": [
+        "attribut",
+        "unité de contrôle",
+        "mémoire vive",
+        "mémoire flash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« attribute » = attribut. Donnée associée à un objet ou à une classe.",
+      "englishTerm": "attribute",
+      "audioText": "attribute"
+    },
+    {
+      "id": "info-172-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « attribut » en anglais ?",
+      "choices": [
+        "attribute",
+        "heat sink",
+        "output device",
+        "monitor"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « attribute » (attribut). Donnée associée à un objet ou à une classe.",
+      "englishTerm": "attribute",
+      "audioText": "attribute",
+      "hint": "Donnée associée à un objet ou à une classe."
+    },
+    {
+      "id": "info-172-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "attribute",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "attribut"
+      ],
+      "explanation_fr": "« attribut » = « attribute ». Donnée associée à un objet ou à une classe.",
+      "englishTerm": "attribute",
+      "audioText": "attribute",
+      "hint": "Donnée associée à un objet ou à une classe."
+    },
+    {
+      "id": "info-173-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « inheritance » ?",
+      "choices": [
+        "héritage",
+        "disque dur",
+        "bus",
+        "bloc d'alimentation"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« inheritance » = héritage. Mécanisme par lequel une classe reprend les attributs et les méthodes d'une autre.",
+      "englishTerm": "inheritance",
+      "audioText": "inheritance"
+    },
+    {
+      "id": "info-173-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « héritage » en anglais ?",
+      "choices": [
+        "inheritance",
+        "printer",
+        "Universal Serial Bus (USB)",
+        "von Neumann architecture"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « inheritance » (héritage). Mécanisme par lequel une classe reprend les attributs et les méthodes d'une autre.",
+      "englishTerm": "inheritance",
+      "audioText": "inheritance",
+      "hint": "Mécanisme par lequel une classe reprend les attributs et les méthodes d'une autre."
+    },
+    {
+      "id": "info-173-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "héritage",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "inheritance"
+      ],
+      "explanation_fr": "« héritage » = « inheritance ». Mécanisme par lequel une classe reprend les attributs et les méthodes d'une autre.",
+      "englishTerm": "inheritance",
+      "audioText": "inheritance",
+      "hint": "Mécanisme par lequel une classe reprend les attributs et les méthodes d'une autre."
+    },
+    {
+      "id": "info-174-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « encapsulation » ?",
+      "choices": [
+        "encapsulation",
+        "dissipateur thermique",
+        "périphérique de sortie",
+        "écran"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« encapsulation » = encapsulation. Regroupement des données et des méthodes, souvent avec un accès contrôlé aux détails internes.",
+      "englishTerm": "encapsulation",
+      "audioText": "encapsulation"
+    },
+    {
+      "id": "info-174-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « encapsulation » en anglais ?",
+      "choices": [
+        "encapsulation",
+        "firmware",
+        "kernel",
+        "process"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « encapsulation » (encapsulation). Regroupement des données et des méthodes, souvent avec un accès contrôlé aux détails internes.",
+      "englishTerm": "encapsulation",
+      "audioText": "encapsulation",
+      "hint": "Regroupement des données et des méthodes, souvent avec un accès contrôlé aux détails internes."
+    },
+    {
+      "id": "info-174-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "encapsulation",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "encapsulation"
+      ],
+      "explanation_fr": "« encapsulation » = « encapsulation ». Regroupement des données et des méthodes, souvent avec un accès contrôlé aux détails internes.",
+      "englishTerm": "encapsulation",
+      "audioText": "encapsulation",
+      "hint": "Regroupement des données et des méthodes, souvent avec un accès contrôlé aux détails internes."
+    },
+    {
+      "id": "info-175-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « exception » ?",
+      "choices": [
+        "exception",
+        "imprimante",
+        "USB",
+        "architecture de von Neumann"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« exception » = exception. Signal d'une situation anormale pendant l'exécution, que le programme peut traiter.",
+      "englishTerm": "exception",
+      "audioText": "exception"
+    },
+    {
+      "id": "info-175-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « exception » en anglais ?",
+      "choices": [
+        "exception",
+        "thread",
+        "interrupt",
+        "boot"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « exception » (exception). Signal d'une situation anormale pendant l'exécution, que le programme peut traiter.",
+      "englishTerm": "exception",
+      "audioText": "exception",
+      "hint": "Signal d'une situation anormale pendant l'exécution, que le programme peut traiter."
+    },
+    {
+      "id": "info-175-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "exception",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "exception"
+      ],
+      "explanation_fr": "« exception » = « exception ». Signal d'une situation anormale pendant l'exécution, que le programme peut traiter.",
+      "englishTerm": "exception",
+      "audioText": "exception",
+      "hint": "Signal d'une situation anormale pendant l'exécution, que le programme peut traiter."
+    },
+    {
+      "id": "info-106-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « algorithm » ?",
+      "choices": [
+        "algorithme",
+        "micrologiciel",
+        "noyau",
+        "processus"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« algorithm » = algorithme. Suite finie et précise d'étapes qui permet de résoudre un problème.",
+      "englishTerm": "algorithm",
+      "audioText": "algorithm"
+    },
+    {
+      "id": "info-106-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « algorithme » en anglais ?",
+      "choices": [
+        "algorithm",
+        "virtual memory",
+        "file",
+        "path"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « algorithm » (algorithme). Suite finie et précise d'étapes qui permet de résoudre un problème.",
+      "englishTerm": "algorithm",
+      "audioText": "algorithm",
+      "hint": "Suite finie et précise d'étapes qui permet de résoudre un problème."
+    },
+    {
+      "id": "info-106-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "algorithme",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "algorithm"
+      ],
+      "explanation_fr": "« algorithme » = « algorithm ». Suite finie et précise d'étapes qui permet de résoudre un problème.",
+      "englishTerm": "algorithm",
+      "audioText": "algorithm",
+      "hint": "Suite finie et précise d'étapes qui permet de résoudre un problème."
+    },
+    {
+      "id": "info-107-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « pseudocode » ?",
+      "choices": [
+        "pseudo-code",
+        "fil d'exécution",
+        "interruption",
+        "démarrage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« pseudocode » = pseudo-code. Description d'un algorithme proche d'un langage de programmation, destinée à être lue par des humains.",
+      "englishTerm": "pseudocode",
+      "audioText": "pseudocode"
+    },
+    {
+      "id": "info-107-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « pseudo-code » en anglais ?",
+      "choices": [
+        "pseudocode",
+        "file extension",
+        "formatting",
+        "shell"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « pseudocode » (pseudo-code). Description d'un algorithme proche d'un langage de programmation, destinée à être lue par des humains.",
+      "englishTerm": "pseudocode",
+      "audioText": "pseudocode",
+      "hint": "Description d'un algorithme proche d'un langage de programmation, destinée à être lue par des humains."
+    },
+    {
+      "id": "info-107-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "pseudo-code",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "pseudocode"
+      ],
+      "explanation_fr": "« pseudo-code » = « pseudocode ». Description d'un algorithme proche d'un langage de programmation, destinée à être lue par des humains.",
+      "englishTerm": "pseudocode",
+      "audioText": "pseudocode",
+      "hint": "Description d'un algorithme proche d'un langage de programmation, destinée à être lue par des humains."
+    },
+    {
+      "id": "info-108-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « flowchart » ?",
+      "choices": [
+        "organigramme de programmation",
+        "mémoire virtuelle",
+        "fichier",
+        "chemin d'accès"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« flowchart » = organigramme de programmation. Schéma qui représente les étapes d'un algorithme avec des formes reliées par des flèches.",
+      "englishTerm": "flowchart",
+      "audioText": "flowchart"
+    },
+    {
+      "id": "info-108-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « organigramme de programmation » en anglais ?",
+      "choices": [
+        "flowchart",
+        "user account",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « flowchart » (organigramme de programmation). Schéma qui représente les étapes d'un algorithme avec des formes reliées par des flèches.",
+      "englishTerm": "flowchart",
+      "audioText": "flowchart",
+      "hint": "Schéma qui représente les étapes d'un algorithme avec des formes reliées par des flèches."
+    },
+    {
+      "id": "info-108-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "flowchart",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "organigramme de programmation"
+      ],
+      "explanation_fr": "« organigramme de programmation » = « flowchart ». Schéma qui représente les étapes d'un algorithme avec des formes reliées par des flèches.",
+      "englishTerm": "flowchart",
+      "audioText": "flowchart",
+      "hint": "Schéma qui représente les étapes d'un algorithme avec des formes reliées par des flèches."
+    },
+    {
+      "id": "info-109-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data structure » ?",
+      "choices": [
+        "structure de données",
+        "extension de fichier",
+        "formatage",
+        "interpréteur de commandes"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data structure » = structure de données. Manière d'organiser des données pour les utiliser efficacement.",
+      "englishTerm": "data structure",
+      "audioText": "data structure"
+    },
+    {
+      "id": "info-109-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « structure de données » en anglais ?",
+      "choices": [
+        "data structure",
+        "Linux distribution",
+        "pseudocode",
+        "array"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data structure » (structure de données). Manière d'organiser des données pour les utiliser efficacement.",
+      "englishTerm": "data structure",
+      "audioText": "data structure",
+      "hint": "Manière d'organiser des données pour les utiliser efficacement."
+    },
+    {
+      "id": "info-109-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « structure de données » se dit : data ___.",
+      "accepted_answers": [
+        "structure",
+        "data structure"
+      ],
+      "explanation_fr": "« structure de données » se dit « data structure ». Manière d'organiser des données pour les utiliser efficacement.",
+      "englishTerm": "data structure",
+      "audioText": "data structure",
+      "hint": "Manière d'organiser des données pour les utiliser efficacement."
+    },
+    {
+      "id": "info-110-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « array » ?",
+      "choices": [
+        "tableau",
+        "compte utilisateur",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« array » = tableau. Structure contenant des éléments repérés par leur indice.",
+      "englishTerm": "array",
+      "audioText": "array"
+    },
+    {
+      "id": "info-110-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tableau » en anglais ?",
+      "choices": [
+        "array",
+        "index",
+        "queue",
+        "set"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « array » (tableau). Structure contenant des éléments repérés par leur indice.",
+      "englishTerm": "array",
+      "audioText": "array",
+      "hint": "Structure contenant des éléments repérés par leur indice."
+    },
+    {
+      "id": "info-110-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tableau",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "array"
+      ],
+      "explanation_fr": "« tableau » = « array ». Structure contenant des éléments repérés par leur indice.",
+      "englishTerm": "array",
+      "audioText": "array",
+      "hint": "Structure contenant des éléments repérés par leur indice."
+    },
+    {
+      "id": "info-111-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « index » ?",
+      "choices": [
+        "indice",
+        "distribution Linux",
+        "pseudo-code",
+        "tableau"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« index » = indice. Nombre qui indique la position d'un élément dans une suite.",
+      "englishTerm": "index",
+      "audioText": "index"
+    },
+    {
+      "id": "info-111-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « indice » en anglais ?",
+      "choices": [
+        "index",
+        "tree",
+        "leaf",
+        "graph"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « index » (indice). Nombre qui indique la position d'un élément dans une suite.",
+      "englishTerm": "index",
+      "audioText": "index",
+      "hint": "Nombre qui indique la position d'un élément dans une suite."
+    },
+    {
+      "id": "info-111-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "indice",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "index"
+      ],
+      "explanation_fr": "« indice » = « index ». Nombre qui indique la position d'un élément dans une suite.",
+      "englishTerm": "index",
+      "audioText": "index",
+      "hint": "Nombre qui indique la position d'un élément dans une suite."
+    },
+    {
+      "id": "info-112-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « linked list » ?",
+      "choices": [
+        "liste chaînée",
+        "indice",
+        "file d'attente",
+        "ensemble"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« linked list » = liste chaînée. Suite d'éléments dans laquelle chaque élément contient une référence vers le suivant.",
+      "englishTerm": "linked list",
+      "audioText": "linked list"
+    },
+    {
+      "id": "info-112-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « liste chaînée » en anglais ?",
+      "choices": [
+        "linked list",
+        "edge",
+        "linear search",
+        "bubble sort"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « linked list » (liste chaînée). Suite d'éléments dans laquelle chaque élément contient une référence vers le suivant.",
+      "englishTerm": "linked list",
+      "audioText": "linked list",
+      "hint": "Suite d'éléments dans laquelle chaque élément contient une référence vers le suivant."
+    },
+    {
+      "id": "info-112-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "liste chaînée",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "linked list"
+      ],
+      "explanation_fr": "« liste chaînée » se dit « linked list ». Suite d'éléments dans laquelle chaque élément contient une référence vers le suivant.",
+      "englishTerm": "linked list",
+      "audioText": "linked list",
+      "hint": "Suite d'éléments dans laquelle chaque élément contient une référence vers le suivant."
+    },
+    {
+      "id": "info-113-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « stack » ?",
+      "choices": [
+        "pile",
+        "arbre",
+        "feuille",
+        "graphe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« stack » = pile. Structure dans laquelle le dernier élément ajouté est le premier retiré (LIFO).",
+      "englishTerm": "stack",
+      "audioText": "stack"
+    },
+    {
+      "id": "info-113-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « pile » en anglais ?",
+      "choices": [
+        "stack",
+        "insertion sort",
+        "quicksort",
+        "greedy algorithm"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « stack » (pile). Structure dans laquelle le dernier élément ajouté est le premier retiré (LIFO).",
+      "englishTerm": "stack",
+      "audioText": "stack",
+      "hint": "Structure dans laquelle le dernier élément ajouté est le premier retiré (LIFO)."
+    },
+    {
+      "id": "info-113-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "stack",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "pile"
+      ],
+      "explanation_fr": "« pile » = « stack ». Structure dans laquelle le dernier élément ajouté est le premier retiré (LIFO).",
+      "englishTerm": "stack",
+      "audioText": "stack",
+      "hint": "Structure dans laquelle le dernier élément ajouté est le premier retiré (LIFO)."
+    },
+    {
+      "id": "info-114-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « queue » ?",
+      "choices": [
+        "file d'attente",
+        "arête",
+        "recherche linéaire",
+        "tri à bulles"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« queue » = file d'attente. Structure dans laquelle le premier élément ajouté est le premier retiré (FIFO).",
+      "englishTerm": "queue",
+      "audioText": "queue"
+    },
+    {
+      "id": "info-114-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « file d'attente » en anglais ?",
+      "choices": [
+        "queue",
+        "dynamic programming",
+        "programming language",
+        "statement"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « queue » (file d'attente). Structure dans laquelle le premier élément ajouté est le premier retiré (FIFO).",
+      "englishTerm": "queue",
+      "audioText": "queue",
+      "hint": "Structure dans laquelle le premier élément ajouté est le premier retiré (FIFO)."
+    },
+    {
+      "id": "info-114-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "file d'attente",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "queue"
+      ],
+      "explanation_fr": "« file d'attente » = « queue ». Structure dans laquelle le premier élément ajouté est le premier retiré (FIFO).",
+      "englishTerm": "queue",
+      "audioText": "queue",
+      "hint": "Structure dans laquelle le premier élément ajouté est le premier retiré (FIFO)."
+    },
+    {
+      "id": "info-115-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « dictionary » ?",
+      "choices": [
+        "dictionnaire",
+        "tri par insertion",
+        "tri rapide",
+        "algorithme glouton"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« dictionary » = dictionnaire. Structure qui associe des clés à des valeurs.",
+      "englishTerm": "dictionary",
+      "audioText": "dictionary"
+    },
+    {
+      "id": "info-115-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « dictionnaire » en anglais ?",
+      "choices": [
+        "dictionary",
+        "expression",
+        "assignment",
+        "conditional statement"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « dictionary » (dictionnaire). Structure qui associe des clés à des valeurs.",
+      "englishTerm": "dictionary",
+      "audioText": "dictionary",
+      "hint": "Structure qui associe des clés à des valeurs."
+    },
+    {
+      "id": "info-115-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "dictionnaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "dictionary"
+      ],
+      "explanation_fr": "« dictionnaire » = « dictionary ». Structure qui associe des clés à des valeurs.",
+      "englishTerm": "dictionary",
+      "audioText": "dictionary",
+      "hint": "Structure qui associe des clés à des valeurs."
+    },
+    {
+      "id": "info-116-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « hash table » ?",
+      "choices": [
+        "table de hachage",
+        "programmation dynamique",
+        "langage de programmation",
+        "instruction"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« hash table » = table de hachage. Structure qui utilise une fonction de hachage pour retrouver rapidement une valeur à partir de sa clé.",
+      "englishTerm": "hash table",
+      "audioText": "hash table"
+    },
+    {
+      "id": "info-116-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « table de hachage » en anglais ?",
+      "choices": [
+        "hash table",
+        "loop",
+        "iteration",
+        "argument"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « hash table » (table de hachage). Structure qui utilise une fonction de hachage pour retrouver rapidement une valeur à partir de sa clé.",
+      "englishTerm": "hash table",
+      "audioText": "hash table",
+      "hint": "Structure qui utilise une fonction de hachage pour retrouver rapidement une valeur à partir de sa clé."
+    },
+    {
+      "id": "info-116-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « table de hachage » se dit : hash ___.",
+      "accepted_answers": [
+        "table",
+        "hash table"
+      ],
+      "explanation_fr": "« table de hachage » se dit « hash table ». Structure qui utilise une fonction de hachage pour retrouver rapidement une valeur à partir de sa clé.",
+      "englishTerm": "hash table",
+      "audioText": "hash table",
+      "hint": "Structure qui utilise une fonction de hachage pour retrouver rapidement une valeur à partir de sa clé."
+    },
+    {
+      "id": "info-117-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « set » ?",
+      "choices": [
+        "ensemble",
+        "expression",
+        "affectation",
+        "condition"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« set » = ensemble. Collection d'éléments sans doublon.",
+      "englishTerm": "set",
+      "audioText": "set"
+    },
+    {
+      "id": "info-117-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « ensemble » en anglais ?",
+      "choices": [
+        "set",
+        "return value",
+        "library",
+        "interpreter"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « set » (ensemble). Collection d'éléments sans doublon.",
+      "englishTerm": "set",
+      "audioText": "set",
+      "hint": "Collection d'éléments sans doublon."
+    },
+    {
+      "id": "info-117-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "set",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "ensemble"
+      ],
+      "explanation_fr": "« ensemble » = « set ». Collection d'éléments sans doublon.",
+      "englishTerm": "set",
+      "audioText": "set",
+      "hint": "Collection d'éléments sans doublon."
+    },
+    {
+      "id": "info-118-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « tree » ?",
+      "choices": [
+        "arbre",
+        "boucle",
+        "itération",
+        "argument"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« tree » = arbre. Structure hiérarchique de nœuds partant d'une racine, où chaque autre nœud a un seul parent.",
+      "englishTerm": "tree",
+      "audioText": "tree"
+    },
+    {
+      "id": "info-118-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « arbre » en anglais ?",
+      "choices": [
+        "tree",
+        "machine code",
+        "object",
+        "inheritance"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « tree » (arbre). Structure hiérarchique de nœuds partant d'une racine, où chaque autre nœud a un seul parent.",
+      "englishTerm": "tree",
+      "audioText": "tree",
+      "hint": "Structure hiérarchique de nœuds partant d'une racine, où chaque autre nœud a un seul parent."
+    },
+    {
+      "id": "info-118-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "arbre",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "tree"
+      ],
+      "explanation_fr": "« arbre » = « tree ». Structure hiérarchique de nœuds partant d'une racine, où chaque autre nœud a un seul parent.",
+      "englishTerm": "tree",
+      "audioText": "tree",
+      "hint": "Structure hiérarchique de nœuds partant d'une racine, où chaque autre nœud a un seul parent."
+    },
+    {
+      "id": "info-119-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « node » ?",
+      "choices": [
+        "nœud",
+        "valeur de retour",
+        "bibliothèque",
+        "interpréteur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« node » = nœud. Élément d'une structure chaînée, d'un arbre ou d'un graphe.",
+      "englishTerm": "node",
+      "audioText": "node"
+    },
+    {
+      "id": "info-119-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « nœud » en anglais ?",
+      "choices": [
+        "node",
+        "encapsulation",
+        "software development life cycle",
+        "software design"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « node » (nœud). Élément d'une structure chaînée, d'un arbre ou d'un graphe.",
+      "englishTerm": "node",
+      "audioText": "node",
+      "hint": "Élément d'une structure chaînée, d'un arbre ou d'un graphe."
+    },
+    {
+      "id": "info-119-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "nœud",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "node"
+      ],
+      "explanation_fr": "« nœud » = « node ». Élément d'une structure chaînée, d'un arbre ou d'un graphe.",
+      "englishTerm": "node",
+      "audioText": "node",
+      "hint": "Élément d'une structure chaînée, d'un arbre ou d'un graphe."
+    },
+    {
+      "id": "info-120-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « root » ?",
+      "choices": [
+        "racine",
+        "langage machine",
+        "objet",
+        "héritage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« root » = racine. Nœud au sommet d'un arbre, qui n'a pas de parent.",
+      "englishTerm": "root",
+      "audioText": "root"
+    },
+    {
+      "id": "info-120-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « racine » en anglais ?",
+      "choices": [
+        "root",
+        "software architecture",
+        "Scrum",
+        "version control"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « root » (racine). Nœud au sommet d'un arbre, qui n'a pas de parent.",
+      "englishTerm": "root",
+      "audioText": "root",
+      "hint": "Nœud au sommet d'un arbre, qui n'a pas de parent."
+    },
+    {
+      "id": "info-120-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "root",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "racine"
+      ],
+      "explanation_fr": "« racine » = « root ». Nœud au sommet d'un arbre, qui n'a pas de parent.",
+      "englishTerm": "root",
+      "audioText": "root",
+      "hint": "Nœud au sommet d'un arbre, qui n'a pas de parent."
+    },
+    {
+      "id": "info-121-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « leaf » ?",
+      "choices": [
+        "feuille",
+        "encapsulation",
+        "cycle de vie du logiciel",
+        "conception logicielle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« leaf » = feuille. Nœud d'un arbre qui n'a pas d'enfant.",
+      "englishTerm": "leaf",
+      "audioText": "leaf"
+    },
+    {
+      "id": "info-121-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « feuille » en anglais ?",
+      "choices": [
+        "leaf",
+        "Git",
+        "branch",
+        "bug"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « leaf » (feuille). Nœud d'un arbre qui n'a pas d'enfant.",
+      "englishTerm": "leaf",
+      "audioText": "leaf",
+      "hint": "Nœud d'un arbre qui n'a pas d'enfant."
+    },
+    {
+      "id": "info-121-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "feuille",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "leaf"
+      ],
+      "explanation_fr": "« feuille » = « leaf ». Nœud d'un arbre qui n'a pas d'enfant.",
+      "englishTerm": "leaf",
+      "audioText": "leaf",
+      "hint": "Nœud d'un arbre qui n'a pas d'enfant."
+    },
+    {
+      "id": "info-122-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « binary tree » ?",
+      "choices": [
+        "arbre binaire",
+        "architecture logicielle",
+        "Scrum",
+        "gestion de versions"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« binary tree » = arbre binaire. Arbre dans lequel chaque nœud a au plus deux enfants.",
+      "englishTerm": "binary tree",
+      "audioText": "binary tree"
+    },
+    {
+      "id": "info-122-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « arbre binaire » en anglais ?",
+      "choices": [
+        "binary tree",
+        "debugging",
+        "integration test",
+        "refactoring"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « binary tree » (arbre binaire). Arbre dans lequel chaque nœud a au plus deux enfants.",
+      "englishTerm": "binary tree",
+      "audioText": "binary tree",
+      "hint": "Arbre dans lequel chaque nœud a au plus deux enfants."
+    },
+    {
+      "id": "info-122-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "arbre binaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "binary tree"
+      ],
+      "explanation_fr": "« arbre binaire » se dit « binary tree ». Arbre dans lequel chaque nœud a au plus deux enfants.",
+      "englishTerm": "binary tree",
+      "audioText": "binary tree",
+      "hint": "Arbre dans lequel chaque nœud a au plus deux enfants."
+    },
+    {
+      "id": "info-123-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « binary search tree » ?",
+      "choices": [
+        "arbre binaire de recherche",
+        "Git",
+        "branche",
+        "bogue"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« binary search tree » = arbre binaire de recherche. Arbre binaire où les valeurs plus petites qu'un nœud sont à gauche et les plus grandes à droite.",
+      "englishTerm": "binary search tree",
+      "audioText": "binary search tree"
+    },
+    {
+      "id": "info-123-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « arbre binaire de recherche » en anglais ?",
+      "choices": [
+        "binary search tree",
+        "documentation",
+        "continuous integration",
+        "Unified Modeling Language (UML)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « binary search tree » (arbre binaire de recherche). Arbre binaire où les valeurs plus petites qu'un nœud sont à gauche et les plus grandes à droite.",
+      "englishTerm": "binary search tree",
+      "audioText": "binary search tree",
+      "hint": "Arbre binaire où les valeurs plus petites qu'un nœud sont à gauche et les plus grandes à droite."
+    },
+    {
+      "id": "info-123-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « arbre binaire de recherche » se dit : binary search ___.",
+      "accepted_answers": [
+        "tree",
+        "binary search tree"
+      ],
+      "explanation_fr": "« arbre binaire de recherche » se dit « binary search tree ». Arbre binaire où les valeurs plus petites qu'un nœud sont à gauche et les plus grandes à droite.",
+      "englishTerm": "binary search tree",
+      "audioText": "binary search tree",
+      "hint": "Arbre binaire où les valeurs plus petites qu'un nœud sont à gauche et les plus grandes à droite."
+    },
+    {
+      "id": "info-163-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « library » signifie « bibliothèque ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « library » se traduit bien par « bibliothèque ». (library = bibliothèque · module = module · compiler = compilateur · interpreter = interpréteur)",
+      "englishTerm": "library",
+      "audioText": "library"
+    },
+    {
+      "id": "info-167-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « machine code » signifie « programmation orientée objet ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « machine code » signifie « langage machine », alors que « programmation orientée objet » se dit « object-oriented programming ».",
+      "englishTerm": "machine code",
+      "audioText": "machine code"
+    },
+    {
+      "id": "info-171-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « method » signifie « méthode ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « method » se traduit bien par « méthode ». (method = méthode · attribute = attribut · inheritance = héritage · encapsulation = encapsulation)",
+      "englishTerm": "method",
+      "audioText": "method"
+    },
+    {
+      "id": "info-175-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « exception » signifie « algorithme ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « exception » signifie « exception », alors que « algorithme » se dit « algorithm ».",
+      "englishTerm": "exception",
+      "audioText": "exception"
+    },
+    {
+      "id": "info-109-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « data structure » signifie « structure de données ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « data structure » se traduit bien par « structure de données ». (data structure = structure de données · array = tableau · index = indice · linked list = liste chaînée)",
+      "englishTerm": "data structure",
+      "audioText": "data structure"
+    },
+    {
+      "id": "info-113-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « stack » signifie « file d'attente ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « stack » signifie « pile », alors que « file d'attente » se dit « queue ».",
+      "englishTerm": "stack",
+      "audioText": "stack"
+    },
+    {
+      "id": "info-117-pairs-module-2",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « set » signifie « ensemble ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « set » se traduit bien par « ensemble ». (set = ensemble · tree = arbre · node = nœud · root = racine)",
+      "englishTerm": "set",
+      "audioText": "set"
+    },
+    {
+      "id": "info-124-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « graph » ?",
+      "choices": [
+        "graphe",
+        "tri par insertion",
+        "tri rapide",
+        "algorithme glouton"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« graph » = graphe. Ensemble de sommets reliés par des arêtes ou des arcs.",
+      "englishTerm": "graph",
+      "audioText": "graph"
+    },
+    {
+      "id": "info-124-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « graphe » en anglais ?",
+      "choices": [
+        "graph",
+        "binary system",
+        "octal system",
+        "least significant bit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « graph » (graphe). Ensemble de sommets reliés par des arêtes ou des arcs.",
+      "englishTerm": "graph",
+      "audioText": "graph",
+      "hint": "Ensemble de sommets reliés par des arêtes ou des arcs."
+    },
+    {
+      "id": "info-124-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "graphe",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "graph"
+      ],
+      "explanation_fr": "« graphe » = « graph ». Ensemble de sommets reliés par des arêtes ou des arcs.",
+      "englishTerm": "graph",
+      "audioText": "graph",
+      "hint": "Ensemble de sommets reliés par des arêtes ou des arcs."
+    },
+    {
+      "id": "info-125-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « edge » ?",
+      "choices": [
+        "arête",
+        "programmation dynamique",
+        "donnée",
+        "quartet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« edge » = arête. Liaison entre deux sommets d'un graphe.",
+      "englishTerm": "edge",
+      "audioText": "edge"
+    },
+    {
+      "id": "info-125-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « arête » en anglais ?",
+      "choices": [
+        "edge",
+        "two's complement",
+        "boolean",
+        "character encoding"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « edge » (arête). Liaison entre deux sommets d'un graphe.",
+      "englishTerm": "edge",
+      "audioText": "edge",
+      "hint": "Liaison entre deux sommets d'un graphe."
+    },
+    {
+      "id": "info-125-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "edge",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "arête"
+      ],
+      "explanation_fr": "« arête » = « edge ». Liaison entre deux sommets d'un graphe.",
+      "englishTerm": "edge",
+      "audioText": "edge",
+      "hint": "Liaison entre deux sommets d'un graphe."
+    },
+    {
+      "id": "info-126-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « breadth-first search (BFS) » ?",
+      "choices": [
+        "parcours en largeur",
+        "système binaire",
+        "système octal",
+        "bit de poids faible"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« breadth-first search (BFS) » = parcours en largeur. Parcours d'un graphe qui visite les sommets par distance croissante, en nombre d'arêtes, depuis le départ.",
+      "englishTerm": "breadth-first search (BFS)",
+      "audioText": "breadth-first search (BFS)"
+    },
+    {
+      "id": "info-126-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « parcours en largeur » en anglais ?",
+      "choices": [
+        "breadth-first search (BFS)",
+        "ASCII",
+        "kilobyte",
+        "gigabyte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « breadth-first search (BFS) » (parcours en largeur). Parcours d'un graphe qui visite les sommets par distance croissante, en nombre d'arêtes, depuis le départ.",
+      "englishTerm": "breadth-first search (BFS)",
+      "audioText": "breadth-first search (BFS)",
+      "hint": "Parcours d'un graphe qui visite les sommets par distance croissante, en nombre d'arêtes, depuis le départ."
+    },
+    {
+      "id": "info-127-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « depth-first search (DFS) » ?",
+      "choices": [
+        "parcours en profondeur",
+        "complément à deux",
+        "booléen",
+        "encodage de caractères"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« depth-first search (DFS) » = parcours en profondeur. Parcours d'un graphe qui avance le plus loin possible sur une branche avant de revenir en arrière.",
+      "englishTerm": "depth-first search (DFS)",
+      "audioText": "depth-first search (DFS)"
+    },
+    {
+      "id": "info-127-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « parcours en profondeur » en anglais ?",
+      "choices": [
+        "depth-first search (DFS)",
+        "Boolean algebra",
+        "OR operator",
+        "truth table"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « depth-first search (DFS) » (parcours en profondeur). Parcours d'un graphe qui avance le plus loin possible sur une branche avant de revenir en arrière.",
+      "englishTerm": "depth-first search (DFS)",
+      "audioText": "depth-first search (DFS)",
+      "hint": "Parcours d'un graphe qui avance le plus loin possible sur une branche avant de revenir en arrière."
+    },
+    {
+      "id": "info-128-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « linear search » ?",
+      "choices": [
+        "recherche linéaire",
+        "ASCII",
+        "kilooctet",
+        "gigaoctet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« linear search » = recherche linéaire. Recherche qui examine les éléments un par un.",
+      "englishTerm": "linear search",
+      "audioText": "linear search"
+    },
+    {
+      "id": "info-128-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « recherche linéaire » en anglais ?",
+      "choices": [
+        "linear search",
+        "bit shift",
+        "hardware",
+        "arithmetic logic unit (ALU)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « linear search » (recherche linéaire). Recherche qui examine les éléments un par un.",
+      "englishTerm": "linear search",
+      "audioText": "linear search",
+      "hint": "Recherche qui examine les éléments un par un."
+    },
+    {
+      "id": "info-128-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « recherche linéaire » se dit : linear ___.",
+      "accepted_answers": [
+        "search",
+        "linear search"
+      ],
+      "explanation_fr": "« recherche linéaire » se dit « linear search ». Recherche qui examine les éléments un par un.",
+      "englishTerm": "linear search",
+      "audioText": "linear search",
+      "hint": "Recherche qui examine les éléments un par un."
+    },
+    {
+      "id": "info-129-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « binary search » ?",
+      "choices": [
+        "recherche dichotomique",
+        "algèbre de Boole",
+        "opérateur OU",
+        "table de vérité"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« binary search » = recherche dichotomique. Recherche dans une suite triée qui divise par deux l'intervalle examiné à chaque étape.",
+      "englishTerm": "binary search",
+      "audioText": "binary search"
+    },
+    {
+      "id": "info-129-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « recherche dichotomique » en anglais ?",
+      "choices": [
+        "binary search",
+        "control unit",
+        "random access memory (RAM)",
+        "flash memory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « binary search » (recherche dichotomique). Recherche dans une suite triée qui divise par deux l'intervalle examiné à chaque étape.",
+      "englishTerm": "binary search",
+      "audioText": "binary search",
+      "hint": "Recherche dans une suite triée qui divise par deux l'intervalle examiné à chaque étape."
+    },
+    {
+      "id": "info-129-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "recherche dichotomique",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "binary search"
+      ],
+      "explanation_fr": "« recherche dichotomique » se dit « binary search ». Recherche dans une suite triée qui divise par deux l'intervalle examiné à chaque étape.",
+      "englishTerm": "binary search",
+      "audioText": "binary search",
+      "hint": "Recherche dans une suite triée qui divise par deux l'intervalle examiné à chaque étape."
+    },
+    {
+      "id": "info-130-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « sorting » ?",
+      "choices": [
+        "tri",
+        "décalage de bits",
+        "matériel",
+        "unité arithmétique et logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« sorting » = tri. Opération qui range des éléments selon un ordre défini.",
+      "englishTerm": "sorting",
+      "audioText": "sorting"
+    },
+    {
+      "id": "info-130-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri » en anglais ?",
+      "choices": [
+        "sorting",
+        "hard disk drive (HDD)",
+        "bus",
+        "power supply unit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « sorting » (tri). Opération qui range des éléments selon un ordre défini.",
+      "englishTerm": "sorting",
+      "audioText": "sorting",
+      "hint": "Opération qui range des éléments selon un ordre défini."
+    },
+    {
+      "id": "info-130-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tri",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "sorting"
+      ],
+      "explanation_fr": "« tri » = « sorting ». Opération qui range des éléments selon un ordre défini.",
+      "englishTerm": "sorting",
+      "audioText": "sorting",
+      "hint": "Opération qui range des éléments selon un ordre défini."
+    },
+    {
+      "id": "info-131-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « bubble sort » ?",
+      "choices": [
+        "tri à bulles",
+        "unité de contrôle",
+        "mémoire vive",
+        "mémoire flash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bubble sort » = tri à bulles. Tri qui échange de façon répétée les éléments voisins mal ordonnés.",
+      "englishTerm": "bubble sort",
+      "audioText": "bubble sort"
+    },
+    {
+      "id": "info-131-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri à bulles » en anglais ?",
+      "choices": [
+        "bubble sort",
+        "heat sink",
+        "output device",
+        "monitor"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « bubble sort » (tri à bulles). Tri qui échange de façon répétée les éléments voisins mal ordonnés.",
+      "englishTerm": "bubble sort",
+      "audioText": "bubble sort",
+      "hint": "Tri qui échange de façon répétée les éléments voisins mal ordonnés."
+    },
+    {
+      "id": "info-131-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « tri à bulles » se dit : bubble ___.",
+      "accepted_answers": [
+        "sort",
+        "bubble sort"
+      ],
+      "explanation_fr": "« tri à bulles » se dit « bubble sort ». Tri qui échange de façon répétée les éléments voisins mal ordonnés.",
+      "englishTerm": "bubble sort",
+      "audioText": "bubble sort",
+      "hint": "Tri qui échange de façon répétée les éléments voisins mal ordonnés."
+    },
+    {
+      "id": "info-132-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « insertion sort » ?",
+      "choices": [
+        "tri par insertion",
+        "disque dur",
+        "bus",
+        "bloc d'alimentation"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« insertion sort » = tri par insertion. Tri qui place chaque nouvel élément à sa position dans la partie déjà triée.",
+      "englishTerm": "insertion sort",
+      "audioText": "insertion sort"
+    },
+    {
+      "id": "info-132-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri par insertion » en anglais ?",
+      "choices": [
+        "insertion sort",
+        "printer",
+        "Universal Serial Bus (USB)",
+        "von Neumann architecture"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « insertion sort » (tri par insertion). Tri qui place chaque nouvel élément à sa position dans la partie déjà triée.",
+      "englishTerm": "insertion sort",
+      "audioText": "insertion sort",
+      "hint": "Tri qui place chaque nouvel élément à sa position dans la partie déjà triée."
+    },
+    {
+      "id": "info-132-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tri par insertion",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "insertion sort"
+      ],
+      "explanation_fr": "« tri par insertion » se dit « insertion sort ». Tri qui place chaque nouvel élément à sa position dans la partie déjà triée.",
+      "englishTerm": "insertion sort",
+      "audioText": "insertion sort",
+      "hint": "Tri qui place chaque nouvel élément à sa position dans la partie déjà triée."
+    },
+    {
+      "id": "info-133-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « selection sort » ?",
+      "choices": [
+        "tri par sélection",
+        "dissipateur thermique",
+        "périphérique de sortie",
+        "écran"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« selection sort » = tri par sélection. Tri qui choisit à chaque étape le plus petit élément restant et le place à la suite.",
+      "englishTerm": "selection sort",
+      "audioText": "selection sort"
+    },
+    {
+      "id": "info-133-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri par sélection » en anglais ?",
+      "choices": [
+        "selection sort",
+        "firmware",
+        "kernel",
+        "process"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « selection sort » (tri par sélection). Tri qui choisit à chaque étape le plus petit élément restant et le place à la suite.",
+      "englishTerm": "selection sort",
+      "audioText": "selection sort",
+      "hint": "Tri qui choisit à chaque étape le plus petit élément restant et le place à la suite."
+    },
+    {
+      "id": "info-133-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « tri par sélection » se dit : selection ___.",
+      "accepted_answers": [
+        "sort",
+        "selection sort"
+      ],
+      "explanation_fr": "« tri par sélection » se dit « selection sort ». Tri qui choisit à chaque étape le plus petit élément restant et le place à la suite.",
+      "englishTerm": "selection sort",
+      "audioText": "selection sort",
+      "hint": "Tri qui choisit à chaque étape le plus petit élément restant et le place à la suite."
+    },
+    {
+      "id": "info-134-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « merge sort » ?",
+      "choices": [
+        "tri fusion",
+        "imprimante",
+        "USB",
+        "architecture de von Neumann"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« merge sort » = tri fusion. Tri qui divise la suite en deux, trie chaque moitié, puis les fusionne.",
+      "englishTerm": "merge sort",
+      "audioText": "merge sort"
+    },
+    {
+      "id": "info-134-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri fusion » en anglais ?",
+      "choices": [
+        "merge sort",
+        "thread",
+        "interrupt",
+        "boot"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « merge sort » (tri fusion). Tri qui divise la suite en deux, trie chaque moitié, puis les fusionne.",
+      "englishTerm": "merge sort",
+      "audioText": "merge sort",
+      "hint": "Tri qui divise la suite en deux, trie chaque moitié, puis les fusionne."
+    },
+    {
+      "id": "info-134-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tri fusion",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "merge sort"
+      ],
+      "explanation_fr": "« tri fusion » se dit « merge sort ». Tri qui divise la suite en deux, trie chaque moitié, puis les fusionne.",
+      "englishTerm": "merge sort",
+      "audioText": "merge sort",
+      "hint": "Tri qui divise la suite en deux, trie chaque moitié, puis les fusionne."
+    },
+    {
+      "id": "info-135-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « quicksort » ?",
+      "choices": [
+        "tri rapide",
+        "micrologiciel",
+        "noyau",
+        "processus"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« quicksort » = tri rapide. Tri qui répartit les éléments autour d'un pivot, puis trie chaque partie.",
+      "englishTerm": "quicksort",
+      "audioText": "quicksort"
+    },
+    {
+      "id": "info-135-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri rapide » en anglais ?",
+      "choices": [
+        "quicksort",
+        "virtual memory",
+        "file",
+        "path"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « quicksort » (tri rapide). Tri qui répartit les éléments autour d'un pivot, puis trie chaque partie.",
+      "englishTerm": "quicksort",
+      "audioText": "quicksort",
+      "hint": "Tri qui répartit les éléments autour d'un pivot, puis trie chaque partie."
+    },
+    {
+      "id": "info-135-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tri rapide",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "quicksort"
+      ],
+      "explanation_fr": "« tri rapide » = « quicksort ». Tri qui répartit les éléments autour d'un pivot, puis trie chaque partie.",
+      "englishTerm": "quicksort",
+      "audioText": "quicksort",
+      "hint": "Tri qui répartit les éléments autour d'un pivot, puis trie chaque partie."
+    },
+    {
+      "id": "info-136-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « recursion » ?",
+      "choices": [
+        "récursivité",
+        "fil d'exécution",
+        "interruption",
+        "démarrage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« recursion » = récursivité. Technique dans laquelle une fonction s'appelle elle-même, avec un cas d'arrêt.",
+      "englishTerm": "recursion",
+      "audioText": "recursion"
+    },
+    {
+      "id": "info-136-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « récursivité » en anglais ?",
+      "choices": [
+        "recursion",
+        "file extension",
+        "formatting",
+        "shell"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « recursion » (récursivité). Technique dans laquelle une fonction s'appelle elle-même, avec un cas d'arrêt.",
+      "englishTerm": "recursion",
+      "audioText": "recursion",
+      "hint": "Technique dans laquelle une fonction s'appelle elle-même, avec un cas d'arrêt."
+    },
+    {
+      "id": "info-136-typed",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "recursion",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "récursivité"
+      ],
+      "explanation_fr": "« récursivité » = « recursion ». Technique dans laquelle une fonction s'appelle elle-même, avec un cas d'arrêt.",
+      "englishTerm": "recursion",
+      "audioText": "recursion",
+      "hint": "Technique dans laquelle une fonction s'appelle elle-même, avec un cas d'arrêt."
+    },
+    {
+      "id": "info-137-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « divide and conquer » ?",
+      "choices": [
+        "diviser pour régner",
+        "mémoire virtuelle",
+        "fichier",
+        "chemin d'accès"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« divide and conquer » = diviser pour régner. Méthode qui découpe un problème en sous-problèmes, les résout, puis combine les résultats.",
+      "englishTerm": "divide and conquer",
+      "audioText": "divide and conquer"
+    },
+    {
+      "id": "info-137-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « diviser pour régner » en anglais ?",
+      "choices": [
+        "divide and conquer",
+        "user account",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « divide and conquer » (diviser pour régner). Méthode qui découpe un problème en sous-problèmes, les résout, puis combine les résultats.",
+      "englishTerm": "divide and conquer",
+      "audioText": "divide and conquer",
+      "hint": "Méthode qui découpe un problème en sous-problèmes, les résout, puis combine les résultats."
+    },
+    {
+      "id": "info-137-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « diviser pour régner » se dit : divide and ___.",
+      "accepted_answers": [
+        "conquer",
+        "divide and conquer"
+      ],
+      "explanation_fr": "« diviser pour régner » se dit « divide and conquer ». Méthode qui découpe un problème en sous-problèmes, les résout, puis combine les résultats.",
+      "englishTerm": "divide and conquer",
+      "audioText": "divide and conquer",
+      "hint": "Méthode qui découpe un problème en sous-problèmes, les résout, puis combine les résultats."
+    },
+    {
+      "id": "info-138-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « greedy algorithm » ?",
+      "choices": [
+        "algorithme glouton",
+        "extension de fichier",
+        "formatage",
+        "interpréteur de commandes"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« greedy algorithm » = algorithme glouton. Algorithme qui fait à chaque étape le meilleur choix immédiat, sans garantir en général la meilleure solution globale.",
+      "englishTerm": "greedy algorithm",
+      "audioText": "greedy algorithm"
+    },
+    {
+      "id": "info-138-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « algorithme glouton » en anglais ?",
+      "choices": [
+        "greedy algorithm",
+        "Linux distribution",
+        "pseudocode",
+        "array"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « greedy algorithm » (algorithme glouton). Algorithme qui fait à chaque étape le meilleur choix immédiat, sans garantir en général la meilleure solution globale.",
+      "englishTerm": "greedy algorithm",
+      "audioText": "greedy algorithm",
+      "hint": "Algorithme qui fait à chaque étape le meilleur choix immédiat, sans garantir en général la meilleure solution globale."
+    },
+    {
+      "id": "info-138-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "algorithme glouton",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "greedy algorithm"
+      ],
+      "explanation_fr": "« algorithme glouton » se dit « greedy algorithm ». Algorithme qui fait à chaque étape le meilleur choix immédiat, sans garantir en général la meilleure solution globale.",
+      "englishTerm": "greedy algorithm",
+      "audioText": "greedy algorithm",
+      "hint": "Algorithme qui fait à chaque étape le meilleur choix immédiat, sans garantir en général la meilleure solution globale."
+    },
+    {
+      "id": "info-139-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « dynamic programming » ?",
+      "choices": [
+        "programmation dynamique",
+        "compte utilisateur",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« dynamic programming » = programmation dynamique. Méthode qui résout un problème en mémorisant les résultats de sous-problèmes qui se répètent.",
+      "englishTerm": "dynamic programming",
+      "audioText": "dynamic programming"
+    },
+    {
+      "id": "info-139-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « programmation dynamique » en anglais ?",
+      "choices": [
+        "dynamic programming",
+        "index",
+        "queue",
+        "set"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « dynamic programming » (programmation dynamique). Méthode qui résout un problème en mémorisant les résultats de sous-problèmes qui se répètent.",
+      "englishTerm": "dynamic programming",
+      "audioText": "dynamic programming",
+      "hint": "Méthode qui résout un problème en mémorisant les résultats de sous-problèmes qui se répètent."
+    },
+    {
+      "id": "info-139-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « programmation dynamique » se dit : dynamic ___.",
+      "accepted_answers": [
+        "programming",
+        "dynamic programming"
+      ],
+      "explanation_fr": "« programmation dynamique » se dit « dynamic programming ». Méthode qui résout un problème en mémorisant les résultats de sous-problèmes qui se répètent.",
+      "englishTerm": "dynamic programming",
+      "audioText": "dynamic programming",
+      "hint": "Méthode qui résout un problème en mémorisant les résultats de sous-problèmes qui se répètent."
+    },
+    {
+      "id": "info-140-en2fr",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « computational complexity » ?",
+      "choices": [
+        "complexité algorithmique",
+        "distribution Linux",
+        "pseudo-code",
+        "tableau"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« computational complexity » = complexité algorithmique. Mesure des ressources, comme le temps ou la mémoire, qu'un algorithme demande selon la taille de l'entrée.",
+      "englishTerm": "computational complexity",
+      "audioText": "computational complexity"
+    },
+    {
+      "id": "info-140-fr2en",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « complexité algorithmique » en anglais ?",
+      "choices": [
+        "computational complexity",
+        "tree",
+        "leaf",
+        "graph"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « computational complexity » (complexité algorithmique). Mesure des ressources, comme le temps ou la mémoire, qu'un algorithme demande selon la taille de l'entrée.",
+      "englishTerm": "computational complexity",
+      "audioText": "computational complexity",
+      "hint": "Mesure des ressources, comme le temps ou la mémoire, qu'un algorithme demande selon la taille de l'entrée."
+    },
+    {
+      "id": "info-140-order",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "complexité algorithmique",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "computational complexity"
+      ],
+      "explanation_fr": "« complexité algorithmique » se dit « computational complexity ». Mesure des ressources, comme le temps ou la mémoire, qu'un algorithme demande selon la taille de l'entrée.",
+      "englishTerm": "computational complexity",
+      "audioText": "computational complexity",
+      "hint": "Mesure des ressources, comme le temps ou la mémoire, qu'un algorithme demande selon la taille de l'entrée."
+    },
+    {
+      "id": "info-124-pairs-module-3",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « graph » signifie « arête ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « graph » signifie « graphe », alors que « arête » se dit « edge ».",
+      "englishTerm": "graph",
+      "audioText": "graph"
+    },
+    {
+      "id": "info-128-pairs-module-3",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « linear search » signifie « recherche linéaire ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « linear search » se traduit bien par « recherche linéaire ». (linear search = recherche linéaire · binary search = recherche dichotomique · sorting = tri · bubble sort = tri à bulles)",
+      "englishTerm": "linear search",
+      "audioText": "linear search"
+    },
+    {
+      "id": "info-132-pairs-module-3",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « insertion sort » signifie « tri par sélection ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « insertion sort » signifie « tri par insertion », alors que « tri par sélection » se dit « selection sort ».",
+      "englishTerm": "insertion sort",
+      "audioText": "insertion sort"
+    },
+    {
+      "id": "info-136-pairs-module-3",
+      "track": "informatique",
+      "axis": "python",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "python",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « recursion » signifie « récursivité ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « recursion » se traduit bien par « récursivité ». (recursion = récursivité · divide and conquer = diviser pour régner · greedy algorithm = algorithme glouton · dynamic programming = programmation dynamique)",
+      "englishTerm": "recursion",
+      "audioText": "recursion"
+    }
+  ]
+}

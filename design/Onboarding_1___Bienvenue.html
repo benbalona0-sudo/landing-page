@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenue — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between gap-gutter-xl bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+
+    <!-- Top: 4-dot Progress Indicator -->
+    <header class="flex items-center justify-between pt-gutter-xs">
+      <div class="flex items-center gap-gutter-sm" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="4" aria-label="Étape 1 sur 4">
+        <span class="w-8 h-2.5 rounded-full bg-accent-lime" aria-current="step"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-card border border-border-interactive"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-card border border-border-interactive"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-card border border-border-interactive"></span>
+      </div>
+      <span class="font-label text-label-lg text-dim-text tabular-nums" data-design-text-token="label-lg">1 / 4</span>
+    </header>
+
+    <!-- Middle: Brand Logo, Title, Subtitle, Reassurance Lines -->
+    <main class="flex-1 flex flex-col justify-center gap-gutter-xl">
+      <!-- Large Lightbulb Logo in Rounded Indigo Square -->
+      <div class="flex flex-col items-start gap-gutter-lg">
+        <div class="w-24 h-24 rounded-xl bg-brand-indigo flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-14 h-14 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            <path d="M9.5 8.5l1.7 1.7 3.3-3.4" stroke-width="2.2"></path>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Apprends à ton rythme, 5 minutes par jour
+          </h1>
+          <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+            Des leçons courtes, des quiz, une série de jours. Gratuit pour commencer, même sans internet.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3 Short Reassurance Lines -->
+      <ul class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md" aria-label="Avantages clés">
+        <li class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0 text-accent-lime" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+              <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+              <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+              <line x1="2" y1="2" x2="22" y2="22"></line>
+            </svg>
+          </div>
+          <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Fonctionne sans internet</span>
+        </li>
+
+        <li class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0 text-accent-lime" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="8.5" cy="7" r="4"></circle>
+              <polyline points="17 11 19 13 23 9"></polyline>
+            </svg>
+          </div>
+          <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Aucun compte à créer</span>
+        </li>
+
+        <li class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0 text-accent-lime" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Essaie gratuitement avant de payer</span>
+        </li>
+      </ul>
+    </main>
+
+    <!-- Bottom: Primary Lime CTA + Dim Educational Footer -->
+    <footer class="flex flex-col items-center gap-gutter-md pb-gutter-xs">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Commencer</span>
+      </button>
+
+      <p class="font-body text-body-md text-dim-text text-center" data-design-text-token="body-md">
+        Contenu éducatif
+      </p>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,555 @@
+<!-- Mises à jour -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mises à jour — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-surface text-on-surface max-w-md mx-auto" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Thin Banner Variant (for any screen): Offline Notice -->
+    <div role="status" aria-label="État de connexion" class="w-full bg-brand-indigo text-on-brand-indigo border-b border-warning/60 px-page-margin py-gutter-sm flex items-center gap-gutter-sm">
+      <svg class="w-5 h-5 text-warning shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="1" y1="1" x2="23" y2="23"></line>
+        <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path>
+        <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path>
+        <path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path>
+        <path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path>
+        <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+        <line x1="12" y1="20" x2="12.01" y2="20"></line>
+      </svg>
+      <p class="font-body text-body-md text-on-brand-indigo text-pretty" data-design-text-token="body-md">
+        Pas de connexion : tu peux continuer à apprendre
+      </p>
+    </div>
+
+    <div class="flex-1 flex flex-col gap-gutter-lg px-page-margin py-gutter-lg">
+
+      <!-- Top Contextual Header: Back Button + Title -->
+      <header class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <a href="../profil/Profil.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au profil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+
+        <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+          Mises à jour
+        </h1>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 flex flex-col gap-section pb-gutter-lg">
+
+        <!-- Card 1: Nouveau contenu disponible -->
+        <!-- COMPONENT: card-base -->
+        <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+                Nouveau contenu disponible
+              </h2>
+              <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+                Taille : — Ko
+              </p>
+            </div>
+            <div class="w-11 h-11 rounded-lg bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Lime Button: Télécharger -->
+          <!-- COMPONENT: button-primary -->
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+            <span data-design-text-token="label-lg">Télécharger</span>
+          </button>
+        </article>
+
+        <!-- Card 2: Nouvelle version de l'application -->
+        <!-- COMPONENT: card-base -->
+        <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-on-card text-balance" data-design-text-token="title-md">
+              Nouvelle version de l&#39;application
+            </h2>
+            <p class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Version ••••
+            </p>
+          </div>
+
+          <!-- Button: Télécharger la nouvelle version -->
+          <!-- COMPONENT: button-secondary -->
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <span data-design-text-token="label-lg">Télécharger la nouvelle version</span>
+          </button>
+        </article>
+
+        <!-- Tip Card -->
+        <aside aria-label="Conseil données" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+              <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-on-brand-indigo text-pretty" data-design-text-token="body-md">
+            Utilise le wifi pour économiser tes données
+          </p>
+        </aside>
+
+        <!-- States Section -->
+        <section aria-label="États de mise à jour" class="flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+            États
+          </h2>
+
+          <!-- State 1: Up to date ("Tout est à jour") -->
+          <div class="rounded-lg bg-success-surface text-on-success-surface border border-success p-gutter-lg flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-success text-on-success flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-title text-title-md text-success" data-design-text-token="title-md">
+              Tout est à jour
+            </span>
+          </div>
+
+          <!-- State 2: Downloading (progress bar) -->
+          <div class="rounded-lg bg-card text-on-card border border-border-interactive/40 p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">
+                Téléchargement en cours…
+              </span>
+              <span class="font-body text-body-md text-accent-lime tabular-nums shrink-0" data-design-text-token="body-md">
+                0 %
+              </span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progression du téléchargement : 0 %">
+              <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+            </div>
+          </div>
+
+          <!-- State 3: Error + Réessayer -->
+          <div role="alert" class="rounded-lg bg-error-surface text-on-error-surface border border-error p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-7 h-7 rounded-full bg-error text-on-error flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 6L6 18M6 6l12 12"></path>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-error" data-design-text-token="title-md">Erreur</span>
+                <p class="font-body text-body-md text-on-error-surface text-pretty" data-design-text-token="body-md">
+                  Téléchargement interrompu, ton contenu actuel est conservé
+                </p>
+              </div>
+            </div>
+
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+              <span data-design-text-token="label-lg">Réessayer</span>
+            </button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>
+
+<!-- États des composants — Référence -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>États des composants — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col gap-gutter-lg bg-surface text-on-surface px-page-margin py-gutter-lg max-w-md mx-auto" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button + Title -->
+    <header class="flex items-center gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../profil/Profil.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au profil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <div class="min-w-0 flex-1">
+        <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+          États des composants
+        </h1>
+      </div>
+    </header>
+
+    <!-- Main Content: 6 Reusable Component States -->
+    <main class="flex-1 flex flex-col gap-section pb-gutter-lg">
+
+      <!-- 1. Loading Skeleton Card -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-loading-label">
+        <h2 id="state-loading-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          1. Chargement
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article role="status" aria-live="polite" data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+          <div class="flex items-center gap-gutter-sm text-dim-text">
+            <svg class="w-5 h-5 text-accent-lime animate-spin shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-6.219-8.56"></path>
+            </svg>
+            <span class="font-body text-label-lg text-on-card" data-design-text-token="label-lg">
+              Chargement…
+            </span>
+          </div>
+          <div class="flex flex-col gap-gutter-sm" aria-hidden="true">
+            <div class="h-5 w-3/4 rounded-sm bg-surface/80 border border-border-interactive/20"></div>
+            <div class="h-4 w-full rounded-sm bg-surface/60"></div>
+            <div class="h-4 w-5/6 rounded-sm bg-surface/60"></div>
+          </div>
+          <div class="h-12 w-full rounded-lg bg-surface/70 border border-border-interactive/20" aria-hidden="true"></div>
+        </article>
+      </section>
+
+      <!-- 2. Empty-State Card -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-empty-label">
+        <h2 id="state-empty-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          2. État vide
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col items-center text-center gap-gutter-md border border-border-interactive/40">
+          <div class="w-14 h-14 rounded-full bg-surface border border-border-interactive/40 flex items-center justify-center text-accent-lime shrink-0">
+            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18h6"></path>
+              <path d="M10 22h4"></path>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-on-card text-balance" data-design-text-token="title-md">
+              Rien ici pour l&#39;instant
+            </h3>
+            <p class="font-body text-body-md text-dim-text text-pretty" data-design-text-token="body-md">
+              Commence une séance pour voir apparaître tes éléments ici.
+            </p>
+          </div>
+          <!-- COMPONENT: button-primary -->
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded-lg bg-accent-lime text-on-accent-lime font-body text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change ease-state-change hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface" data-design-text-token="label-lg">
+            <span>Aller au parcours</span>
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </article>
+      </section>
+
+      <!-- 3. Error Card -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-error-label">
+        <h2 id="state-error-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          3. Erreur
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article role="alert" data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-error-surface text-on-error-surface p-gutter-lg flex flex-col gap-gutter-md border border-error/60">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-11 h-11 rounded-md bg-surface/80 border border-error/50 flex items-center justify-center text-error shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span class="font-body text-label-lg text-error" data-design-text-token="label-lg">
+                Erreur
+              </span>
+              <h3 class="font-headline text-title-md text-on-error-surface text-pretty" data-design-text-token="title-md">
+                Un problème est survenu
+              </h3>
+            </div>
+          </div>
+          <!-- COMPONENT: button-secondary -->
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded-lg bg-card text-on-card border border-border-interactive font-body text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime" data-design-text-token="label-lg">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+            <span>Réessayer</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- 4. Locked Module Card -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-locked-label">
+        <h2 id="state-locked-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          4. Module verrouillé
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-12 h-12 rounded-md bg-brand-indigo text-on-brand-indigo flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-headline text-title-md text-on-card text-pretty" data-design-text-token="title-md">
+                  Module verrouillé
+                </h3>
+                <p class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+                  0 leçon terminée
+                </p>
+              </div>
+            </div>
+
+            <!-- COMPONENT: chip-badge -->
+            <span data-component-id="chip-badge" data-component-type="chip" data-component-variant="badge" class="inline-flex items-center gap-gutter-xs min-h-[32px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-body text-label-lg shrink-0" data-design-text-token="label-lg">
+              <svg class="w-4 h-4 text-accent-lime shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Lumo Plus</span>
+            </span>
+          </div>
+
+          <p class="font-body text-body-md text-dim-text text-pretty" data-design-text-token="body-md">
+            Réservé aux membres Lumo Plus pour débloquer tout le parcours.
+          </p>
+        </article>
+      </section>
+
+      <!-- 5. Storage-Full Message -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-storage-label">
+        <h2 id="state-storage-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          5. Stockage plein
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article role="alert" data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex items-start gap-gutter-md border border-warning/70">
+          <div class="w-11 h-11 rounded-md bg-surface border border-warning/60 flex items-center justify-center text-warning shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <span class="font-body text-label-lg text-warning" data-design-text-token="label-lg">
+              Stockage plein
+            </span>
+            <p class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">
+              Ton téléphone est presque plein, libère de l&#39;espace pour continuer
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 6. Clock Warning -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="state-clock-label">
+        <h2 id="state-clock-label" class="font-body text-label-lg text-dim-text" data-design-text-token="label-lg">
+          6. Avertissement d&#39;heure
+        </h2>
+        <!-- COMPONENT: card-base -->
+        <article role="status" data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex items-start gap-gutter-md border border-warning/70">
+          <div class="w-11 h-11 rounded-md bg-surface border border-warning/60 flex items-center justify-center text-warning shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <span class="font-body text-label-lg text-warning" data-design-text-token="label-lg">
+              Heure incorrecte
+            </span>
+            <p class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">
+              Vérifie l&#39;heure de ton téléphone
+            </p>
+          </div>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,4311 @@
+{
+  "track": "anglais-general",
+  "axis": "quotidien",
+  "version": 3,
+  "questions": [
+    {
+      "id": "en-quotidien-quiz-1",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « rent » ?",
+      "choices": [
+        "Reçu",
+        "Loyer",
+        "Repas",
+        "Retard"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « Loyer »."
+    },
+    {
+      "id": "en-quotidien-quiz-2",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quel verbe veut dire « prêter » ?",
+      "choices": [
+        "borrow",
+        "lend",
+        "spend",
+        "save"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « lend »."
+    },
+    {
+      "id": "en-quotidien-quiz-3",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quel est le contraire de « cheap » ?",
+      "choices": [
+        "busy",
+        "tired",
+        "expensive",
+        "crowded"
+      ],
+      "answer_index": 2,
+      "explanation_fr": "Bonne réponse : « expensive »."
+    },
+    {
+      "id": "en-quotidien-quiz-4",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « receipt » ?",
+      "choices": [
+        "Recette de cuisine",
+        "Reçu",
+        "Rendez-vous",
+        "Réception"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « Reçu »."
+    },
+    {
+      "id": "en-quotidien-quiz-5",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I have a ___ at three.",
+      "accepted_answers": [
+        "appointment"
+      ],
+      "explanation_fr": "Bonne réponse : « appointment »."
+    },
+    {
+      "id": "en-036-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « rent » ?",
+      "choices": [
+        "loyer",
+        "chargé de cours",
+        "matière",
+        "étudiant de premier cycle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« rent » (/rent/) = loyer. Ex. : « The rent is due at the end of the month. » (Le loyer est à payer à la fin du mois.)",
+      "englishTerm": "rent",
+      "phonetic": "/rent/",
+      "audioText": "rent",
+      "exampleEn": "The rent is due at the end of the month.",
+      "exampleFr": "Le loyer est à payer à la fin du mois."
+    },
+    {
+      "id": "en-036-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « loyer » en anglais ?",
+      "choices": [
+        "rent",
+        "revise",
+        "grade",
+        "research"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« loyer » = « rent » (/rent/). Ex. : « The rent is due at the end of the month. »",
+      "englishTerm": "rent",
+      "phonetic": "/rent/",
+      "audioText": "rent",
+      "hint": "Somme payée régulièrement pour occuper un logement.",
+      "exampleEn": "The rent is due at the end of the month.",
+      "exampleFr": "Le loyer est à payer à la fin du mois."
+    },
+    {
+      "id": "en-036-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "loyer",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "rent"
+      ],
+      "explanation_fr": "« loyer » = « rent » (/rent/). Ex. : « The rent is due at the end of the month. »",
+      "englishTerm": "rent",
+      "phonetic": "/rent/",
+      "audioText": "rent",
+      "hint": "Exemple : Le loyer est à payer à la fin du mois.",
+      "exampleEn": "The rent is due at the end of the month.",
+      "exampleFr": "Le loyer est à payer à la fin du mois."
+    },
+    {
+      "id": "en-037-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « landlord » ?",
+      "choices": [
+        "propriétaire",
+        "obtention du diplôme",
+        "bourse d'études",
+        "emprunter"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« landlord » (/ˈlændlɔːrd/) = propriétaire. Ex. : « My landlord lives next door. » (Mon propriétaire habite à côté.)",
+      "englishTerm": "landlord",
+      "phonetic": "/ˈlændlɔːrd/",
+      "audioText": "landlord",
+      "exampleEn": "My landlord lives next door.",
+      "exampleFr": "Mon propriétaire habite à côté."
+    },
+    {
+      "id": "en-037-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « propriétaire » en anglais ?",
+      "choices": [
+        "landlord",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« propriétaire » = « landlord » (/ˈlændlɔːrd/). Ex. : « My landlord lives next door. »",
+      "englishTerm": "landlord",
+      "phonetic": "/ˈlændlɔːrd/",
+      "audioText": "landlord",
+      "hint": "Personne qui loue un logement à quelqu'un.",
+      "exampleEn": "My landlord lives next door.",
+      "exampleFr": "Mon propriétaire habite à côté."
+    },
+    {
+      "id": "en-037-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "My ___ lives next door.",
+      "accepted_answers": [
+        "landlord"
+      ],
+      "explanation_fr": "« My landlord lives next door. » — Mon propriétaire habite à côté.",
+      "englishTerm": "landlord",
+      "audioText": "My landlord lives next door.",
+      "exampleEn": "My landlord lives next door.",
+      "exampleFr": "Mon propriétaire habite à côté.",
+      "hint": "Traduction : « Mon propriétaire habite à côté. »"
+    },
+    {
+      "id": "en-037-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "propriétaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "landlord"
+      ],
+      "explanation_fr": "« propriétaire » = « landlord » (/ˈlændlɔːrd/). Ex. : « My landlord lives next door. »",
+      "englishTerm": "landlord",
+      "phonetic": "/ˈlændlɔːrd/",
+      "audioText": "landlord",
+      "hint": "Exemple : Mon propriétaire habite à côté.",
+      "exampleEn": "My landlord lives next door.",
+      "exampleFr": "Mon propriétaire habite à côté."
+    },
+    {
+      "id": "en-038-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « roommate » ?",
+      "choices": [
+        "colocataire",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« roommate » (/ˈruːmmeɪt/) = colocataire. Ex. : « My roommate is very tidy. » (Mon colocataire est très ordonné.)",
+      "englishTerm": "roommate",
+      "phonetic": "/ˈruːmmeɪt/",
+      "audioText": "roommate",
+      "exampleEn": "My roommate is very tidy.",
+      "exampleFr": "Mon colocataire est très ordonné."
+    },
+    {
+      "id": "en-038-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « colocataire » en anglais ?",
+      "choices": [
+        "roommate",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« colocataire » = « roommate » (/ˈruːmmeɪt/). Ex. : « My roommate is very tidy. »",
+      "englishTerm": "roommate",
+      "phonetic": "/ˈruːmmeɪt/",
+      "audioText": "roommate",
+      "hint": "Personne avec qui l'on partage une chambre ou un logement.",
+      "exampleEn": "My roommate is very tidy.",
+      "exampleFr": "Mon colocataire est très ordonné."
+    },
+    {
+      "id": "en-038-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Mon colocataire est très ordonné.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "My roommate is very tidy.",
+        "My roommate is very tidy"
+      ],
+      "explanation_fr": "« My roommate is very tidy. » — Mon colocataire est très ordonné.",
+      "englishTerm": "roommate",
+      "audioText": "My roommate is very tidy.",
+      "exampleEn": "My roommate is very tidy.",
+      "exampleFr": "Mon colocataire est très ordonné."
+    },
+    {
+      "id": "en-038-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "roommate",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "colocataire"
+      ],
+      "explanation_fr": "« colocataire » = « roommate » (/ˈruːmmeɪt/). Ex. : « My roommate is very tidy. »",
+      "englishTerm": "roommate",
+      "phonetic": "/ˈruːmmeɪt/",
+      "audioText": "roommate",
+      "hint": "Exemple : Mon colocataire est très ordonné.",
+      "exampleEn": "My roommate is very tidy.",
+      "exampleFr": "Mon colocataire est très ordonné."
+    },
+    {
+      "id": "en-039-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « neighbour » ?",
+      "choices": [
+        "voisin",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« neighbour » (/ˈneɪbər/) = voisin. Ex. : « Our neighbour is very kind. » (Notre voisin est très gentil.)",
+      "englishTerm": "neighbour",
+      "phonetic": "/ˈneɪbər/",
+      "audioText": "neighbour",
+      "exampleEn": "Our neighbour is very kind.",
+      "exampleFr": "Notre voisin est très gentil."
+    },
+    {
+      "id": "en-039-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « voisin » en anglais ?",
+      "choices": [
+        "neighbour",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« voisin » = « neighbour » (/ˈneɪbər/). Ex. : « Our neighbour is very kind. »",
+      "englishTerm": "neighbour",
+      "phonetic": "/ˈneɪbər/",
+      "audioText": "neighbour",
+      "hint": "Personne qui habite près de chez soi (« neighbor » en américain).",
+      "exampleEn": "Our neighbour is very kind.",
+      "exampleFr": "Notre voisin est très gentil."
+    },
+    {
+      "id": "en-039-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Our ___ is very kind.",
+      "accepted_answers": [
+        "neighbour"
+      ],
+      "explanation_fr": "« Our neighbour is very kind. » — Notre voisin est très gentil.",
+      "englishTerm": "neighbour",
+      "audioText": "Our neighbour is very kind.",
+      "exampleEn": "Our neighbour is very kind.",
+      "exampleFr": "Notre voisin est très gentil.",
+      "hint": "Traduction : « Notre voisin est très gentil. »"
+    },
+    {
+      "id": "en-039-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "voisin",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "neighbour"
+      ],
+      "explanation_fr": "« voisin » = « neighbour » (/ˈneɪbər/). Ex. : « Our neighbour is very kind. »",
+      "englishTerm": "neighbour",
+      "phonetic": "/ˈneɪbər/",
+      "audioText": "neighbour",
+      "hint": "Exemple : Notre voisin est très gentil.",
+      "exampleEn": "Our neighbour is very kind.",
+      "exampleFr": "Notre voisin est très gentil."
+    },
+    {
+      "id": "en-040-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « appointment » ?",
+      "choices": [
+        "rendez-vous",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« appointment » (/əˈpɔɪntmənt/) = rendez-vous. Ex. : « I have an appointment at three. » (J'ai un rendez-vous à quinze heures.)",
+      "englishTerm": "appointment",
+      "phonetic": "/əˈpɔɪntmənt/",
+      "audioText": "appointment",
+      "exampleEn": "I have an appointment at three.",
+      "exampleFr": "J'ai un rendez-vous à quinze heures."
+    },
+    {
+      "id": "en-040-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « rendez-vous » en anglais ?",
+      "choices": [
+        "appointment",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« rendez-vous » = « appointment » (/əˈpɔɪntmənt/). Ex. : « I have an appointment at three. »",
+      "englishTerm": "appointment",
+      "phonetic": "/əˈpɔɪntmənt/",
+      "audioText": "appointment",
+      "hint": "Rencontre prévue à une heure précise.",
+      "exampleEn": "I have an appointment at three.",
+      "exampleFr": "J'ai un rendez-vous à quinze heures."
+    },
+    {
+      "id": "en-040-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "I have an appointment at three.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "J'ai un rendez-vous à quinze heures.",
+        "J'ai un rendez-vous à quinze heures"
+      ],
+      "explanation_fr": "« I have an appointment at three. » — J'ai un rendez-vous à quinze heures.",
+      "englishTerm": "appointment",
+      "audioText": "I have an appointment at three.",
+      "exampleEn": "I have an appointment at three.",
+      "exampleFr": "J'ai un rendez-vous à quinze heures."
+    },
+    {
+      "id": "en-040-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "rendez-vous",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "appointment"
+      ],
+      "explanation_fr": "« rendez-vous » = « appointment » (/əˈpɔɪntmənt/). Ex. : « I have an appointment at three. »",
+      "englishTerm": "appointment",
+      "phonetic": "/əˈpɔɪntmənt/",
+      "audioText": "appointment",
+      "hint": "Exemple : J'ai un rendez-vous à quinze heures.",
+      "exampleEn": "I have an appointment at three.",
+      "exampleFr": "J'ai un rendez-vous à quinze heures."
+    },
+    {
+      "id": "en-041-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « receipt » ?",
+      "choices": [
+        "reçu",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« receipt » (/rɪˈsiːt/) = reçu. Ex. : « Please keep your receipt. » (Veuillez garder votre reçu.)",
+      "englishTerm": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "audioText": "receipt",
+      "exampleEn": "Please keep your receipt.",
+      "exampleFr": "Veuillez garder votre reçu."
+    },
+    {
+      "id": "en-041-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « reçu » en anglais ?",
+      "choices": [
+        "receipt",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« reçu » = « receipt » (/rɪˈsiːt/). Ex. : « Please keep your receipt. »",
+      "englishTerm": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "audioText": "receipt",
+      "hint": "Document qui prouve un paiement.",
+      "exampleEn": "Please keep your receipt.",
+      "exampleFr": "Veuillez garder votre reçu."
+    },
+    {
+      "id": "en-041-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Please keep your ___.",
+      "accepted_answers": [
+        "receipt"
+      ],
+      "explanation_fr": "« Please keep your receipt. » — Veuillez garder votre reçu.",
+      "englishTerm": "receipt",
+      "audioText": "Please keep your receipt.",
+      "exampleEn": "Please keep your receipt.",
+      "exampleFr": "Veuillez garder votre reçu.",
+      "hint": "Traduction : « Veuillez garder votre reçu. »"
+    },
+    {
+      "id": "en-041-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "receipt",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "reçu"
+      ],
+      "explanation_fr": "« reçu » = « receipt » (/rɪˈsiːt/). Ex. : « Please keep your receipt. »",
+      "englishTerm": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "audioText": "receipt",
+      "hint": "Exemple : Veuillez garder votre reçu.",
+      "exampleEn": "Please keep your receipt.",
+      "exampleFr": "Veuillez garder votre reçu."
+    },
+    {
+      "id": "en-042-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « bill » ?",
+      "choices": [
+        "facture",
+        "espèces",
+        "dépenser",
+        "repas"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bill » (/bɪl/) = facture. Ex. : « The electricity bill is high. » (La facture d'électricité est élevée.)",
+      "englishTerm": "bill",
+      "phonetic": "/bɪl/",
+      "audioText": "bill",
+      "exampleEn": "The electricity bill is high.",
+      "exampleFr": "La facture d'électricité est élevée."
+    },
+    {
+      "id": "en-042-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « facture » en anglais ?",
+      "choices": [
+        "bill",
+        "tired",
+        "queue",
+        "application"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« facture » = « bill » (/bɪl/). Ex. : « The electricity bill is high. »",
+      "englishTerm": "bill",
+      "phonetic": "/bɪl/",
+      "audioText": "bill",
+      "hint": "Document qui indique une somme à payer.",
+      "exampleEn": "The electricity bill is high.",
+      "exampleFr": "La facture d'électricité est élevée."
+    },
+    {
+      "id": "en-042-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "La facture d'électricité est élevée.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "The electricity bill is high.",
+        "The electricity bill is high"
+      ],
+      "explanation_fr": "« The electricity bill is high. » — La facture d'électricité est élevée.",
+      "englishTerm": "bill",
+      "audioText": "The electricity bill is high.",
+      "exampleEn": "The electricity bill is high.",
+      "exampleFr": "La facture d'électricité est élevée."
+    },
+    {
+      "id": "en-042-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "facture",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "bill"
+      ],
+      "explanation_fr": "« facture » = « bill » (/bɪl/). Ex. : « The electricity bill is high. »",
+      "englishTerm": "bill",
+      "phonetic": "/bɪl/",
+      "audioText": "bill",
+      "hint": "Exemple : La facture d'électricité est élevée.",
+      "exampleEn": "The electricity bill is high.",
+      "exampleFr": "La facture d'électricité est élevée."
+    },
+    {
+      "id": "en-043-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « price » ?",
+      "choices": [
+        "prix",
+        "cuisiner",
+        "meubles",
+        "trajet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« price » (/praɪs/) = prix. Ex. : « What is the price of this bag? » (Quel est le prix de ce sac ?)",
+      "englishTerm": "price",
+      "phonetic": "/praɪs/",
+      "audioText": "price",
+      "exampleEn": "What is the price of this bag?",
+      "exampleFr": "Quel est le prix de ce sac ?"
+    },
+    {
+      "id": "en-043-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « prix » en anglais ?",
+      "choices": [
+        "price",
+        "apply",
+        "interview",
+        "salary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« prix » = « price » (/praɪs/). Ex. : « What is the price of this bag? »",
+      "englishTerm": "price",
+      "phonetic": "/praɪs/",
+      "audioText": "price",
+      "hint": "Somme demandée pour acheter quelque chose.",
+      "exampleEn": "What is the price of this bag?",
+      "exampleFr": "Quel est le prix de ce sac ?"
+    },
+    {
+      "id": "en-043-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "What is the ___ of this bag?",
+      "accepted_answers": [
+        "price"
+      ],
+      "explanation_fr": "« What is the price of this bag? » — Quel est le prix de ce sac ?",
+      "englishTerm": "price",
+      "audioText": "What is the price of this bag?",
+      "exampleEn": "What is the price of this bag?",
+      "exampleFr": "Quel est le prix de ce sac ?",
+      "hint": "Traduction : « Quel est le prix de ce sac ? »"
+    },
+    {
+      "id": "en-043-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "prix",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "price"
+      ],
+      "explanation_fr": "« prix » = « price » (/praɪs/). Ex. : « What is the price of this bag? »",
+      "englishTerm": "price",
+      "phonetic": "/praɪs/",
+      "audioText": "price",
+      "hint": "Exemple : Quel est le prix de ce sac ?",
+      "exampleEn": "What is the price of this bag?",
+      "exampleFr": "Quel est le prix de ce sac ?"
+    },
+    {
+      "id": "en-044-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « cheap » ?",
+      "choices": [
+        "bon marché",
+        "billet",
+        "temps (météo)",
+        "pharmacie"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cheap » (/tʃiːp/) = bon marché. Ex. : « This restaurant is cheap. » (Ce restaurant est bon marché.)",
+      "englishTerm": "cheap",
+      "phonetic": "/tʃiːp/",
+      "audioText": "cheap",
+      "exampleEn": "This restaurant is cheap.",
+      "exampleFr": "Ce restaurant est bon marché."
+    },
+    {
+      "id": "en-044-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bon marché » en anglais ?",
+      "choices": [
+        "cheap",
+        "skill",
+        "meeting",
+        "team"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bon marché » = « cheap » (/tʃiːp/). Ex. : « This restaurant is cheap. »",
+      "englishTerm": "cheap",
+      "phonetic": "/tʃiːp/",
+      "audioText": "cheap",
+      "hint": "Qui coûte peu.",
+      "exampleEn": "This restaurant is cheap.",
+      "exampleFr": "Ce restaurant est bon marché."
+    },
+    {
+      "id": "en-044-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "This restaurant is cheap.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Ce restaurant est bon marché.",
+        "Ce restaurant est bon marché"
+      ],
+      "explanation_fr": "« This restaurant is cheap. » — Ce restaurant est bon marché.",
+      "englishTerm": "cheap",
+      "audioText": "This restaurant is cheap.",
+      "exampleEn": "This restaurant is cheap.",
+      "exampleFr": "Ce restaurant est bon marché."
+    },
+    {
+      "id": "en-044-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cheap",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "bon marché"
+      ],
+      "explanation_fr": "« bon marché » = « cheap » (/tʃiːp/). Ex. : « This restaurant is cheap. »",
+      "englishTerm": "cheap",
+      "phonetic": "/tʃiːp/",
+      "audioText": "cheap",
+      "hint": "Exemple : Ce restaurant est bon marché.",
+      "exampleEn": "This restaurant is cheap.",
+      "exampleFr": "Ce restaurant est bon marché."
+    },
+    {
+      "id": "en-045-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « expensive » ?",
+      "choices": [
+        "cher",
+        "fatigué",
+        "file d'attente",
+        "candidature"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« expensive » (/ɪkˈspensɪv/) = cher. Ex. : « This phone is too expensive. » (Ce téléphone est trop cher.)",
+      "englishTerm": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "audioText": "expensive",
+      "exampleEn": "This phone is too expensive.",
+      "exampleFr": "Ce téléphone est trop cher."
+    },
+    {
+      "id": "en-045-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « cher » en anglais ?",
+      "choices": [
+        "expensive",
+        "manager",
+        "email",
+        "request"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cher » = « expensive » (/ɪkˈspensɪv/). Ex. : « This phone is too expensive. »",
+      "englishTerm": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "audioText": "expensive",
+      "hint": "Qui coûte beaucoup.",
+      "exampleEn": "This phone is too expensive.",
+      "exampleFr": "Ce téléphone est trop cher."
+    },
+    {
+      "id": "en-045-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "This phone is too ___.",
+      "accepted_answers": [
+        "expensive"
+      ],
+      "explanation_fr": "« This phone is too expensive. » — Ce téléphone est trop cher.",
+      "englishTerm": "expensive",
+      "audioText": "This phone is too expensive.",
+      "exampleEn": "This phone is too expensive.",
+      "exampleFr": "Ce téléphone est trop cher.",
+      "hint": "Traduction : « Ce téléphone est trop cher. »"
+    },
+    {
+      "id": "en-045-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cher",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "expensive"
+      ],
+      "explanation_fr": "« cher » = « expensive » (/ɪkˈspensɪv/). Ex. : « This phone is too expensive. »",
+      "englishTerm": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "audioText": "expensive",
+      "hint": "Exemple : Ce téléphone est trop cher.",
+      "exampleEn": "This phone is too expensive.",
+      "exampleFr": "Ce téléphone est trop cher."
+    },
+    {
+      "id": "en-046-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « cash » ?",
+      "choices": [
+        "espèces",
+        "postuler",
+        "entretien",
+        "salaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cash » (/kæʃ/) = espèces. Ex. : « Can I pay in cash? » (Puis-je payer en espèces ?)",
+      "englishTerm": "cash",
+      "phonetic": "/kæʃ/",
+      "audioText": "cash",
+      "exampleEn": "Can I pay in cash?",
+      "exampleFr": "Puis-je payer en espèces ?"
+    },
+    {
+      "id": "en-046-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « espèces » en anglais ?",
+      "choices": [
+        "cash",
+        "advice",
+        "available",
+        "rent"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« espèces » = « cash » (/kæʃ/). Ex. : « Can I pay in cash? »",
+      "englishTerm": "cash",
+      "phonetic": "/kæʃ/",
+      "audioText": "cash",
+      "hint": "Argent en billets et en pièces.",
+      "exampleEn": "Can I pay in cash?",
+      "exampleFr": "Puis-je payer en espèces ?"
+    },
+    {
+      "id": "en-046-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Puis-je payer en espèces ?",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Can I pay in cash?",
+        "Can I pay in cash"
+      ],
+      "explanation_fr": "« Can I pay in cash? » — Puis-je payer en espèces ?",
+      "englishTerm": "cash",
+      "audioText": "Can I pay in cash?",
+      "exampleEn": "Can I pay in cash?",
+      "exampleFr": "Puis-je payer en espèces ?"
+    },
+    {
+      "id": "en-046-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "espèces",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "cash"
+      ],
+      "explanation_fr": "« espèces » = « cash » (/kæʃ/). Ex. : « Can I pay in cash? »",
+      "englishTerm": "cash",
+      "phonetic": "/kæʃ/",
+      "audioText": "cash",
+      "hint": "Exemple : Puis-je payer en espèces ?",
+      "exampleEn": "Can I pay in cash?",
+      "exampleFr": "Puis-je payer en espèces ?"
+    },
+    {
+      "id": "en-047-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « change » ?",
+      "choices": [
+        "monnaie rendue",
+        "compétence",
+        "réunion",
+        "équipe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« change » (/tʃeɪndʒ/) = monnaie rendue. Ex. : « Here is your change. » (Voici votre monnaie.)",
+      "englishTerm": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "audioText": "change",
+      "exampleEn": "Here is your change.",
+      "exampleFr": "Voici votre monnaie."
+    },
+    {
+      "id": "en-047-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « monnaie rendue » en anglais ?",
+      "choices": [
+        "change",
+        "landlord",
+        "appointment",
+        "price"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« monnaie rendue » = « change » (/tʃeɪndʒ/). Ex. : « Here is your change. »",
+      "englishTerm": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "audioText": "change",
+      "hint": "Argent rendu après un paiement supérieur au prix.",
+      "exampleEn": "Here is your change.",
+      "exampleFr": "Voici votre monnaie."
+    },
+    {
+      "id": "en-047-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Here is your ___.",
+      "accepted_answers": [
+        "change"
+      ],
+      "explanation_fr": "« Here is your change. » — Voici votre monnaie.",
+      "englishTerm": "change",
+      "audioText": "Here is your change.",
+      "exampleEn": "Here is your change.",
+      "exampleFr": "Voici votre monnaie.",
+      "hint": "Traduction : « Voici votre monnaie. »"
+    },
+    {
+      "id": "en-047-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "change",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "monnaie rendue"
+      ],
+      "explanation_fr": "« monnaie rendue » = « change » (/tʃeɪndʒ/). Ex. : « Here is your change. »",
+      "englishTerm": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "audioText": "change",
+      "hint": "Exemple : Voici votre monnaie.",
+      "exampleEn": "Here is your change.",
+      "exampleFr": "Voici votre monnaie."
+    },
+    {
+      "id": "en-036-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « rent » signifie « propriétaire ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « rent » signifie « loyer », alors que « propriétaire » se dit « landlord ».",
+      "englishTerm": "rent",
+      "audioText": "rent"
+    },
+    {
+      "id": "en-040-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « appointment » signifie « rendez-vous ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « appointment » se traduit bien par « rendez-vous ». (appointment = rendez-vous · receipt = reçu · bill = facture · price = prix)",
+      "englishTerm": "appointment",
+      "audioText": "appointment"
+    },
+    {
+      "id": "en-044-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « cheap » signifie « cher ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « cheap » signifie « bon marché », alors que « cher » se dit « expensive ».",
+      "englishTerm": "cheap",
+      "audioText": "cheap"
+    },
+    {
+      "id": "en-048-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « save » ?",
+      "choices": [
+        "économiser",
+        "chargé de cours",
+        "matière",
+        "étudiant de premier cycle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« save » (/seɪv/) = économiser. Ex. : « I save money every month. » (J'économise de l'argent chaque mois.)",
+      "englishTerm": "save",
+      "phonetic": "/seɪv/",
+      "audioText": "save",
+      "exampleEn": "I save money every month.",
+      "exampleFr": "J'économise de l'argent chaque mois."
+    },
+    {
+      "id": "en-048-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « économiser » en anglais ?",
+      "choices": [
+        "save",
+        "revise",
+        "grade",
+        "research"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« économiser » = « save » (/seɪv/). Ex. : « I save money every month. »",
+      "englishTerm": "save",
+      "phonetic": "/seɪv/",
+      "audioText": "save",
+      "hint": "Mettre de l'argent de côté.",
+      "exampleEn": "I save money every month.",
+      "exampleFr": "J'économise de l'argent chaque mois."
+    },
+    {
+      "id": "en-048-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I ___ money every month.",
+      "accepted_answers": [
+        "save"
+      ],
+      "explanation_fr": "« I save money every month. » — J'économise de l'argent chaque mois.",
+      "englishTerm": "save",
+      "audioText": "I save money every month.",
+      "exampleEn": "I save money every month.",
+      "exampleFr": "J'économise de l'argent chaque mois.",
+      "hint": "Traduction : « J'économise de l'argent chaque mois. »"
+    },
+    {
+      "id": "en-048-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "économiser",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "save"
+      ],
+      "explanation_fr": "« économiser » = « save » (/seɪv/). Ex. : « I save money every month. »",
+      "englishTerm": "save",
+      "phonetic": "/seɪv/",
+      "audioText": "save",
+      "hint": "Exemple : J'économise de l'argent chaque mois.",
+      "exampleEn": "I save money every month.",
+      "exampleFr": "J'économise de l'argent chaque mois."
+    },
+    {
+      "id": "en-049-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « spend » ?",
+      "choices": [
+        "dépenser",
+        "obtention du diplôme",
+        "bourse d'études",
+        "emprunter"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« spend » (/spend/) = dépenser. Ex. : « Do not spend all your money. » (Ne dépense pas tout ton argent.)",
+      "englishTerm": "spend",
+      "phonetic": "/spend/",
+      "audioText": "spend",
+      "exampleEn": "Do not spend all your money.",
+      "exampleFr": "Ne dépense pas tout ton argent."
+    },
+    {
+      "id": "en-049-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « dépenser » en anglais ?",
+      "choices": [
+        "spend",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« dépenser » = « spend » (/spend/). Ex. : « Do not spend all your money. »",
+      "englishTerm": "spend",
+      "phonetic": "/spend/",
+      "audioText": "spend",
+      "hint": "Utiliser de l'argent pour acheter.",
+      "exampleEn": "Do not spend all your money.",
+      "exampleFr": "Ne dépense pas tout ton argent."
+    },
+    {
+      "id": "en-049-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Ne dépense pas tout ton argent.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Do not spend all your money.",
+        "Do not spend all your money"
+      ],
+      "explanation_fr": "« Do not spend all your money. » — Ne dépense pas tout ton argent.",
+      "englishTerm": "spend",
+      "audioText": "Do not spend all your money.",
+      "exampleEn": "Do not spend all your money.",
+      "exampleFr": "Ne dépense pas tout ton argent."
+    },
+    {
+      "id": "en-049-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "dépenser",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "spend"
+      ],
+      "explanation_fr": "« dépenser » = « spend » (/spend/). Ex. : « Do not spend all your money. »",
+      "englishTerm": "spend",
+      "phonetic": "/spend/",
+      "audioText": "spend",
+      "hint": "Exemple : Ne dépense pas tout ton argent.",
+      "exampleEn": "Do not spend all your money.",
+      "exampleFr": "Ne dépense pas tout ton argent."
+    },
+    {
+      "id": "en-050-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « lend » ?",
+      "choices": [
+        "prêter",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« lend » (/lend/) = prêter. Ex. : « Can you lend me your dictionary? » (Peux-tu me prêter ton dictionnaire ?)",
+      "englishTerm": "lend",
+      "phonetic": "/lend/",
+      "audioText": "lend",
+      "exampleEn": "Can you lend me your dictionary?",
+      "exampleFr": "Peux-tu me prêter ton dictionnaire ?"
+    },
+    {
+      "id": "en-050-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « prêter » en anglais ?",
+      "choices": [
+        "lend",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« prêter » = « lend » (/lend/). Ex. : « Can you lend me your dictionary? »",
+      "englishTerm": "lend",
+      "phonetic": "/lend/",
+      "audioText": "lend",
+      "hint": "Donner quelque chose pour un temps, à rendre ensuite.",
+      "exampleEn": "Can you lend me your dictionary?",
+      "exampleFr": "Peux-tu me prêter ton dictionnaire ?"
+    },
+    {
+      "id": "en-050-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Can you ___ me your dictionary?",
+      "accepted_answers": [
+        "lend"
+      ],
+      "explanation_fr": "« Can you lend me your dictionary? » — Peux-tu me prêter ton dictionnaire ?",
+      "englishTerm": "lend",
+      "audioText": "Can you lend me your dictionary?",
+      "exampleEn": "Can you lend me your dictionary?",
+      "exampleFr": "Peux-tu me prêter ton dictionnaire ?",
+      "hint": "Traduction : « Peux-tu me prêter ton dictionnaire ? »"
+    },
+    {
+      "id": "en-050-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "lend",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "prêter"
+      ],
+      "explanation_fr": "« prêter » = « lend » (/lend/). Ex. : « Can you lend me your dictionary? »",
+      "englishTerm": "lend",
+      "phonetic": "/lend/",
+      "audioText": "lend",
+      "hint": "Exemple : Peux-tu me prêter ton dictionnaire ?",
+      "exampleEn": "Can you lend me your dictionary?",
+      "exampleFr": "Peux-tu me prêter ton dictionnaire ?"
+    },
+    {
+      "id": "en-051-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « groceries » ?",
+      "choices": [
+        "courses alimentaires",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« groceries » (/ˈɡroʊsəriz/) = courses alimentaires. Ex. : « I buy groceries on Saturday. » (Je fais les courses le samedi.)",
+      "englishTerm": "groceries",
+      "phonetic": "/ˈɡroʊsəriz/",
+      "audioText": "groceries",
+      "exampleEn": "I buy groceries on Saturday.",
+      "exampleFr": "Je fais les courses le samedi."
+    },
+    {
+      "id": "en-051-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « courses alimentaires » en anglais ?",
+      "choices": [
+        "groceries",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« courses alimentaires » = « groceries » (/ˈɡroʊsəriz/). Ex. : « I buy groceries on Saturday. »",
+      "englishTerm": "groceries",
+      "phonetic": "/ˈɡroʊsəriz/",
+      "audioText": "groceries",
+      "hint": "Aliments et produits courants que l'on achète.",
+      "exampleEn": "I buy groceries on Saturday.",
+      "exampleFr": "Je fais les courses le samedi."
+    },
+    {
+      "id": "en-051-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "I buy groceries on Saturday.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Je fais les courses le samedi.",
+        "Je fais les courses le samedi"
+      ],
+      "explanation_fr": "« I buy groceries on Saturday. » — Je fais les courses le samedi.",
+      "englishTerm": "groceries",
+      "audioText": "I buy groceries on Saturday.",
+      "exampleEn": "I buy groceries on Saturday.",
+      "exampleFr": "Je fais les courses le samedi."
+    },
+    {
+      "id": "en-051-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "courses alimentaires",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "groceries"
+      ],
+      "explanation_fr": "« courses alimentaires » = « groceries » (/ˈɡroʊsəriz/). Ex. : « I buy groceries on Saturday. »",
+      "englishTerm": "groceries",
+      "phonetic": "/ˈɡroʊsəriz/",
+      "audioText": "groceries",
+      "hint": "Exemple : Je fais les courses le samedi.",
+      "exampleEn": "I buy groceries on Saturday.",
+      "exampleFr": "Je fais les courses le samedi."
+    },
+    {
+      "id": "en-052-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « meal » ?",
+      "choices": [
+        "repas",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« meal » (/miːl/) = repas. Ex. : « Breakfast is my favourite meal. » (Le petit-déjeuner est mon repas préféré.)",
+      "englishTerm": "meal",
+      "phonetic": "/miːl/",
+      "audioText": "meal",
+      "exampleEn": "Breakfast is my favourite meal.",
+      "exampleFr": "Le petit-déjeuner est mon repas préféré."
+    },
+    {
+      "id": "en-052-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « repas » en anglais ?",
+      "choices": [
+        "meal",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« repas » = « meal » (/miːl/). Ex. : « Breakfast is my favourite meal. »",
+      "englishTerm": "meal",
+      "phonetic": "/miːl/",
+      "audioText": "meal",
+      "hint": "Nourriture prise à un moment de la journée.",
+      "exampleEn": "Breakfast is my favourite meal.",
+      "exampleFr": "Le petit-déjeuner est mon repas préféré."
+    },
+    {
+      "id": "en-052-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Breakfast is my favourite ___.",
+      "accepted_answers": [
+        "meal"
+      ],
+      "explanation_fr": "« Breakfast is my favourite meal. » — Le petit-déjeuner est mon repas préféré.",
+      "englishTerm": "meal",
+      "audioText": "Breakfast is my favourite meal.",
+      "exampleEn": "Breakfast is my favourite meal.",
+      "exampleFr": "Le petit-déjeuner est mon repas préféré.",
+      "hint": "Traduction : « Le petit-déjeuner est mon repas préféré. »"
+    },
+    {
+      "id": "en-052-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "repas",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "meal"
+      ],
+      "explanation_fr": "« repas » = « meal » (/miːl/). Ex. : « Breakfast is my favourite meal. »",
+      "englishTerm": "meal",
+      "phonetic": "/miːl/",
+      "audioText": "meal",
+      "hint": "Exemple : Le petit-déjeuner est mon repas préféré.",
+      "exampleEn": "Breakfast is my favourite meal.",
+      "exampleFr": "Le petit-déjeuner est mon repas préféré."
+    },
+    {
+      "id": "en-053-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « cook » ?",
+      "choices": [
+        "cuisiner",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cook » (/kʊk/) = cuisiner. Ex. : « I cook dinner at home. » (Je prépare le dîner à la maison.)",
+      "englishTerm": "cook",
+      "phonetic": "/kʊk/",
+      "audioText": "cook",
+      "exampleEn": "I cook dinner at home.",
+      "exampleFr": "Je prépare le dîner à la maison."
+    },
+    {
+      "id": "en-053-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « cuisiner » en anglais ?",
+      "choices": [
+        "cook",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cuisiner » = « cook » (/kʊk/). Ex. : « I cook dinner at home. »",
+      "englishTerm": "cook",
+      "phonetic": "/kʊk/",
+      "audioText": "cook",
+      "hint": "Préparer des aliments.",
+      "exampleEn": "I cook dinner at home.",
+      "exampleFr": "Je prépare le dîner à la maison."
+    },
+    {
+      "id": "en-053-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Je prépare le dîner à la maison.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I cook dinner at home.",
+        "I cook dinner at home"
+      ],
+      "explanation_fr": "« I cook dinner at home. » — Je prépare le dîner à la maison.",
+      "englishTerm": "cook",
+      "audioText": "I cook dinner at home.",
+      "exampleEn": "I cook dinner at home.",
+      "exampleFr": "Je prépare le dîner à la maison."
+    },
+    {
+      "id": "en-053-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cook",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "cuisiner"
+      ],
+      "explanation_fr": "« cuisiner » = « cook » (/kʊk/). Ex. : « I cook dinner at home. »",
+      "englishTerm": "cook",
+      "phonetic": "/kʊk/",
+      "audioText": "cook",
+      "hint": "Exemple : Je prépare le dîner à la maison.",
+      "exampleEn": "I cook dinner at home.",
+      "exampleFr": "Je prépare le dîner à la maison."
+    },
+    {
+      "id": "en-054-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « laundry » ?",
+      "choices": [
+        "lessive",
+        "espèces",
+        "dépenser",
+        "repas"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« laundry » (/ˈlɔːndri/) = lessive. Ex. : « I do my laundry on Sunday. » (Je fais ma lessive le dimanche.)",
+      "englishTerm": "laundry",
+      "phonetic": "/ˈlɔːndri/",
+      "audioText": "laundry",
+      "exampleEn": "I do my laundry on Sunday.",
+      "exampleFr": "Je fais ma lessive le dimanche."
+    },
+    {
+      "id": "en-054-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « lessive » en anglais ?",
+      "choices": [
+        "laundry",
+        "tired",
+        "queue",
+        "application"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« lessive » = « laundry » (/ˈlɔːndri/). Ex. : « I do my laundry on Sunday. »",
+      "englishTerm": "laundry",
+      "phonetic": "/ˈlɔːndri/",
+      "audioText": "laundry",
+      "hint": "Linge à laver ou qui vient d'être lavé.",
+      "exampleEn": "I do my laundry on Sunday.",
+      "exampleFr": "Je fais ma lessive le dimanche."
+    },
+    {
+      "id": "en-054-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I do my ___ on Sunday.",
+      "accepted_answers": [
+        "laundry"
+      ],
+      "explanation_fr": "« I do my laundry on Sunday. » — Je fais ma lessive le dimanche.",
+      "englishTerm": "laundry",
+      "audioText": "I do my laundry on Sunday.",
+      "exampleEn": "I do my laundry on Sunday.",
+      "exampleFr": "Je fais ma lessive le dimanche.",
+      "hint": "Traduction : « Je fais ma lessive le dimanche. »"
+    },
+    {
+      "id": "en-054-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "lessive",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "laundry"
+      ],
+      "explanation_fr": "« lessive » = « laundry » (/ˈlɔːndri/). Ex. : « I do my laundry on Sunday. »",
+      "englishTerm": "laundry",
+      "phonetic": "/ˈlɔːndri/",
+      "audioText": "laundry",
+      "hint": "Exemple : Je fais ma lessive le dimanche.",
+      "exampleEn": "I do my laundry on Sunday.",
+      "exampleFr": "Je fais ma lessive le dimanche."
+    },
+    {
+      "id": "en-055-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « clean » ?",
+      "choices": [
+        "nettoyer",
+        "cuisiner",
+        "meubles",
+        "trajet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« clean » (/kliːn/) = nettoyer. Ex. : « We clean the room every week. » (Nous nettoyons la chambre chaque semaine.)",
+      "englishTerm": "clean",
+      "phonetic": "/kliːn/",
+      "audioText": "clean",
+      "exampleEn": "We clean the room every week.",
+      "exampleFr": "Nous nettoyons la chambre chaque semaine."
+    },
+    {
+      "id": "en-055-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « nettoyer » en anglais ?",
+      "choices": [
+        "clean",
+        "apply",
+        "interview",
+        "salary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« nettoyer » = « clean » (/kliːn/). Ex. : « We clean the room every week. »",
+      "englishTerm": "clean",
+      "phonetic": "/kliːn/",
+      "audioText": "clean",
+      "hint": "Enlever la saleté.",
+      "exampleEn": "We clean the room every week.",
+      "exampleFr": "Nous nettoyons la chambre chaque semaine."
+    },
+    {
+      "id": "en-055-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "We clean the room every week.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Nous nettoyons la chambre chaque semaine.",
+        "Nous nettoyons la chambre chaque semaine"
+      ],
+      "explanation_fr": "« We clean the room every week. » — Nous nettoyons la chambre chaque semaine.",
+      "englishTerm": "clean",
+      "audioText": "We clean the room every week.",
+      "exampleEn": "We clean the room every week.",
+      "exampleFr": "Nous nettoyons la chambre chaque semaine."
+    },
+    {
+      "id": "en-055-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "nettoyer",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "clean"
+      ],
+      "explanation_fr": "« nettoyer » = « clean » (/kliːn/). Ex. : « We clean the room every week. »",
+      "englishTerm": "clean",
+      "phonetic": "/kliːn/",
+      "audioText": "clean",
+      "hint": "Exemple : Nous nettoyons la chambre chaque semaine.",
+      "exampleEn": "We clean the room every week.",
+      "exampleFr": "Nous nettoyons la chambre chaque semaine."
+    },
+    {
+      "id": "en-056-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « furniture » ?",
+      "choices": [
+        "meubles",
+        "billet",
+        "temps (météo)",
+        "pharmacie"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« furniture » (/ˈfɜːrnɪtʃər/) = meubles. Ex. : « The furniture is new. » (Les meubles sont neufs.)",
+      "englishTerm": "furniture",
+      "phonetic": "/ˈfɜːrnɪtʃər/",
+      "audioText": "furniture",
+      "exampleEn": "The furniture is new.",
+      "exampleFr": "Les meubles sont neufs."
+    },
+    {
+      "id": "en-056-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « meubles » en anglais ?",
+      "choices": [
+        "furniture",
+        "skill",
+        "meeting",
+        "team"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« meubles » = « furniture » (/ˈfɜːrnɪtʃər/). Ex. : « The furniture is new. »",
+      "englishTerm": "furniture",
+      "phonetic": "/ˈfɜːrnɪtʃər/",
+      "audioText": "furniture",
+      "hint": "Objets comme les lits, les tables et les chaises ; nom indénombrable en anglais.",
+      "exampleEn": "The furniture is new.",
+      "exampleFr": "Les meubles sont neufs."
+    },
+    {
+      "id": "en-056-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The ___ is new.",
+      "accepted_answers": [
+        "furniture"
+      ],
+      "explanation_fr": "« The furniture is new. » — Les meubles sont neufs.",
+      "englishTerm": "furniture",
+      "audioText": "The furniture is new.",
+      "exampleEn": "The furniture is new.",
+      "exampleFr": "Les meubles sont neufs.",
+      "hint": "Traduction : « Les meubles sont neufs. »"
+    },
+    {
+      "id": "en-056-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "furniture",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "meubles"
+      ],
+      "explanation_fr": "« meubles » = « furniture » (/ˈfɜːrnɪtʃər/). Ex. : « The furniture is new. »",
+      "englishTerm": "furniture",
+      "phonetic": "/ˈfɜːrnɪtʃər/",
+      "audioText": "furniture",
+      "hint": "Exemple : Les meubles sont neufs.",
+      "exampleEn": "The furniture is new.",
+      "exampleFr": "Les meubles sont neufs."
+    },
+    {
+      "id": "en-057-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « key » ?",
+      "choices": [
+        "clé",
+        "fatigué",
+        "file d'attente",
+        "candidature"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« key » (/kiː/) = clé. Ex. : « I lost my key. » (J'ai perdu ma clé.)",
+      "englishTerm": "key",
+      "phonetic": "/kiː/",
+      "audioText": "key",
+      "exampleEn": "I lost my key.",
+      "exampleFr": "J'ai perdu ma clé."
+    },
+    {
+      "id": "en-057-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « clé » en anglais ?",
+      "choices": [
+        "key",
+        "manager",
+        "email",
+        "request"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« clé » = « key » (/kiː/). Ex. : « I lost my key. »",
+      "englishTerm": "key",
+      "phonetic": "/kiː/",
+      "audioText": "key",
+      "hint": "Objet qui sert à ouvrir ou fermer une serrure.",
+      "exampleEn": "I lost my key.",
+      "exampleFr": "J'ai perdu ma clé."
+    },
+    {
+      "id": "en-057-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "J'ai perdu ma clé.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I lost my key.",
+        "I lost my key"
+      ],
+      "explanation_fr": "« I lost my key. » — J'ai perdu ma clé.",
+      "englishTerm": "key",
+      "audioText": "I lost my key.",
+      "exampleEn": "I lost my key.",
+      "exampleFr": "J'ai perdu ma clé."
+    },
+    {
+      "id": "en-057-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "clé",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "key"
+      ],
+      "explanation_fr": "« clé » = « key » (/kiː/). Ex. : « I lost my key. »",
+      "englishTerm": "key",
+      "phonetic": "/kiː/",
+      "audioText": "key",
+      "hint": "Exemple : J'ai perdu ma clé.",
+      "exampleEn": "I lost my key.",
+      "exampleFr": "J'ai perdu ma clé."
+    },
+    {
+      "id": "en-058-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « address » ?",
+      "choices": [
+        "adresse",
+        "postuler",
+        "entretien",
+        "salaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« address » (/əˈdres/) = adresse. Ex. : « Write your address here. » (Écrivez votre adresse ici.)",
+      "englishTerm": "address",
+      "phonetic": "/əˈdres/",
+      "audioText": "address",
+      "exampleEn": "Write your address here.",
+      "exampleFr": "Écrivez votre adresse ici."
+    },
+    {
+      "id": "en-058-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « adresse » en anglais ?",
+      "choices": [
+        "address",
+        "advice",
+        "available",
+        "save"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« adresse » = « address » (/əˈdres/). Ex. : « Write your address here. »",
+      "englishTerm": "address",
+      "phonetic": "/əˈdres/",
+      "audioText": "address",
+      "hint": "Indication du lieu où une personne habite.",
+      "exampleEn": "Write your address here.",
+      "exampleFr": "Écrivez votre adresse ici."
+    },
+    {
+      "id": "en-058-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Write your ___ here.",
+      "accepted_answers": [
+        "address"
+      ],
+      "explanation_fr": "« Write your address here. » — Écrivez votre adresse ici.",
+      "englishTerm": "address",
+      "audioText": "Write your address here.",
+      "exampleEn": "Write your address here.",
+      "exampleFr": "Écrivez votre adresse ici.",
+      "hint": "Traduction : « Écrivez votre adresse ici. »"
+    },
+    {
+      "id": "en-058-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "adresse",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "address"
+      ],
+      "explanation_fr": "« adresse » = « address » (/əˈdres/). Ex. : « Write your address here. »",
+      "englishTerm": "address",
+      "phonetic": "/əˈdres/",
+      "audioText": "address",
+      "hint": "Exemple : Écrivez votre adresse ici.",
+      "exampleEn": "Write your address here.",
+      "exampleFr": "Écrivez votre adresse ici."
+    },
+    {
+      "id": "en-059-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « journey » ?",
+      "choices": [
+        "trajet",
+        "compétence",
+        "réunion",
+        "équipe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« journey » (/ˈdʒɜːrni/) = trajet. Ex. : « The journey takes one hour. » (Le trajet dure une heure.)",
+      "englishTerm": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "audioText": "journey",
+      "exampleEn": "The journey takes one hour.",
+      "exampleFr": "Le trajet dure une heure."
+    },
+    {
+      "id": "en-059-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « trajet » en anglais ?",
+      "choices": [
+        "journey",
+        "spend",
+        "meal",
+        "clean"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« trajet » = « journey » (/ˈdʒɜːrni/). Ex. : « The journey takes one hour. »",
+      "englishTerm": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "audioText": "journey",
+      "hint": "Déplacement d'un lieu à un autre.",
+      "exampleEn": "The journey takes one hour.",
+      "exampleFr": "Le trajet dure une heure."
+    },
+    {
+      "id": "en-059-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "The journey takes one hour.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Le trajet dure une heure.",
+        "Le trajet dure une heure"
+      ],
+      "explanation_fr": "« The journey takes one hour. » — Le trajet dure une heure.",
+      "englishTerm": "journey",
+      "audioText": "The journey takes one hour.",
+      "exampleEn": "The journey takes one hour.",
+      "exampleFr": "Le trajet dure une heure."
+    },
+    {
+      "id": "en-059-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "journey",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "trajet"
+      ],
+      "explanation_fr": "« trajet » = « journey » (/ˈdʒɜːrni/). Ex. : « The journey takes one hour. »",
+      "englishTerm": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "audioText": "journey",
+      "hint": "Exemple : Le trajet dure une heure.",
+      "exampleEn": "The journey takes one hour.",
+      "exampleFr": "Le trajet dure une heure."
+    },
+    {
+      "id": "en-048-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « save » signifie « économiser ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « save » se traduit bien par « économiser ». (save = économiser · spend = dépenser · lend = prêter · groceries = courses alimentaires)",
+      "englishTerm": "save",
+      "audioText": "save"
+    },
+    {
+      "id": "en-052-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « meal » signifie « cuisiner ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « meal » signifie « repas », alors que « cuisiner » se dit « cook ».",
+      "englishTerm": "meal",
+      "audioText": "meal"
+    },
+    {
+      "id": "en-056-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « furniture » signifie « meubles ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « furniture » se traduit bien par « meubles ». (furniture = meubles · key = clé · address = adresse · journey = trajet)",
+      "englishTerm": "furniture",
+      "audioText": "furniture"
+    },
+    {
+      "id": "en-060-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « ticket » ?",
+      "choices": [
+        "billet",
+        "travaux dirigés",
+        "spécialité",
+        "obtention du diplôme"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« ticket » (/ˈtɪkɪt/) = billet. Ex. : « I bought a bus ticket. » (J'ai acheté un ticket de bus.)",
+      "englishTerm": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "audioText": "ticket",
+      "exampleEn": "I bought a bus ticket.",
+      "exampleFr": "J'ai acheté un ticket de bus."
+    },
+    {
+      "id": "en-060-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « billet » en anglais ?",
+      "choices": [
+        "ticket",
+        "pass",
+        "essay",
+        "summary"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« billet » = « ticket » (/ˈtɪkɪt/). Ex. : « I bought a bus ticket. »",
+      "englishTerm": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "audioText": "ticket",
+      "hint": "Document qui donne droit à un transport ou à une entrée.",
+      "exampleEn": "I bought a bus ticket.",
+      "exampleFr": "J'ai acheté un ticket de bus."
+    },
+    {
+      "id": "en-060-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I bought a bus ___.",
+      "accepted_answers": [
+        "ticket"
+      ],
+      "explanation_fr": "« I bought a bus ticket. » — J'ai acheté un ticket de bus.",
+      "englishTerm": "ticket",
+      "audioText": "I bought a bus ticket.",
+      "exampleEn": "I bought a bus ticket.",
+      "exampleFr": "J'ai acheté un ticket de bus.",
+      "hint": "Traduction : « J'ai acheté un ticket de bus. »"
+    },
+    {
+      "id": "en-060-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "billet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "ticket"
+      ],
+      "explanation_fr": "« billet » = « ticket » (/ˈtɪkɪt/). Ex. : « I bought a bus ticket. »",
+      "englishTerm": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "audioText": "ticket",
+      "hint": "Exemple : J'ai acheté un ticket de bus.",
+      "exampleEn": "I bought a bus ticket.",
+      "exampleFr": "J'ai acheté un ticket de bus."
+    },
+    {
+      "id": "en-061-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « delay » ?",
+      "choices": [
+        "retard",
+        "s'inscrire",
+        "campus",
+        "manuel"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« delay » (/dɪˈleɪ/) = retard. Ex. : « There is a delay of twenty minutes. » (Il y a un retard de vingt minutes.)",
+      "englishTerm": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "audioText": "delay",
+      "exampleEn": "There is a delay of twenty minutes.",
+      "exampleFr": "Il y a un retard de vingt minutes."
+    },
+    {
+      "id": "en-061-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « retard » en anglais ?",
+      "choices": [
+        "delay",
+        "improve",
+        "rent",
+        "neighbour"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« retard » = « delay » (/dɪˈleɪ/). Ex. : « There is a delay of twenty minutes. »",
+      "englishTerm": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "audioText": "delay",
+      "hint": "Temps d'attente supplémentaire par rapport à ce qui était prévu.",
+      "exampleEn": "There is a delay of twenty minutes.",
+      "exampleFr": "Il y a un retard de vingt minutes."
+    },
+    {
+      "id": "en-061-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Il y a un retard de vingt minutes.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "There is a delay of twenty minutes.",
+        "There is a delay of twenty minutes"
+      ],
+      "explanation_fr": "« There is a delay of twenty minutes. » — Il y a un retard de vingt minutes.",
+      "englishTerm": "delay",
+      "audioText": "There is a delay of twenty minutes.",
+      "exampleEn": "There is a delay of twenty minutes.",
+      "exampleFr": "Il y a un retard de vingt minutes."
+    },
+    {
+      "id": "en-061-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "retard",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "delay"
+      ],
+      "explanation_fr": "« retard » = « delay » (/dɪˈleɪ/). Ex. : « There is a delay of twenty minutes. »",
+      "englishTerm": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "audioText": "delay",
+      "hint": "Exemple : Il y a un retard de vingt minutes.",
+      "exampleEn": "There is a delay of twenty minutes.",
+      "exampleFr": "Il y a un retard de vingt minutes."
+    },
+    {
+      "id": "en-062-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « crowded » ?",
+      "choices": [
+        "bondé",
+        "notes de cours",
+        "assiduité",
+        "réviser"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« crowded » (/ˈkraʊdɪd/) = bondé. Ex. : « The bus is crowded this morning. » (Le bus est bondé ce matin.)",
+      "englishTerm": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "audioText": "crowded",
+      "exampleEn": "The bus is crowded this morning.",
+      "exampleFr": "Le bus est bondé ce matin."
+    },
+    {
+      "id": "en-062-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bondé » en anglais ?",
+      "choices": [
+        "crowded",
+        "appointment",
+        "price",
+        "cash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bondé » = « crowded » (/ˈkraʊdɪd/). Ex. : « The bus is crowded this morning. »",
+      "englishTerm": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "audioText": "crowded",
+      "hint": "Rempli de beaucoup de monde.",
+      "exampleEn": "The bus is crowded this morning.",
+      "exampleFr": "Le bus est bondé ce matin."
+    },
+    {
+      "id": "en-062-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The bus is ___ this morning.",
+      "accepted_answers": [
+        "crowded"
+      ],
+      "explanation_fr": "« The bus is crowded this morning. » — Le bus est bondé ce matin.",
+      "englishTerm": "crowded",
+      "audioText": "The bus is crowded this morning.",
+      "exampleEn": "The bus is crowded this morning.",
+      "exampleFr": "Le bus est bondé ce matin.",
+      "hint": "Traduction : « Le bus est bondé ce matin. »"
+    },
+    {
+      "id": "en-062-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "crowded",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "bondé"
+      ],
+      "explanation_fr": "« bondé » = « crowded » (/ˈkraʊdɪd/). Ex. : « The bus is crowded this morning. »",
+      "englishTerm": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "audioText": "crowded",
+      "hint": "Exemple : Le bus est bondé ce matin.",
+      "exampleEn": "The bus is crowded this morning.",
+      "exampleFr": "Le bus est bondé ce matin."
+    },
+    {
+      "id": "en-063-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « weather » ?",
+      "choices": [
+        "temps (météo)",
+        "réussir",
+        "dissertation",
+        "résumé"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« weather » (/ˈweðər/) = temps (météo). Ex. : « The weather is nice today. » (Il fait beau aujourd'hui.)",
+      "englishTerm": "weather",
+      "phonetic": "/ˈweðər/",
+      "audioText": "weather",
+      "exampleEn": "The weather is nice today.",
+      "exampleFr": "Il fait beau aujourd'hui."
+    },
+    {
+      "id": "en-063-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « temps (météo) » en anglais ?",
+      "choices": [
+        "weather",
+        "change",
+        "lend",
+        "cook"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« temps (météo) » = « weather » (/ˈweðər/). Ex. : « The weather is nice today. »",
+      "englishTerm": "weather",
+      "phonetic": "/ˈweðər/",
+      "audioText": "weather",
+      "hint": "État de l'atmosphère à un moment donné.",
+      "exampleEn": "The weather is nice today.",
+      "exampleFr": "Il fait beau aujourd'hui."
+    },
+    {
+      "id": "en-063-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "The weather is nice today.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Il fait beau aujourd'hui.",
+        "Il fait beau aujourd'hui"
+      ],
+      "explanation_fr": "« The weather is nice today. » — Il fait beau aujourd'hui.",
+      "englishTerm": "weather",
+      "audioText": "The weather is nice today.",
+      "exampleEn": "The weather is nice today.",
+      "exampleFr": "Il fait beau aujourd'hui."
+    },
+    {
+      "id": "en-063-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "temps (météo)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "weather"
+      ],
+      "explanation_fr": "« temps (météo) » = « weather » (/ˈweðər/). Ex. : « The weather is nice today. »",
+      "englishTerm": "weather",
+      "phonetic": "/ˈweðər/",
+      "audioText": "weather",
+      "hint": "Exemple : Il fait beau aujourd'hui.",
+      "exampleEn": "The weather is nice today.",
+      "exampleFr": "Il fait beau aujourd'hui."
+    },
+    {
+      "id": "en-064-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « health » ?",
+      "choices": [
+        "santé",
+        "améliorer",
+        "loyer",
+        "voisin"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« health » (/helθ/) = santé. Ex. : « Sleep is important for your health. » (Le sommeil est important pour la santé.)",
+      "englishTerm": "health",
+      "phonetic": "/helθ/",
+      "audioText": "health",
+      "exampleEn": "Sleep is important for your health.",
+      "exampleFr": "Le sommeil est important pour la santé."
+    },
+    {
+      "id": "en-064-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « santé » en anglais ?",
+      "choices": [
+        "health",
+        "laundry",
+        "key",
+        "ticket"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« santé » = « health » (/helθ/). Ex. : « Sleep is important for your health. »",
+      "englishTerm": "health",
+      "phonetic": "/helθ/",
+      "audioText": "health",
+      "hint": "État du corps et de l'esprit.",
+      "exampleEn": "Sleep is important for your health.",
+      "exampleFr": "Le sommeil est important pour la santé."
+    },
+    {
+      "id": "en-064-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Sleep is important for your ___.",
+      "accepted_answers": [
+        "health"
+      ],
+      "explanation_fr": "« Sleep is important for your health. » — Le sommeil est important pour la santé.",
+      "englishTerm": "health",
+      "audioText": "Sleep is important for your health.",
+      "exampleEn": "Sleep is important for your health.",
+      "exampleFr": "Le sommeil est important pour la santé.",
+      "hint": "Traduction : « Le sommeil est important pour la santé. »"
+    },
+    {
+      "id": "en-064-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "santé",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "health"
+      ],
+      "explanation_fr": "« santé » = « health » (/helθ/). Ex. : « Sleep is important for your health. »",
+      "englishTerm": "health",
+      "phonetic": "/helθ/",
+      "audioText": "health",
+      "hint": "Exemple : Le sommeil est important pour la santé.",
+      "exampleEn": "Sleep is important for your health.",
+      "exampleFr": "Le sommeil est important pour la santé."
+    },
+    {
+      "id": "en-065-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « headache » ?",
+      "choices": [
+        "mal de tête",
+        "rendez-vous",
+        "prix",
+        "espèces"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« headache » (/ˈhedeɪk/) = mal de tête. Ex. : « I have a headache. » (J'ai mal à la tête.)",
+      "englishTerm": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "audioText": "headache",
+      "exampleEn": "I have a headache.",
+      "exampleFr": "J'ai mal à la tête."
+    },
+    {
+      "id": "en-065-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « mal de tête » en anglais ?",
+      "choices": [
+        "headache",
+        "delay",
+        "health",
+        "tired"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« mal de tête » = « headache » (/ˈhedeɪk/). Ex. : « I have a headache. »",
+      "englishTerm": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "audioText": "headache",
+      "hint": "Douleur ressentie dans la tête.",
+      "exampleEn": "I have a headache.",
+      "exampleFr": "J'ai mal à la tête."
+    },
+    {
+      "id": "en-065-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "J'ai mal à la tête.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I have a headache.",
+        "I have a headache"
+      ],
+      "explanation_fr": "« I have a headache. » — J'ai mal à la tête.",
+      "englishTerm": "headache",
+      "audioText": "I have a headache.",
+      "exampleEn": "I have a headache.",
+      "exampleFr": "J'ai mal à la tête."
+    },
+    {
+      "id": "en-065-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "headache",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "mal de tête"
+      ],
+      "explanation_fr": "« mal de tête » = « headache » (/ˈhedeɪk/). Ex. : « I have a headache. »",
+      "englishTerm": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "audioText": "headache",
+      "hint": "Exemple : J'ai mal à la tête.",
+      "exampleEn": "I have a headache.",
+      "exampleFr": "J'ai mal à la tête."
+    },
+    {
+      "id": "en-066-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « pharmacy » ?",
+      "choices": [
+        "pharmacie",
+        "monnaie rendue",
+        "prêter",
+        "cuisiner"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« pharmacy » (/ˈfɑːrməsi/) = pharmacie. Ex. : « The pharmacy is open. » (La pharmacie est ouverte.)",
+      "englishTerm": "pharmacy",
+      "phonetic": "/ˈfɑːrməsi/",
+      "audioText": "pharmacy",
+      "exampleEn": "The pharmacy is open.",
+      "exampleFr": "La pharmacie est ouverte."
+    },
+    {
+      "id": "en-066-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « pharmacie » en anglais ?",
+      "choices": [
+        "pharmacy",
+        "busy",
+        "job",
+        "apply"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« pharmacie » = « pharmacy » (/ˈfɑːrməsi/). Ex. : « The pharmacy is open. »",
+      "englishTerm": "pharmacy",
+      "phonetic": "/ˈfɑːrməsi/",
+      "audioText": "pharmacy",
+      "hint": "Lieu où l'on achète des médicaments.",
+      "exampleEn": "The pharmacy is open.",
+      "exampleFr": "La pharmacie est ouverte."
+    },
+    {
+      "id": "en-066-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The ___ is open.",
+      "accepted_answers": [
+        "pharmacy"
+      ],
+      "explanation_fr": "« The pharmacy is open. » — La pharmacie est ouverte.",
+      "englishTerm": "pharmacy",
+      "audioText": "The pharmacy is open.",
+      "exampleEn": "The pharmacy is open.",
+      "exampleFr": "La pharmacie est ouverte.",
+      "hint": "Traduction : « La pharmacie est ouverte. »"
+    },
+    {
+      "id": "en-066-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "pharmacie",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "pharmacy"
+      ],
+      "explanation_fr": "« pharmacie » = « pharmacy » (/ˈfɑːrməsi/). Ex. : « The pharmacy is open. »",
+      "englishTerm": "pharmacy",
+      "phonetic": "/ˈfɑːrməsi/",
+      "audioText": "pharmacy",
+      "hint": "Exemple : La pharmacie est ouverte.",
+      "exampleEn": "The pharmacy is open.",
+      "exampleFr": "La pharmacie est ouverte."
+    },
+    {
+      "id": "en-067-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « tired » ?",
+      "choices": [
+        "fatigué",
+        "lessive",
+        "clé",
+        "billet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« tired » (/ˈtaɪərd/) = fatigué. Ex. : « I am tired after class. » (Je suis fatigué après les cours.)",
+      "englishTerm": "tired",
+      "phonetic": "/ˈtaɪərd/",
+      "audioText": "tired",
+      "exampleEn": "I am tired after class.",
+      "exampleFr": "Je suis fatigué après les cours."
+    },
+    {
+      "id": "en-067-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « fatigué » en anglais ?",
+      "choices": [
+        "tired",
+        "résumé",
+        "employer",
+        "skill"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« fatigué » = « tired » (/ˈtaɪərd/). Ex. : « I am tired after class. »",
+      "englishTerm": "tired",
+      "phonetic": "/ˈtaɪərd/",
+      "audioText": "tired",
+      "hint": "Qui a besoin de repos.",
+      "exampleEn": "I am tired after class.",
+      "exampleFr": "Je suis fatigué après les cours."
+    },
+    {
+      "id": "en-067-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "I am tired after class.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Je suis fatigué après les cours.",
+        "Je suis fatigué après les cours"
+      ],
+      "explanation_fr": "« I am tired after class. » — Je suis fatigué après les cours.",
+      "englishTerm": "tired",
+      "audioText": "I am tired after class.",
+      "exampleEn": "I am tired after class.",
+      "exampleFr": "Je suis fatigué après les cours."
+    },
+    {
+      "id": "en-067-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "fatigué",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "tired"
+      ],
+      "explanation_fr": "« fatigué » = « tired » (/ˈtaɪərd/). Ex. : « I am tired after class. »",
+      "englishTerm": "tired",
+      "phonetic": "/ˈtaɪərd/",
+      "audioText": "tired",
+      "hint": "Exemple : Je suis fatigué après les cours.",
+      "exampleEn": "I am tired after class.",
+      "exampleFr": "Je suis fatigué après les cours."
+    },
+    {
+      "id": "en-068-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « busy » ?",
+      "choices": [
+        "occupé",
+        "retard",
+        "santé",
+        "fatigué"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« busy » (/ˈbɪzi/) = occupé. Ex. : « She is busy this week. » (Elle est occupée cette semaine.)",
+      "englishTerm": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "audioText": "busy",
+      "exampleEn": "She is busy this week.",
+      "exampleFr": "Elle est occupée cette semaine."
+    },
+    {
+      "id": "en-068-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « occupé » en anglais ?",
+      "choices": [
+        "busy",
+        "experience",
+        "schedule",
+        "manager"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« occupé » = « busy » (/ˈbɪzi/). Ex. : « She is busy this week. »",
+      "englishTerm": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "audioText": "busy",
+      "hint": "Qui a beaucoup à faire.",
+      "exampleEn": "She is busy this week.",
+      "exampleFr": "Elle est occupée cette semaine."
+    },
+    {
+      "id": "en-068-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "She is ___ this week.",
+      "accepted_answers": [
+        "busy"
+      ],
+      "explanation_fr": "« She is busy this week. » — Elle est occupée cette semaine.",
+      "englishTerm": "busy",
+      "audioText": "She is busy this week.",
+      "exampleEn": "She is busy this week.",
+      "exampleFr": "Elle est occupée cette semaine.",
+      "hint": "Traduction : « Elle est occupée cette semaine. »"
+    },
+    {
+      "id": "en-068-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "busy",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "occupé"
+      ],
+      "explanation_fr": "« occupé » = « busy » (/ˈbɪzi/). Ex. : « She is busy this week. »",
+      "englishTerm": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "audioText": "busy",
+      "hint": "Exemple : Elle est occupée cette semaine.",
+      "exampleEn": "She is busy this week.",
+      "exampleFr": "Elle est occupée cette semaine."
+    },
+    {
+      "id": "en-069-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « library card » ?",
+      "choices": [
+        "carte de prêt",
+        "occupé",
+        "emploi",
+        "postuler"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« library card » (/ˈlaɪbreri kɑːrd/) = carte de prêt. Ex. : « You need a borrowing card. » (Il vous faut une carte de prêt.)",
+      "englishTerm": "library card",
+      "phonetic": "/ˈlaɪbreri kɑːrd/",
+      "audioText": "library card",
+      "exampleEn": "You need a borrowing card.",
+      "exampleFr": "Il vous faut une carte de prêt."
+    },
+    {
+      "id": "en-069-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « carte de prêt » en anglais ?",
+      "choices": [
+        "library card",
+        "colleague",
+        "attachment",
+        "advice"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« carte de prêt » = « library card » (/ˈlaɪbreri kɑːrd/). Ex. : « You need a borrowing card. »",
+      "englishTerm": "library card",
+      "phonetic": "/ˈlaɪbreri kɑːrd/",
+      "audioText": "library card",
+      "hint": "Carte qui permet d'emprunter des livres.",
+      "exampleEn": "You need a borrowing card.",
+      "exampleFr": "Il vous faut une carte de prêt."
+    },
+    {
+      "id": "en-069-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Il vous faut une carte de prêt.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "You need a borrowing card.",
+        "You need a borrowing card"
+      ],
+      "explanation_fr": "« You need a borrowing card. » — Il vous faut une carte de prêt.",
+      "englishTerm": "library card",
+      "audioText": "You need a borrowing card.",
+      "exampleEn": "You need a borrowing card.",
+      "exampleFr": "Il vous faut une carte de prêt."
+    },
+    {
+      "id": "en-069-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "carte de prêt",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "library card"
+      ],
+      "explanation_fr": "« carte de prêt » = « library card » (/ˈlaɪbreri kɑːrd/). Ex. : « You need a borrowing card. »",
+      "englishTerm": "library card",
+      "phonetic": "/ˈlaɪbreri kɑːrd/",
+      "audioText": "library card",
+      "hint": "Exemple : Il vous faut une carte de prêt.",
+      "exampleEn": "You need a borrowing card.",
+      "exampleFr": "Il vous faut une carte de prêt."
+    },
+    {
+      "id": "en-070-en2fr",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « queue » ?",
+      "choices": [
+        "file d'attente",
+        "curriculum vitae",
+        "employeur",
+        "compétence"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« queue » (/kjuː/) = file d'attente. Ex. : « There is a long queue at the bank. » (Il y a une longue file d'attente à la banque.)",
+      "englishTerm": "queue",
+      "phonetic": "/kjuː/",
+      "audioText": "queue",
+      "exampleEn": "There is a long queue at the bank.",
+      "exampleFr": "Il y a une longue file d'attente à la banque."
+    },
+    {
+      "id": "en-070-fr2en",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « file d'attente » en anglais ?",
+      "choices": [
+        "queue",
+        "agree",
+        "punctual",
+        "delay"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« file d'attente » = « queue » (/kjuː/). Ex. : « There is a long queue at the bank. »",
+      "englishTerm": "queue",
+      "phonetic": "/kjuː/",
+      "audioText": "queue",
+      "hint": "Suite de personnes qui attendent leur tour (usage surtout britannique).",
+      "exampleEn": "There is a long queue at the bank.",
+      "exampleFr": "Il y a une longue file d'attente à la banque."
+    },
+    {
+      "id": "en-070-sentence",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "There is a long ___ at the bank.",
+      "accepted_answers": [
+        "queue"
+      ],
+      "explanation_fr": "« There is a long queue at the bank. » — Il y a une longue file d'attente à la banque.",
+      "englishTerm": "queue",
+      "audioText": "There is a long queue at the bank.",
+      "exampleEn": "There is a long queue at the bank.",
+      "exampleFr": "Il y a une longue file d'attente à la banque.",
+      "hint": "Traduction : « Il y a une longue file d'attente à la banque. »"
+    },
+    {
+      "id": "en-070-typed",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "file d'attente",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "queue"
+      ],
+      "explanation_fr": "« file d'attente » = « queue » (/kjuː/). Ex. : « There is a long queue at the bank. »",
+      "englishTerm": "queue",
+      "phonetic": "/kjuː/",
+      "audioText": "queue",
+      "hint": "Exemple : Il y a une longue file d'attente à la banque.",
+      "exampleEn": "There is a long queue at the bank.",
+      "exampleFr": "Il y a une longue file d'attente à la banque."
+    },
+    {
+      "id": "en-060-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « ticket » signifie « retard ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « ticket » signifie « billet », alors que « retard » se dit « delay ».",
+      "englishTerm": "ticket",
+      "audioText": "ticket"
+    },
+    {
+      "id": "en-064-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "quotidien",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "quotidien",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « health » signifie « santé ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « health » se traduit bien par « santé ». (health = santé · headache = mal de tête · pharmacy = pharmacie · tired = fatigué)",
+      "englishTerm": "health",
+      "audioText": "health"
+    }
+  ]
+}

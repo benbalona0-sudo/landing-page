@@ -1,0 +1,3166 @@
+{
+  "track": "informatique",
+  "axis": "logique",
+  "version": 3,
+  "questions": [
+    {
+      "id": "demo-logique-01",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "logique",
+        "puissances",
+        "binaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Combien vaut 2 puissance 3 (2^3) ?",
+      "choices": [
+        "6",
+        "8",
+        "9",
+        "16"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "2^3 équivaut à 2 × 2 × 2, ce qui vaut 8.",
+      "demo": true
+    },
+    {
+      "id": "demo-logique-02",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "logique",
+        "portes",
+        "et"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quand la porte logique ET donne-t-elle 1 ?",
+      "choices": [
+        "Dès qu'une seule entrée vaut 1",
+        "Seulement si les deux entrées valent 1",
+        "Seulement si les deux entrées valent 0",
+        "Quand les deux entrées sont opposées"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "La porte ET (AND) retourne 1 uniquement lorsque les deux entrées valent 1.",
+      "demo": true
+    },
+    {
+      "id": "demo-logique-03",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "logique",
+        "binaire",
+        "conversion"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que vaut le nombre binaire 1010 en décimal ?",
+      "choices": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "En base 2, 1010 correspond à 1×8 + 0×4 + 1×2 + 0×1 = 10.",
+      "demo": true
+    },
+    {
+      "id": "demo-logique-04",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "binaire",
+        "conversion",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En binaire (base 2), le nombre décimal 42 s'écrit ___.",
+      "accepted_answers": [
+        "101010",
+        "0b101010"
+      ],
+      "explanation_fr": "42 = 32 + 8 + 2, soit 101010 en binaire.",
+      "demo": true
+    },
+    {
+      "id": "demo-logique-05",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "binaire",
+        "conversion",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En décimal (base 10), le nombre binaire 101101 vaut ___.",
+      "accepted_answers": [
+        "45"
+      ],
+      "explanation_fr": "101101 en base 2 correspond à 32 + 8 + 4 + 1 = 45.",
+      "demo": true
+    },
+    {
+      "id": "boole-gate-and-01",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "boole",
+        "et",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Complète le résultat de la porte logique ET : 1 ET 0 = ___.",
+      "accepted_answers": [
+        "0",
+        "faux"
+      ],
+      "explanation_fr": "L'opérateur ET (AND) renvoie 1 uniquement si les deux entrées valent 1, donc 1 ET 0 = 0."
+    },
+    {
+      "id": "boole-gate-or-01",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "boole",
+        "ou",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Complète le résultat de la porte logique OU : 0 OU 1 = ___.",
+      "accepted_answers": [
+        "1",
+        "vrai"
+      ],
+      "explanation_fr": "L'opérateur OU (OR) renvoie 1 dès qu'au moins une entrée vaut 1, donc 0 OU 1 = 1."
+    },
+    {
+      "id": "logique-var-dec2bin-mod3",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "binaire",
+        "conversion",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En binaire (base 2), l'entier décimal 25 s'écrit ___.",
+      "accepted_answers": [
+        "11001",
+        "0b11001"
+      ],
+      "explanation_fr": "25 = 16 + 8 + 1, ce qui s'écrit 11001 en base 2."
+    },
+    {
+      "id": "logique-var-bin2dec-mod3",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "logique",
+        "binaire",
+        "conversion",
+        "variable"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En base 10, le nombre binaire 11010 correspond à ___.",
+      "accepted_answers": [
+        "26"
+      ],
+      "explanation_fr": "11010 en base 2 vaut 16 + 8 + 2 = 26 en décimal."
+    },
+    {
+      "id": "info-001-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « computer science » ?",
+      "choices": [
+        "informatique",
+        "système octal",
+        "bit de poids faible",
+        "octet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« computer science » = informatique. Science et technique du traitement automatique de l'information.",
+      "englishTerm": "computer science",
+      "audioText": "computer science"
+    },
+    {
+      "id": "info-001-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « informatique » en anglais ?",
+      "choices": [
+        "computer science",
+        "octal system",
+        "least significant bit",
+        "floating-point number"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « computer science » (informatique). Science et technique du traitement automatique de l'information.",
+      "englishTerm": "computer science",
+      "audioText": "computer science",
+      "hint": "Science et technique du traitement automatique de l'information."
+    },
+    {
+      "id": "info-001-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « informatique » se dit : computer ___.",
+      "accepted_answers": [
+        "science",
+        "computer science"
+      ],
+      "explanation_fr": "« informatique » se dit « computer science ». Science et technique du traitement automatique de l'information.",
+      "englishTerm": "computer science",
+      "audioText": "computer science",
+      "hint": "Science et technique du traitement automatique de l'information."
+    },
+    {
+      "id": "info-002-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data » ?",
+      "choices": [
+        "donnée",
+        "quartet",
+        "système hexadécimal",
+        "bit de poids fort"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data » = donnée. Représentation d'une information sous une forme qui peut être traitée par une machine.",
+      "englishTerm": "data",
+      "audioText": "data"
+    },
+    {
+      "id": "info-002-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « donnée » en anglais ?",
+      "choices": [
+        "data",
+        "boolean",
+        "character encoding",
+        "UTF-8"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data » (donnée). Représentation d'une information sous une forme qui peut être traitée par une machine.",
+      "englishTerm": "data",
+      "audioText": "data",
+      "hint": "Représentation d'une information sous une forme qui peut être traitée par une machine."
+    },
+    {
+      "id": "info-002-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "donnée",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "data"
+      ],
+      "explanation_fr": "« donnée » = « data ». Représentation d'une information sous une forme qui peut être traitée par une machine.",
+      "englishTerm": "data",
+      "audioText": "data",
+      "hint": "Représentation d'une information sous une forme qui peut être traitée par une machine."
+    },
+    {
+      "id": "info-003-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « bit » ?",
+      "choices": [
+        "bit",
+        "système octal",
+        "bit de poids faible",
+        "nombre à virgule flottante"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bit » = bit. Plus petite unité d'information en informatique, valant 0 ou 1.",
+      "englishTerm": "bit",
+      "audioText": "bit"
+    },
+    {
+      "id": "info-003-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bit » en anglais ?",
+      "choices": [
+        "bit",
+        "kilobyte",
+        "gigabyte",
+        "AND operator"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « bit » (bit). Plus petite unité d'information en informatique, valant 0 ou 1.",
+      "englishTerm": "bit",
+      "audioText": "bit",
+      "hint": "Plus petite unité d'information en informatique, valant 0 ou 1."
+    },
+    {
+      "id": "info-003-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "bit",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "bit"
+      ],
+      "explanation_fr": "« bit » = « bit ». Plus petite unité d'information en informatique, valant 0 ou 1.",
+      "englishTerm": "bit",
+      "audioText": "bit",
+      "hint": "Plus petite unité d'information en informatique, valant 0 ou 1."
+    },
+    {
+      "id": "info-004-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « byte » ?",
+      "choices": [
+        "octet",
+        "booléen",
+        "encodage de caractères",
+        "UTF-8"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« byte » = octet. Groupe de 8 bits.",
+      "englishTerm": "byte",
+      "audioText": "byte"
+    },
+    {
+      "id": "info-004-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « octet » en anglais ?",
+      "choices": [
+        "byte",
+        "OR operator",
+        "truth table",
+        "computer"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « byte » (octet). Groupe de 8 bits.",
+      "englishTerm": "byte",
+      "audioText": "byte",
+      "hint": "Groupe de 8 bits."
+    },
+    {
+      "id": "info-004-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "byte",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "octet"
+      ],
+      "explanation_fr": "« octet » = « byte ». Groupe de 8 bits.",
+      "englishTerm": "byte",
+      "audioText": "byte",
+      "hint": "Groupe de 8 bits."
+    },
+    {
+      "id": "info-005-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « nibble » ?",
+      "choices": [
+        "quartet",
+        "kilooctet",
+        "gigaoctet",
+        "opérateur ET"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« nibble » = quartet. Groupe de 4 bits, représentable par un seul chiffre hexadécimal.",
+      "englishTerm": "nibble",
+      "audioText": "nibble"
+    },
+    {
+      "id": "info-005-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « quartet » en anglais ?",
+      "choices": [
+        "nibble",
+        "hardware",
+        "arithmetic logic unit (ALU)",
+        "cache memory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « nibble » (quartet). Groupe de 4 bits, représentable par un seul chiffre hexadécimal.",
+      "englishTerm": "nibble",
+      "audioText": "nibble",
+      "hint": "Groupe de 4 bits, représentable par un seul chiffre hexadécimal."
+    },
+    {
+      "id": "info-005-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "quartet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "nibble"
+      ],
+      "explanation_fr": "« quartet » = « nibble ». Groupe de 4 bits, représentable par un seul chiffre hexadécimal.",
+      "englishTerm": "nibble",
+      "audioText": "nibble",
+      "hint": "Groupe de 4 bits, représentable par un seul chiffre hexadécimal."
+    },
+    {
+      "id": "info-006-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « binary system » ?",
+      "choices": [
+        "système binaire",
+        "opérateur OU",
+        "table de vérité",
+        "ordinateur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« binary system » = système binaire. Système de numération en base 2, qui utilise les chiffres 0 et 1.",
+      "englishTerm": "binary system",
+      "audioText": "binary system"
+    },
+    {
+      "id": "info-006-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « système binaire » en anglais ?",
+      "choices": [
+        "binary system",
+        "random access memory (RAM)",
+        "flash memory",
+        "motherboard"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « binary system » (système binaire). Système de numération en base 2, qui utilise les chiffres 0 et 1.",
+      "englishTerm": "binary system",
+      "audioText": "binary system",
+      "hint": "Système de numération en base 2, qui utilise les chiffres 0 et 1."
+    },
+    {
+      "id": "info-006-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "système binaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "binary system"
+      ],
+      "explanation_fr": "« système binaire » se dit « binary system ». Système de numération en base 2, qui utilise les chiffres 0 et 1.",
+      "englishTerm": "binary system",
+      "audioText": "binary system",
+      "hint": "Système de numération en base 2, qui utilise les chiffres 0 et 1."
+    },
+    {
+      "id": "info-007-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « decimal system » ?",
+      "choices": [
+        "système décimal",
+        "matériel",
+        "unité arithmétique et logique",
+        "mémoire cache"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« decimal system » = système décimal. Système de numération en base 10, qui utilise les chiffres de 0 à 9.",
+      "englishTerm": "decimal system",
+      "audioText": "decimal system"
+    },
+    {
+      "id": "info-007-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « système décimal » en anglais ?",
+      "choices": [
+        "decimal system",
+        "bus",
+        "power supply unit",
+        "input device"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « decimal system » (système décimal). Système de numération en base 10, qui utilise les chiffres de 0 à 9.",
+      "englishTerm": "decimal system",
+      "audioText": "decimal system",
+      "hint": "Système de numération en base 10, qui utilise les chiffres de 0 à 9."
+    },
+    {
+      "id": "info-007-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « système décimal » se dit : decimal ___.",
+      "accepted_answers": [
+        "system",
+        "decimal system"
+      ],
+      "explanation_fr": "« système décimal » se dit « decimal system ». Système de numération en base 10, qui utilise les chiffres de 0 à 9.",
+      "englishTerm": "decimal system",
+      "audioText": "decimal system",
+      "hint": "Système de numération en base 10, qui utilise les chiffres de 0 à 9."
+    },
+    {
+      "id": "info-008-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « hexadecimal system » ?",
+      "choices": [
+        "système hexadécimal",
+        "mémoire vive",
+        "mémoire flash",
+        "carte mère"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« hexadecimal system » = système hexadécimal. Système de numération en base 16, qui utilise les chiffres 0 à 9 et les lettres A à F.",
+      "englishTerm": "hexadecimal system",
+      "audioText": "hexadecimal system"
+    },
+    {
+      "id": "info-008-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « système hexadécimal » en anglais ?",
+      "choices": [
+        "hexadecimal system",
+        "output device",
+        "monitor",
+        "port"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « hexadecimal system » (système hexadécimal). Système de numération en base 16, qui utilise les chiffres 0 à 9 et les lettres A à F.",
+      "englishTerm": "hexadecimal system",
+      "audioText": "hexadecimal system",
+      "hint": "Système de numération en base 16, qui utilise les chiffres 0 à 9 et les lettres A à F."
+    },
+    {
+      "id": "info-008-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "système hexadécimal",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "hexadecimal system"
+      ],
+      "explanation_fr": "« système hexadécimal » se dit « hexadecimal system ». Système de numération en base 16, qui utilise les chiffres 0 à 9 et les lettres A à F.",
+      "englishTerm": "hexadecimal system",
+      "audioText": "hexadecimal system",
+      "hint": "Système de numération en base 16, qui utilise les chiffres 0 à 9 et les lettres A à F."
+    },
+    {
+      "id": "info-009-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « octal system » ?",
+      "choices": [
+        "système octal",
+        "bus",
+        "bloc d'alimentation",
+        "périphérique d'entrée"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« octal system » = système octal. Système de numération en base 8, qui utilise les chiffres de 0 à 7.",
+      "englishTerm": "octal system",
+      "audioText": "octal system"
+    },
+    {
+      "id": "info-009-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « système octal » en anglais ?",
+      "choices": [
+        "octal system",
+        "Universal Serial Bus (USB)",
+        "von Neumann architecture",
+        "operating system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « octal system » (système octal). Système de numération en base 8, qui utilise les chiffres de 0 à 7.",
+      "englishTerm": "octal system",
+      "audioText": "octal system",
+      "hint": "Système de numération en base 8, qui utilise les chiffres de 0 à 7."
+    },
+    {
+      "id": "info-009-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « système octal » se dit : octal ___.",
+      "accepted_answers": [
+        "system",
+        "octal system"
+      ],
+      "explanation_fr": "« système octal » se dit « octal system ». Système de numération en base 8, qui utilise les chiffres de 0 à 7.",
+      "englishTerm": "octal system",
+      "audioText": "octal system",
+      "hint": "Système de numération en base 8, qui utilise les chiffres de 0 à 7."
+    },
+    {
+      "id": "info-010-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « radix » ?",
+      "choices": [
+        "base de numération",
+        "périphérique de sortie",
+        "écran",
+        "port"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« radix » = base de numération. Nombre de chiffres différents utilisés par un système de numération positionnel.",
+      "englishTerm": "radix",
+      "audioText": "radix"
+    },
+    {
+      "id": "info-010-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « base de numération » en anglais ?",
+      "choices": [
+        "radix",
+        "kernel",
+        "process",
+        "scheduler"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « radix » (base de numération). Nombre de chiffres différents utilisés par un système de numération positionnel.",
+      "englishTerm": "radix",
+      "audioText": "radix",
+      "hint": "Nombre de chiffres différents utilisés par un système de numération positionnel."
+    },
+    {
+      "id": "info-010-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "base de numération",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "radix"
+      ],
+      "explanation_fr": "« base de numération » = « radix ». Nombre de chiffres différents utilisés par un système de numération positionnel.",
+      "englishTerm": "radix",
+      "audioText": "radix",
+      "hint": "Nombre de chiffres différents utilisés par un système de numération positionnel."
+    },
+    {
+      "id": "info-011-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « most significant bit » ?",
+      "choices": [
+        "bit de poids fort",
+        "USB",
+        "architecture de von Neumann",
+        "système d'exploitation"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« most significant bit » = bit de poids fort. Bit qui a la plus grande valeur dans un nombre binaire, généralement écrit à gauche.",
+      "englishTerm": "most significant bit",
+      "audioText": "most significant bit"
+    },
+    {
+      "id": "info-011-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bit de poids fort » en anglais ?",
+      "choices": [
+        "most significant bit",
+        "interrupt",
+        "boot",
+        "deadlock"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « most significant bit » (bit de poids fort). Bit qui a la plus grande valeur dans un nombre binaire, généralement écrit à gauche.",
+      "englishTerm": "most significant bit",
+      "audioText": "most significant bit",
+      "hint": "Bit qui a la plus grande valeur dans un nombre binaire, généralement écrit à gauche."
+    },
+    {
+      "id": "info-011-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "bit de poids fort",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "most significant bit"
+      ],
+      "explanation_fr": "« bit de poids fort » se dit « most significant bit ». Bit qui a la plus grande valeur dans un nombre binaire, généralement écrit à gauche.",
+      "englishTerm": "most significant bit",
+      "audioText": "most significant bit",
+      "hint": "Bit qui a la plus grande valeur dans un nombre binaire, généralement écrit à gauche."
+    },
+    {
+      "id": "info-012-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « least significant bit » ?",
+      "choices": [
+        "bit de poids faible",
+        "noyau",
+        "processus",
+        "ordonnanceur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« least significant bit » = bit de poids faible. Bit qui a la plus petite valeur dans un nombre binaire, généralement écrit à droite.",
+      "englishTerm": "least significant bit",
+      "audioText": "least significant bit"
+    },
+    {
+      "id": "info-012-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bit de poids faible » en anglais ?",
+      "choices": [
+        "least significant bit",
+        "file",
+        "path",
+        "partition"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « least significant bit » (bit de poids faible). Bit qui a la plus petite valeur dans un nombre binaire, généralement écrit à droite.",
+      "englishTerm": "least significant bit",
+      "audioText": "least significant bit",
+      "hint": "Bit qui a la plus petite valeur dans un nombre binaire, généralement écrit à droite."
+    },
+    {
+      "id": "info-012-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « bit de poids faible » se dit : least significant ___.",
+      "accepted_answers": [
+        "bit",
+        "least significant bit"
+      ],
+      "explanation_fr": "« bit de poids faible » se dit « least significant bit ». Bit qui a la plus petite valeur dans un nombre binaire, généralement écrit à droite.",
+      "englishTerm": "least significant bit",
+      "audioText": "least significant bit",
+      "hint": "Bit qui a la plus petite valeur dans un nombre binaire, généralement écrit à droite."
+    },
+    {
+      "id": "info-013-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « two's complement » ?",
+      "choices": [
+        "complément à deux",
+        "interruption",
+        "démarrage",
+        "interblocage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« two's complement » = complément à deux. Méthode courante pour représenter les entiers négatifs en binaire : on inverse les bits du nombre positif, puis on ajoute 1.",
+      "englishTerm": "two's complement",
+      "audioText": "two's complement"
+    },
+    {
+      "id": "info-013-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « complément à deux » en anglais ?",
+      "choices": [
+        "two's complement",
+        "formatting",
+        "shell",
+        "permissions"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « two's complement » (complément à deux). Méthode courante pour représenter les entiers négatifs en binaire : on inverse les bits du nombre positif, puis on ajoute 1.",
+      "englishTerm": "two's complement",
+      "audioText": "two's complement",
+      "hint": "Méthode courante pour représenter les entiers négatifs en binaire : on inverse les bits du nombre positif, puis on ajoute 1."
+    },
+    {
+      "id": "info-013-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "complément à deux",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "two's complement"
+      ],
+      "explanation_fr": "« complément à deux » se dit « two's complement ». Méthode courante pour représenter les entiers négatifs en binaire : on inverse les bits du nombre positif, puis on ajoute 1.",
+      "englishTerm": "two's complement",
+      "audioText": "two's complement",
+      "hint": "Méthode courante pour représenter les entiers négatifs en binaire : on inverse les bits du nombre positif, puis on ajoute 1."
+    },
+    {
+      "id": "info-014-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « integer » ?",
+      "choices": [
+        "nombre entier",
+        "fichier",
+        "chemin d'accès",
+        "partition"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« integer » = nombre entier. Type de donnée représentant un nombre sans partie fractionnaire.",
+      "englishTerm": "integer",
+      "audioText": "integer"
+    },
+    {
+      "id": "info-014-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « nombre entier » en anglais ?",
+      "choices": [
+        "integer",
+        "installation",
+        "Linux",
+        "algorithm"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « integer » (nombre entier). Type de donnée représentant un nombre sans partie fractionnaire.",
+      "englishTerm": "integer",
+      "audioText": "integer",
+      "hint": "Type de donnée représentant un nombre sans partie fractionnaire."
+    },
+    {
+      "id": "info-014-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "integer",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "nombre entier"
+      ],
+      "explanation_fr": "« nombre entier » = « integer ». Type de donnée représentant un nombre sans partie fractionnaire.",
+      "englishTerm": "integer",
+      "audioText": "integer",
+      "hint": "Type de donnée représentant un nombre sans partie fractionnaire."
+    },
+    {
+      "id": "info-001-pairs-module-1",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « computer science » signifie « donnée ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « computer science » signifie « informatique », alors que « donnée » se dit « data ».",
+      "englishTerm": "computer science",
+      "audioText": "computer science"
+    },
+    {
+      "id": "info-005-pairs-module-1",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « nibble » signifie « quartet ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « nibble » se traduit bien par « quartet ». (nibble = quartet · binary system = système binaire · decimal system = système décimal · hexadecimal system = système hexadécimal)",
+      "englishTerm": "nibble",
+      "audioText": "nibble"
+    },
+    {
+      "id": "info-009-pairs-module-1",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « octal system » signifie « base de numération ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « octal system » signifie « système octal », alors que « base de numération » se dit « radix ».",
+      "englishTerm": "octal system",
+      "audioText": "octal system"
+    },
+    {
+      "id": "info-015-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « floating-point number » ?",
+      "choices": [
+        "nombre à virgule flottante",
+        "kilooctet",
+        "gigaoctet",
+        "bit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« floating-point number » = nombre à virgule flottante. Représentation approchée d'un nombre réel à l'aide d'un signe, de chiffres significatifs et d'un exposant.",
+      "englishTerm": "floating-point number",
+      "audioText": "floating-point number"
+    },
+    {
+      "id": "info-015-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « nombre à virgule flottante » en anglais ?",
+      "choices": [
+        "floating-point number",
+        "most significant bit",
+        "integer",
+        "character"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « floating-point number » (nombre à virgule flottante). Représentation approchée d'un nombre réel à l'aide d'un signe, de chiffres significatifs et d'un exposant.",
+      "englishTerm": "floating-point number",
+      "audioText": "floating-point number",
+      "hint": "Représentation approchée d'un nombre réel à l'aide d'un signe, de chiffres significatifs et d'un exposant."
+    },
+    {
+      "id": "info-015-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « nombre à virgule flottante » se dit : floating-point ___.",
+      "accepted_answers": [
+        "number",
+        "floating-point number"
+      ],
+      "explanation_fr": "« nombre à virgule flottante » se dit « floating-point number ». Représentation approchée d'un nombre réel à l'aide d'un signe, de chiffres significatifs et d'un exposant.",
+      "englishTerm": "floating-point number",
+      "audioText": "floating-point number",
+      "hint": "Représentation approchée d'un nombre réel à l'aide d'un signe, de chiffres significatifs et d'un exposant."
+    },
+    {
+      "id": "info-016-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « boolean » ?",
+      "choices": [
+        "booléen",
+        "octet",
+        "système décimal",
+        "base de numération"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« boolean » = booléen. Type de donnée qui ne peut prendre que deux valeurs : vrai ou faux.",
+      "englishTerm": "boolean",
+      "audioText": "boolean"
+    },
+    {
+      "id": "info-016-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « booléen » en anglais ?",
+      "choices": [
+        "boolean",
+        "string",
+        "Unicode",
+        "kibibyte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « boolean » (booléen). Type de donnée qui ne peut prendre que deux valeurs : vrai ou faux.",
+      "englishTerm": "boolean",
+      "audioText": "boolean",
+      "hint": "Type de donnée qui ne peut prendre que deux valeurs : vrai ou faux."
+    },
+    {
+      "id": "info-016-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "booléen",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "boolean"
+      ],
+      "explanation_fr": "« booléen » = « boolean ». Type de donnée qui ne peut prendre que deux valeurs : vrai ou faux.",
+      "englishTerm": "boolean",
+      "audioText": "boolean",
+      "hint": "Type de donnée qui ne peut prendre que deux valeurs : vrai ou faux."
+    },
+    {
+      "id": "info-017-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « character » ?",
+      "choices": [
+        "caractère",
+        "bit de poids fort",
+        "nombre entier",
+        "ASCII"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« character » = caractère. Élément d'un texte, comme une lettre, un chiffre, un signe de ponctuation ou une espace.",
+      "englishTerm": "character",
+      "audioText": "character"
+    },
+    {
+      "id": "info-017-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « caractère » en anglais ?",
+      "choices": [
+        "character",
+        "megabyte",
+        "logic gate",
+        "NOT operator"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « character » (caractère). Élément d'un texte, comme une lettre, un chiffre, un signe de ponctuation ou une espace.",
+      "englishTerm": "character",
+      "audioText": "character",
+      "hint": "Élément d'un texte, comme une lettre, un chiffre, un signe de ponctuation ou une espace."
+    },
+    {
+      "id": "info-017-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "caractère",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "character"
+      ],
+      "explanation_fr": "« caractère » = « character ». Élément d'un texte, comme une lettre, un chiffre, un signe de ponctuation ou une espace.",
+      "englishTerm": "character",
+      "audioText": "character",
+      "hint": "Élément d'un texte, comme une lettre, un chiffre, un signe de ponctuation ou une espace."
+    },
+    {
+      "id": "info-018-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « string » ?",
+      "choices": [
+        "chaîne de caractères",
+        "Unicode",
+        "kibioctet",
+        "algèbre de Boole"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« string » = chaîne de caractères. Suite ordonnée de caractères.",
+      "englishTerm": "string",
+      "audioText": "string"
+    },
+    {
+      "id": "info-018-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « chaîne de caractères » en anglais ?",
+      "choices": [
+        "string",
+        "exclusive OR (XOR)",
+        "data compression",
+        "central processing unit (CPU)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « string » (chaîne de caractères). Suite ordonnée de caractères.",
+      "englishTerm": "string",
+      "audioText": "string",
+      "hint": "Suite ordonnée de caractères."
+    },
+    {
+      "id": "info-018-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "string",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "chaîne de caractères"
+      ],
+      "explanation_fr": "« chaîne de caractères » = « string ». Suite ordonnée de caractères.",
+      "englishTerm": "string",
+      "audioText": "string",
+      "hint": "Suite ordonnée de caractères."
+    },
+    {
+      "id": "info-019-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « character encoding » ?",
+      "choices": [
+        "encodage de caractères",
+        "mégaoctet",
+        "porte logique",
+        "opérateur NON"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« character encoding » = encodage de caractères. Règle qui associe des caractères à des suites de bits ou d'octets.",
+      "englishTerm": "character encoding",
+      "audioText": "character encoding"
+    },
+    {
+      "id": "info-019-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « encodage de caractères » en anglais ?",
+      "choices": [
+        "character encoding",
+        "core",
+        "register",
+        "read-only memory (ROM)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « character encoding » (encodage de caractères). Règle qui associe des caractères à des suites de bits ou d'octets.",
+      "englishTerm": "character encoding",
+      "audioText": "character encoding",
+      "hint": "Règle qui associe des caractères à des suites de bits ou d'octets."
+    },
+    {
+      "id": "info-019-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "encodage de caractères",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "character encoding"
+      ],
+      "explanation_fr": "« encodage de caractères » se dit « character encoding ». Règle qui associe des caractères à des suites de bits ou d'octets.",
+      "englishTerm": "character encoding",
+      "audioText": "character encoding",
+      "hint": "Règle qui associe des caractères à des suites de bits ou d'octets."
+    },
+    {
+      "id": "info-020-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « ASCII » ?",
+      "choices": [
+        "ASCII",
+        "OU exclusif",
+        "compression de données",
+        "processeur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« ASCII » = ASCII. Norme d'encodage sur 7 bits qui définit 128 caractères.",
+      "englishTerm": "ASCII",
+      "audioText": "ASCII"
+    },
+    {
+      "id": "info-020-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « ASCII » en anglais ?",
+      "choices": [
+        "ASCII",
+        "volatile memory",
+        "solid-state drive (SSD)",
+        "graphics card"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « ASCII » (ASCII). Norme d'encodage sur 7 bits qui définit 128 caractères.",
+      "englishTerm": "ASCII",
+      "audioText": "ASCII",
+      "hint": "Norme d'encodage sur 7 bits qui définit 128 caractères."
+    },
+    {
+      "id": "info-020-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "ASCII",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "ASCII"
+      ],
+      "explanation_fr": "« ASCII » = « ASCII ». Norme d'encodage sur 7 bits qui définit 128 caractères.",
+      "englishTerm": "ASCII",
+      "audioText": "ASCII",
+      "hint": "Norme d'encodage sur 7 bits qui définit 128 caractères."
+    },
+    {
+      "id": "info-021-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Unicode » ?",
+      "choices": [
+        "Unicode",
+        "cœur",
+        "registre",
+        "mémoire morte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Unicode » = Unicode. Norme qui attribue un numéro unique aux caractères de nombreux systèmes d'écriture.",
+      "englishTerm": "Unicode",
+      "audioText": "Unicode"
+    },
+    {
+      "id": "info-021-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « Unicode » en anglais ?",
+      "choices": [
+        "Unicode",
+        "graphics processing unit (GPU)",
+        "peripheral",
+        "keyboard"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Unicode » (Unicode). Norme qui attribue un numéro unique aux caractères de nombreux systèmes d'écriture.",
+      "englishTerm": "Unicode",
+      "audioText": "Unicode",
+      "hint": "Norme qui attribue un numéro unique aux caractères de nombreux systèmes d'écriture."
+    },
+    {
+      "id": "info-021-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Unicode",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Unicode"
+      ],
+      "explanation_fr": "« Unicode » = « Unicode ». Norme qui attribue un numéro unique aux caractères de nombreux systèmes d'écriture.",
+      "englishTerm": "Unicode",
+      "audioText": "Unicode",
+      "hint": "Norme qui attribue un numéro unique aux caractères de nombreux systèmes d'écriture."
+    },
+    {
+      "id": "info-022-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « UTF-8 » ?",
+      "choices": [
+        "UTF-8",
+        "mémoire volatile",
+        "disque SSD",
+        "carte graphique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« UTF-8 » = UTF-8. Encodage des caractères Unicode utilisant de 1 à 4 octets par point de code.",
+      "englishTerm": "UTF-8",
+      "audioText": "UTF-8"
+    },
+    {
+      "id": "info-022-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « UTF-8 » en anglais ?",
+      "choices": [
+        "UTF-8",
+        "mouse",
+        "scanner",
+        "clock rate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « UTF-8 » (UTF-8). Encodage des caractères Unicode utilisant de 1 à 4 octets par point de code.",
+      "englishTerm": "UTF-8",
+      "audioText": "UTF-8",
+      "hint": "Encodage des caractères Unicode utilisant de 1 à 4 octets par point de code."
+    },
+    {
+      "id": "info-022-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "UTF-8",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "UTF-8"
+      ],
+      "explanation_fr": "« UTF-8 » = « UTF-8 ». Encodage des caractères Unicode utilisant de 1 à 4 octets par point de code.",
+      "englishTerm": "UTF-8",
+      "audioText": "UTF-8",
+      "hint": "Encodage des caractères Unicode utilisant de 1 à 4 octets par point de code."
+    },
+    {
+      "id": "info-023-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « kilobyte » ?",
+      "choices": [
+        "kilooctet",
+        "processeur graphique",
+        "périphérique",
+        "clavier"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« kilobyte » = kilooctet. Unité valant 1 000 octets selon le Système international.",
+      "englishTerm": "kilobyte",
+      "audioText": "kilobyte"
+    },
+    {
+      "id": "info-023-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « kilooctet » en anglais ?",
+      "choices": [
+        "kilobyte",
+        "instruction set",
+        "embedded system",
+        "software"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « kilobyte » (kilooctet). Unité valant 1 000 octets selon le Système international.",
+      "englishTerm": "kilobyte",
+      "audioText": "kilobyte",
+      "hint": "Unité valant 1 000 octets selon le Système international."
+    },
+    {
+      "id": "info-023-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "kilooctet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "kilobyte"
+      ],
+      "explanation_fr": "« kilooctet » = « kilobyte ». Unité valant 1 000 octets selon le Système international.",
+      "englishTerm": "kilobyte",
+      "audioText": "kilobyte",
+      "hint": "Unité valant 1 000 octets selon le Système international."
+    },
+    {
+      "id": "info-024-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « kibibyte » ?",
+      "choices": [
+        "kibioctet",
+        "souris",
+        "numériseur",
+        "fréquence d'horloge"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« kibibyte » = kibioctet. Unité valant 1 024 octets.",
+      "englishTerm": "kibibyte",
+      "audioText": "kibibyte"
+    },
+    {
+      "id": "info-024-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « kibioctet » en anglais ?",
+      "choices": [
+        "kibibyte",
+        "application",
+        "multitasking",
+        "system call"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « kibibyte » (kibioctet). Unité valant 1 024 octets.",
+      "englishTerm": "kibibyte",
+      "audioText": "kibibyte",
+      "hint": "Unité valant 1 024 octets."
+    },
+    {
+      "id": "info-024-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "kibioctet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "kibibyte"
+      ],
+      "explanation_fr": "« kibioctet » = « kibibyte ». Unité valant 1 024 octets.",
+      "englishTerm": "kibibyte",
+      "audioText": "kibibyte",
+      "hint": "Unité valant 1 024 octets."
+    },
+    {
+      "id": "info-025-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « megabyte » ?",
+      "choices": [
+        "mégaoctet",
+        "jeu d'instructions",
+        "système embarqué",
+        "logiciel"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« megabyte » = mégaoctet. Unité valant un million d'octets selon le Système international.",
+      "englishTerm": "megabyte",
+      "audioText": "megabyte"
+    },
+    {
+      "id": "info-025-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « mégaoctet » en anglais ?",
+      "choices": [
+        "megabyte",
+        "device driver",
+        "paging",
+        "directory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « megabyte » (mégaoctet). Unité valant un million d'octets selon le Système international.",
+      "englishTerm": "megabyte",
+      "audioText": "megabyte",
+      "hint": "Unité valant un million d'octets selon le Système international."
+    },
+    {
+      "id": "info-025-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "megabyte",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "mégaoctet"
+      ],
+      "explanation_fr": "« mégaoctet » = « megabyte ». Unité valant un million d'octets selon le Système international.",
+      "englishTerm": "megabyte",
+      "audioText": "megabyte",
+      "hint": "Unité valant un million d'octets selon le Système international."
+    },
+    {
+      "id": "info-026-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « gigabyte » ?",
+      "choices": [
+        "gigaoctet",
+        "application",
+        "multitâche",
+        "appel système"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« gigabyte » = gigaoctet. Unité valant un milliard d'octets selon le Système international.",
+      "englishTerm": "gigabyte",
+      "audioText": "gigabyte"
+    },
+    {
+      "id": "info-026-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « gigaoctet » en anglais ?",
+      "choices": [
+        "gigabyte",
+        "directory tree",
+        "file system",
+        "graphical user interface (GUI)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « gigabyte » (gigaoctet). Unité valant un milliard d'octets selon le Système international.",
+      "englishTerm": "gigabyte",
+      "audioText": "gigabyte",
+      "hint": "Unité valant un milliard d'octets selon le Système international."
+    },
+    {
+      "id": "info-026-typed",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "gigaoctet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "gigabyte"
+      ],
+      "explanation_fr": "« gigaoctet » = « gigabyte ». Unité valant un milliard d'octets selon le Système international.",
+      "englishTerm": "gigabyte",
+      "audioText": "gigabyte",
+      "hint": "Unité valant un milliard d'octets selon le Système international."
+    },
+    {
+      "id": "info-015-pairs-module-2",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « floating-point number » signifie « nombre à virgule flottante ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « floating-point number » se traduit bien par « nombre à virgule flottante ». (floating-point number = nombre à virgule flottante · boolean = booléen · character = caractère · string = chaîne de caractères)",
+      "englishTerm": "floating-point number",
+      "audioText": "floating-point number"
+    },
+    {
+      "id": "info-019-pairs-module-2",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « character encoding » signifie « ASCII ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « character encoding » signifie « encodage de caractères », alors que « ASCII » se dit « ASCII ».",
+      "englishTerm": "character encoding",
+      "audioText": "character encoding"
+    },
+    {
+      "id": "info-023-pairs-module-2",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « kilobyte » signifie « kilooctet ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « kilobyte » se traduit bien par « kilooctet ». (kilobyte = kilooctet · kibibyte = kibioctet · megabyte = mégaoctet · gigabyte = gigaoctet)",
+      "englishTerm": "kilobyte",
+      "audioText": "kilobyte"
+    },
+    {
+      "id": "info-027-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Boolean algebra » ?",
+      "choices": [
+        "algèbre de Boole",
+        "compression de données",
+        "bit",
+        "système binaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Boolean algebra » = algèbre de Boole. Branche des mathématiques qui opère sur les valeurs vrai et faux.",
+      "englishTerm": "Boolean algebra",
+      "audioText": "Boolean algebra"
+    },
+    {
+      "id": "info-027-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « algèbre de Boole » en anglais ?",
+      "choices": [
+        "Boolean algebra",
+        "integer",
+        "character",
+        "ASCII"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Boolean algebra » (algèbre de Boole). Branche des mathématiques qui opère sur les valeurs vrai et faux.",
+      "englishTerm": "Boolean algebra",
+      "audioText": "Boolean algebra",
+      "hint": "Branche des mathématiques qui opère sur les valeurs vrai et faux."
+    },
+    {
+      "id": "info-027-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « algèbre de Boole » se dit : Boolean ___.",
+      "accepted_answers": [
+        "algebra",
+        "Boolean algebra"
+      ],
+      "explanation_fr": "« algèbre de Boole » se dit « Boolean algebra ». Branche des mathématiques qui opère sur les valeurs vrai et faux.",
+      "englishTerm": "Boolean algebra",
+      "audioText": "Boolean algebra",
+      "hint": "Branche des mathématiques qui opère sur les valeurs vrai et faux."
+    },
+    {
+      "id": "info-028-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « logic gate » ?",
+      "choices": [
+        "porte logique",
+        "système décimal",
+        "base de numération",
+        "complément à deux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« logic gate » = porte logique. Circuit électronique élémentaire qui réalise une opération logique sur une ou plusieurs entrées.",
+      "englishTerm": "logic gate",
+      "audioText": "logic gate"
+    },
+    {
+      "id": "info-028-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « porte logique » en anglais ?",
+      "choices": [
+        "logic gate",
+        "Unicode",
+        "kibibyte",
+        "Boolean algebra"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « logic gate » (porte logique). Circuit électronique élémentaire qui réalise une opération logique sur une ou plusieurs entrées.",
+      "englishTerm": "logic gate",
+      "audioText": "logic gate",
+      "hint": "Circuit électronique élémentaire qui réalise une opération logique sur une ou plusieurs entrées."
+    },
+    {
+      "id": "info-028-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "porte logique",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "logic gate"
+      ],
+      "explanation_fr": "« porte logique » se dit « logic gate ». Circuit électronique élémentaire qui réalise une opération logique sur une ou plusieurs entrées.",
+      "englishTerm": "logic gate",
+      "audioText": "logic gate",
+      "hint": "Circuit électronique élémentaire qui réalise une opération logique sur une ou plusieurs entrées."
+    },
+    {
+      "id": "info-029-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « AND operator » ?",
+      "choices": [
+        "opérateur ET",
+        "nombre entier",
+        "caractère",
+        "ASCII"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« AND operator » = opérateur ET. Opérateur logique dont le résultat est vrai seulement si les deux opérandes sont vrais.",
+      "englishTerm": "AND operator",
+      "audioText": "AND operator"
+    },
+    {
+      "id": "info-029-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « opérateur ET » en anglais ?",
+      "choices": [
+        "AND operator",
+        "logic gate",
+        "NOT operator",
+        "bit shift"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « AND operator » (opérateur ET). Opérateur logique dont le résultat est vrai seulement si les deux opérandes sont vrais.",
+      "englishTerm": "AND operator",
+      "audioText": "AND operator",
+      "hint": "Opérateur logique dont le résultat est vrai seulement si les deux opérandes sont vrais."
+    },
+    {
+      "id": "info-029-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « opérateur ET » se dit : AND ___.",
+      "accepted_answers": [
+        "operator",
+        "AND operator"
+      ],
+      "explanation_fr": "« opérateur ET » se dit « AND operator ». Opérateur logique dont le résultat est vrai seulement si les deux opérandes sont vrais.",
+      "englishTerm": "AND operator",
+      "audioText": "AND operator",
+      "hint": "Opérateur logique dont le résultat est vrai seulement si les deux opérandes sont vrais."
+    },
+    {
+      "id": "info-030-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « OR operator » ?",
+      "choices": [
+        "opérateur OU",
+        "Unicode",
+        "kibioctet",
+        "algèbre de Boole"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« OR operator » = opérateur OU. Opérateur logique dont le résultat est vrai si au moins un des opérandes est vrai.",
+      "englishTerm": "OR operator",
+      "audioText": "OR operator"
+    },
+    {
+      "id": "info-030-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « opérateur OU » en anglais ?",
+      "choices": [
+        "OR operator",
+        "data compression",
+        "central processing unit (CPU)",
+        "control unit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « OR operator » (opérateur OU). Opérateur logique dont le résultat est vrai si au moins un des opérandes est vrai.",
+      "englishTerm": "OR operator",
+      "audioText": "OR operator",
+      "hint": "Opérateur logique dont le résultat est vrai si au moins un des opérandes est vrai."
+    },
+    {
+      "id": "info-030-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "opérateur OU",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "OR operator"
+      ],
+      "explanation_fr": "« opérateur OU » se dit « OR operator ». Opérateur logique dont le résultat est vrai si au moins un des opérandes est vrai.",
+      "englishTerm": "OR operator",
+      "audioText": "OR operator",
+      "hint": "Opérateur logique dont le résultat est vrai si au moins un des opérandes est vrai."
+    },
+    {
+      "id": "info-031-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « NOT operator » ?",
+      "choices": [
+        "opérateur NON",
+        "porte logique",
+        "décalage de bits",
+        "matériel"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« NOT operator » = opérateur NON. Opérateur logique qui inverse une valeur de vérité.",
+      "englishTerm": "NOT operator",
+      "audioText": "NOT operator"
+    },
+    {
+      "id": "info-031-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « opérateur NON » en anglais ?",
+      "choices": [
+        "NOT operator",
+        "register",
+        "read-only memory (ROM)",
+        "hard disk drive (HDD)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « NOT operator » (opérateur NON). Opérateur logique qui inverse une valeur de vérité.",
+      "englishTerm": "NOT operator",
+      "audioText": "NOT operator",
+      "hint": "Opérateur logique qui inverse une valeur de vérité."
+    },
+    {
+      "id": "info-031-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « opérateur NON » se dit : NOT ___.",
+      "accepted_answers": [
+        "operator",
+        "NOT operator"
+      ],
+      "explanation_fr": "« opérateur NON » se dit « NOT operator ». Opérateur logique qui inverse une valeur de vérité.",
+      "englishTerm": "NOT operator",
+      "audioText": "NOT operator",
+      "hint": "Opérateur logique qui inverse une valeur de vérité."
+    },
+    {
+      "id": "info-032-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « exclusive OR (XOR) » ?",
+      "choices": [
+        "OU exclusif",
+        "compression de données",
+        "processeur",
+        "unité de contrôle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« exclusive OR (XOR) » = OU exclusif. Opération entre deux bits dont le résultat vaut 1 seulement si les bits sont différents.",
+      "englishTerm": "exclusive OR (XOR)",
+      "audioText": "exclusive OR (XOR)"
+    },
+    {
+      "id": "info-032-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « OU exclusif » en anglais ?",
+      "choices": [
+        "exclusive OR (XOR)",
+        "solid-state drive (SSD)",
+        "graphics card",
+        "heat sink"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « exclusive OR (XOR) » (OU exclusif). Opération entre deux bits dont le résultat vaut 1 seulement si les bits sont différents.",
+      "englishTerm": "exclusive OR (XOR)",
+      "audioText": "exclusive OR (XOR)",
+      "hint": "Opération entre deux bits dont le résultat vaut 1 seulement si les bits sont différents."
+    },
+    {
+      "id": "info-033-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « truth table » ?",
+      "choices": [
+        "table de vérité",
+        "registre",
+        "mémoire morte",
+        "disque dur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« truth table » = table de vérité. Tableau donnant le résultat d'une expression logique pour toutes les combinaisons de ses entrées.",
+      "englishTerm": "truth table",
+      "audioText": "truth table"
+    },
+    {
+      "id": "info-033-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « table de vérité » en anglais ?",
+      "choices": [
+        "truth table",
+        "peripheral",
+        "keyboard",
+        "printer"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « truth table » (table de vérité). Tableau donnant le résultat d'une expression logique pour toutes les combinaisons de ses entrées.",
+      "englishTerm": "truth table",
+      "audioText": "truth table",
+      "hint": "Tableau donnant le résultat d'une expression logique pour toutes les combinaisons de ses entrées."
+    },
+    {
+      "id": "info-033-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "table de vérité",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "truth table"
+      ],
+      "explanation_fr": "« table de vérité » se dit « truth table ». Tableau donnant le résultat d'une expression logique pour toutes les combinaisons de ses entrées.",
+      "englishTerm": "truth table",
+      "audioText": "truth table",
+      "hint": "Tableau donnant le résultat d'une expression logique pour toutes les combinaisons de ses entrées."
+    },
+    {
+      "id": "info-034-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « bit shift » ?",
+      "choices": [
+        "décalage de bits",
+        "disque SSD",
+        "carte graphique",
+        "dissipateur thermique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bit shift » = décalage de bits. Opération qui déplace les bits d'un nombre vers la gauche ou vers la droite.",
+      "englishTerm": "bit shift",
+      "audioText": "bit shift"
+    },
+    {
+      "id": "info-034-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « décalage de bits » en anglais ?",
+      "choices": [
+        "bit shift",
+        "scanner",
+        "clock rate",
+        "firmware"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « bit shift » (décalage de bits). Opération qui déplace les bits d'un nombre vers la gauche ou vers la droite.",
+      "englishTerm": "bit shift",
+      "audioText": "bit shift",
+      "hint": "Opération qui déplace les bits d'un nombre vers la gauche ou vers la droite."
+    },
+    {
+      "id": "info-034-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « décalage de bits » se dit : bit ___.",
+      "accepted_answers": [
+        "shift",
+        "bit shift"
+      ],
+      "explanation_fr": "« décalage de bits » se dit « bit shift ». Opération qui déplace les bits d'un nombre vers la gauche ou vers la droite.",
+      "englishTerm": "bit shift",
+      "audioText": "bit shift",
+      "hint": "Opération qui déplace les bits d'un nombre vers la gauche ou vers la droite."
+    },
+    {
+      "id": "info-035-en2fr",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data compression » ?",
+      "choices": [
+        "compression de données",
+        "périphérique",
+        "clavier",
+        "imprimante"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data compression » = compression de données. Technique qui réduit la taille nécessaire pour représenter des données, avec ou sans perte d'information.",
+      "englishTerm": "data compression",
+      "audioText": "data compression"
+    },
+    {
+      "id": "info-035-fr2en",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « compression de données » en anglais ?",
+      "choices": [
+        "data compression",
+        "embedded system",
+        "software",
+        "thread"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data compression » (compression de données). Technique qui réduit la taille nécessaire pour représenter des données, avec ou sans perte d'information.",
+      "englishTerm": "data compression",
+      "audioText": "data compression",
+      "hint": "Technique qui réduit la taille nécessaire pour représenter des données, avec ou sans perte d'information."
+    },
+    {
+      "id": "info-035-order",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "compression de données",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "data compression"
+      ],
+      "explanation_fr": "« compression de données » se dit « data compression ». Technique qui réduit la taille nécessaire pour représenter des données, avec ou sans perte d'information.",
+      "englishTerm": "data compression",
+      "audioText": "data compression",
+      "hint": "Technique qui réduit la taille nécessaire pour représenter des données, avec ou sans perte d'information."
+    },
+    {
+      "id": "info-027-pairs-module-3",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « Boolean algebra » signifie « porte logique ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « Boolean algebra » signifie « algèbre de Boole », alors que « porte logique » se dit « logic gate ».",
+      "englishTerm": "Boolean algebra",
+      "audioText": "Boolean algebra"
+    },
+    {
+      "id": "info-031-pairs-module-3",
+      "track": "informatique",
+      "axis": "logique",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "logique",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « NOT operator » signifie « opérateur NON ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « NOT operator » se traduit bien par « opérateur NON ». (NOT operator = opérateur NON · exclusive OR (XOR) = OU exclusif · truth table = table de vérité · bit shift = décalage de bits)",
+      "englishTerm": "NOT operator",
+      "audioText": "NOT operator"
+    }
+  ]
+}

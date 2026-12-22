@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mauvaise réponse — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface max-w-md mx-auto relative">
+
+    <!-- Top Bar: Close Icon, Lesson Progress Bar, Lime XP Chip -->
+    <header class="flex items-center gap-gutter-md px-page-margin pt-gutter-lg pb-gutter-sm">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Fermer la leçon" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </a>
+
+      <!-- Lesson Progress Bar -->
+      <div class="flex-1 h-3 rounded-full bg-card border border-border-interactive/40 overflow-hidden" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Progression de la leçon : question 1 sur 5">
+        <div class="h-full w-1/5 rounded-full bg-accent-lime"></div>
+      </div>
+
+      <!-- Lime XP Chip (0 XP) -->
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points gagnés : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums shrink-0">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span data-design-text-token="label-md">0 XP</span>
+      </button>
+    </header>
+
+    <!-- Main: Category Label, Question, Report Button, 4 Answer Cards -->
+    <main class="flex-1 px-page-margin pt-gutter-sm pb-72 flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <p class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+          Culture informatique · Débutant
+        </p>
+        <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+          Quelle est la plus petite unité d&#39;information en informatique ?
+        </h1>
+
+        <button type="button" class="self-start inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-xs font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+            <line x1="4" y1="22" x2="4" y2="15"></line>
+          </svg>
+          <span data-design-text-token="body-md">Signaler une erreur</span>
+        </button>
+      </div>
+
+      <!-- 4 Answer Cards: "Le bit" Bonne réponse (green) + "L'octet" Pas tout à fait (red) -->
+      <div class="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Réponses">
+
+        <!-- Answer 1: Le bit (Right answer: green border + check icon + "Bonne réponse") -->
+        <div role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full min-h-[60px] rounded-lg bg-success-surface text-on-success-surface border-2 border-success p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-on-success-surface" data-design-text-token="title-md">Le bit</span>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="font-label text-label-lg text-success" data-design-text-token="label-lg">Bonne réponse</span>
+            <span class="w-7 h-7 rounded-full bg-success text-on-success flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Answer 2: L'octet (Chosen wrong answer: red border + cross icon + "Pas tout à fait") -->
+        <div role="radio" aria-checked="true" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full min-h-[60px] rounded-lg bg-error-surface text-on-error-surface border-2 border-error p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-on-error-surface" data-design-text-token="title-md">L&#39;octet</span>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="font-label text-label-lg text-error" data-design-text-token="label-lg">Pas tout à fait</span>
+            <span class="w-7 h-7 rounded-full bg-error text-on-error flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Answer 3: Le pixel -->
+        <div role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full min-h-[60px] rounded-lg bg-card/60 text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-dim-text" data-design-text-token="title-md">Le pixel</span>
+          <span class="w-6 h-6 rounded-full border-2 border-border-interactive/40 shrink-0" aria-hidden="true"></span>
+        </div>
+
+        <!-- Answer 4: Le mégaoctet -->
+        <div role="radio" aria-checked="false" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full min-h-[60px] rounded-lg bg-card/60 text-dim-text border border-border-interactive/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-dim-text" data-design-text-token="title-md">Le mégaoctet</span>
+          <span class="w-6 h-6 rounded-full border-2 border-border-interactive/40 shrink-0" aria-hidden="true"></span>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Bottom Sheet: Dark Red Tint Surface, Red Border (#F87171) -->
+    <section aria-live="polite" aria-label="Résultat : Pas tout à fait" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto rounded-t-xl bg-error-surface text-on-error-surface border-t-2 border-error px-page-margin pt-gutter-lg pb-gutter-xl flex flex-col gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-error text-on-error flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </span>
+        <h2 class="font-headline text-headline-md text-error" data-design-text-token="headline-md">Pas tout à fait</h2>
+      </div>
+
+      <p class="font-body text-body-lg text-on-error-surface text-pretty" data-design-text-token="body-lg">
+        L&#39;octet regroupe 8 bits. Le bit est la plus petite unité.
+      </p>
+
+      <p class="font-body text-body-md text-dim-text text-pretty pb-gutter-xs" data-design-text-token="body-md">
+        Cette question reviendra plus tard pour t&#39;aider à la retenir
+      </p>
+
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Continuer</span>
+      </button>
+    </section>
+
+  </div>
+
+
+</body></html>

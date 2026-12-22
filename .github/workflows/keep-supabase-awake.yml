@@ -1,0 +1,35 @@
+name: Keep Supabase Awake
+
+# Évite la mise en pause automatique du projet Supabase gratuit
+# (Supabase met en pause un projet gratuit après 7 jours sans requête).
+# Secrets requis dans GitHub -> Settings -> Secrets and variables -> Actions :
+#   - SUPABASE_URL      (ex. https://xxxxx.supabase.co)
+#   - SUPABASE_ANON_KEY (clé publique anon — JAMAIS service_role)
+
+on:
+  schedule:
+    - cron: '0 8 */3 * *'
+  workflow_dispatch:
+
+jobs:
+  ping-supabase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping app_settings via public anon key
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "Secrets SUPABASE_URL ou SUPABASE_ANON_KEY manquants."
+            exit 1
+          fi
+          STATUS=$(curl -sS -o /dev/null -w "%{http_code}" \
+            "${SUPABASE_URL%/}/rest/v1/app_settings?select=key&limit=1" \
+            -H "apikey: ${SUPABASE_ANON_KEY}" \
+            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
+          echo "HTTP status: $STATUS"
+          if [ "$STATUS" -lt 200 ] || [ "$STATUS" -ge 300 ]; then
+            echo "Le ping Supabase a échoué (HTTP $STATUS)."
+            exit 1
+          fi

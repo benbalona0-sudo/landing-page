@@ -1,0 +1,1829 @@
+{
+  "track": "anglais-general",
+  "axis": "communication",
+  "version": 3,
+  "questions": [
+    {
+      "id": "en-communication-quiz-1",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « available » ?",
+      "choices": [
+        "Ponctuel",
+        "Disponible",
+        "Occupé",
+        "Précieux"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « Disponible »."
+    },
+    {
+      "id": "en-communication-quiz-2",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Thank you for your ___.",
+      "accepted_answers": [
+        "advice"
+      ],
+      "explanation_fr": "Bonne réponse : « advice »."
+    },
+    {
+      "id": "en-086-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « task » signifie « obtention du diplôme ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « task » signifie « tâche », et non « obtention du diplôme ».",
+      "englishTerm": "task",
+      "phonetic": "/tæsk/",
+      "audioText": "task",
+      "exampleEn": "This task is easy.",
+      "exampleFr": "Cette tâche est facile."
+    },
+    {
+      "id": "en-086-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tâche » en anglais ?",
+      "choices": [
+        "task",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« tâche » = « task » (/tæsk/). Ex. : « This task is easy. »",
+      "englishTerm": "task",
+      "phonetic": "/tæsk/",
+      "audioText": "task",
+      "hint": "Travail précis à accomplir.",
+      "exampleEn": "This task is easy.",
+      "exampleFr": "Cette tâche est facile."
+    },
+    {
+      "id": "en-086-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "This ___ is easy.",
+      "accepted_answers": [
+        "task"
+      ],
+      "explanation_fr": "« This task is easy. » — Cette tâche est facile.",
+      "englishTerm": "task",
+      "audioText": "This task is easy.",
+      "exampleEn": "This task is easy.",
+      "exampleFr": "Cette tâche est facile.",
+      "hint": "Traduction : « Cette tâche est facile. »"
+    },
+    {
+      "id": "en-086-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tâche",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "task"
+      ],
+      "explanation_fr": "« tâche » = « task » (/tæsk/). Ex. : « This task is easy. »",
+      "englishTerm": "task",
+      "phonetic": "/tæsk/",
+      "audioText": "task",
+      "hint": "Exemple : Cette tâche est facile.",
+      "exampleEn": "This task is easy.",
+      "exampleFr": "Cette tâche est facile."
+    },
+    {
+      "id": "en-087-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « team » ?",
+      "choices": [
+        "équipe",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« team » (/tiːm/) = équipe. Ex. : « I work in a small team. » (Je travaille dans une petite équipe.)",
+      "englishTerm": "team",
+      "phonetic": "/tiːm/",
+      "audioText": "team",
+      "exampleEn": "I work in a small team.",
+      "exampleFr": "Je travaille dans une petite équipe."
+    },
+    {
+      "id": "en-087-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « équipe » en anglais ?",
+      "choices": [
+        "team",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« équipe » = « team » (/tiːm/). Ex. : « I work in a small team. »",
+      "englishTerm": "team",
+      "phonetic": "/tiːm/",
+      "audioText": "team",
+      "hint": "Groupe de personnes qui travaillent ensemble.",
+      "exampleEn": "I work in a small team.",
+      "exampleFr": "Je travaille dans une petite équipe."
+    },
+    {
+      "id": "en-087-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Je travaille dans une petite équipe.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I work in a small team.",
+        "I work in a small team"
+      ],
+      "explanation_fr": "« I work in a small team. » — Je travaille dans une petite équipe.",
+      "englishTerm": "team",
+      "audioText": "I work in a small team.",
+      "exampleEn": "I work in a small team.",
+      "exampleFr": "Je travaille dans une petite équipe."
+    },
+    {
+      "id": "en-087-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "team",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "équipe"
+      ],
+      "explanation_fr": "« équipe » = « team » (/tiːm/). Ex. : « I work in a small team. »",
+      "englishTerm": "team",
+      "phonetic": "/tiːm/",
+      "audioText": "team",
+      "hint": "Exemple : Je travaille dans une petite équipe.",
+      "exampleEn": "I work in a small team.",
+      "exampleFr": "Je travaille dans une petite équipe."
+    },
+    {
+      "id": "en-088-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « manager » ?",
+      "choices": [
+        "responsable",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« manager » (/ˈmænɪdʒər/) = responsable. Ex. : « Ask your manager. » (Demandez à votre responsable.)",
+      "englishTerm": "manager",
+      "phonetic": "/ˈmænɪdʒər/",
+      "audioText": "manager",
+      "exampleEn": "Ask your manager.",
+      "exampleFr": "Demandez à votre responsable."
+    },
+    {
+      "id": "en-088-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « responsable » en anglais ?",
+      "choices": [
+        "manager",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« responsable » = « manager » (/ˈmænɪdʒər/). Ex. : « Ask your manager. »",
+      "englishTerm": "manager",
+      "phonetic": "/ˈmænɪdʒər/",
+      "audioText": "manager",
+      "hint": "Personne qui dirige une équipe ou un service.",
+      "exampleEn": "Ask your manager.",
+      "exampleFr": "Demandez à votre responsable."
+    },
+    {
+      "id": "en-088-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Ask your ___.",
+      "accepted_answers": [
+        "manager"
+      ],
+      "explanation_fr": "« Ask your manager. » — Demandez à votre responsable.",
+      "englishTerm": "manager",
+      "audioText": "Ask your manager.",
+      "exampleEn": "Ask your manager.",
+      "exampleFr": "Demandez à votre responsable.",
+      "hint": "Traduction : « Demandez à votre responsable. »"
+    },
+    {
+      "id": "en-088-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "responsable",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "manager"
+      ],
+      "explanation_fr": "« responsable » = « manager » (/ˈmænɪdʒər/). Ex. : « Ask your manager. »",
+      "englishTerm": "manager",
+      "phonetic": "/ˈmænɪdʒər/",
+      "audioText": "manager",
+      "hint": "Exemple : Demandez à votre responsable.",
+      "exampleEn": "Ask your manager.",
+      "exampleFr": "Demandez à votre responsable."
+    },
+    {
+      "id": "en-089-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « colleague » ?",
+      "choices": [
+        "collègue",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« colleague » (/ˈkɑːliːɡ/) = collègue. Ex. : « My colleague helped me. » (Mon collègue m'a aidé.)",
+      "englishTerm": "colleague",
+      "phonetic": "/ˈkɑːliːɡ/",
+      "audioText": "colleague",
+      "exampleEn": "My colleague helped me.",
+      "exampleFr": "Mon collègue m'a aidé."
+    },
+    {
+      "id": "en-089-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « collègue » en anglais ?",
+      "choices": [
+        "colleague",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« collègue » = « colleague » (/ˈkɑːliːɡ/). Ex. : « My colleague helped me. »",
+      "englishTerm": "colleague",
+      "phonetic": "/ˈkɑːliːɡ/",
+      "audioText": "colleague",
+      "hint": "Personne avec qui l'on travaille.",
+      "exampleEn": "My colleague helped me.",
+      "exampleFr": "Mon collègue m'a aidé."
+    },
+    {
+      "id": "en-089-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "My colleague helped me.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Mon collègue m'a aidé.",
+        "Mon collègue m'a aidé"
+      ],
+      "explanation_fr": "« My colleague helped me. » — Mon collègue m'a aidé.",
+      "englishTerm": "colleague",
+      "audioText": "My colleague helped me.",
+      "exampleEn": "My colleague helped me.",
+      "exampleFr": "Mon collègue m'a aidé."
+    },
+    {
+      "id": "en-089-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "collègue",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "colleague"
+      ],
+      "explanation_fr": "« collègue » = « colleague » (/ˈkɑːliːɡ/). Ex. : « My colleague helped me. »",
+      "englishTerm": "colleague",
+      "phonetic": "/ˈkɑːliːɡ/",
+      "audioText": "colleague",
+      "hint": "Exemple : Mon collègue m'a aidé.",
+      "exampleEn": "My colleague helped me.",
+      "exampleFr": "Mon collègue m'a aidé."
+    },
+    {
+      "id": "en-090-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « report » ?",
+      "choices": [
+        "rapport",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« report » (/rɪˈpɔːrt/) = rapport. Ex. : « I am writing a report. » (Je rédige un rapport.)",
+      "englishTerm": "report",
+      "phonetic": "/rɪˈpɔːrt/",
+      "audioText": "report",
+      "exampleEn": "I am writing a report.",
+      "exampleFr": "Je rédige un rapport."
+    },
+    {
+      "id": "en-090-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « rapport » en anglais ?",
+      "choices": [
+        "report",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« rapport » = « report » (/rɪˈpɔːrt/). Ex. : « I am writing a report. »",
+      "englishTerm": "report",
+      "phonetic": "/rɪˈpɔːrt/",
+      "audioText": "report",
+      "hint": "Texte qui présente des informations ou des résultats.",
+      "exampleEn": "I am writing a report.",
+      "exampleFr": "Je rédige un rapport."
+    },
+    {
+      "id": "en-090-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I am writing a ___.",
+      "accepted_answers": [
+        "report"
+      ],
+      "explanation_fr": "« I am writing a report. » — Je rédige un rapport.",
+      "englishTerm": "report",
+      "audioText": "I am writing a report.",
+      "exampleEn": "I am writing a report.",
+      "exampleFr": "Je rédige un rapport.",
+      "hint": "Traduction : « Je rédige un rapport. »"
+    },
+    {
+      "id": "en-090-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "report",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "rapport"
+      ],
+      "explanation_fr": "« rapport » = « report » (/rɪˈpɔːrt/). Ex. : « I am writing a report. »",
+      "englishTerm": "report",
+      "phonetic": "/rɪˈpɔːrt/",
+      "audioText": "report",
+      "hint": "Exemple : Je rédige un rapport.",
+      "exampleEn": "I am writing a report.",
+      "exampleFr": "Je rédige un rapport."
+    },
+    {
+      "id": "en-086-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « task » signifie « tâche ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « task » se traduit bien par « tâche ». (task = tâche · team = équipe · manager = responsable · colleague = collègue)",
+      "englishTerm": "task",
+      "audioText": "task"
+    },
+    {
+      "id": "en-091-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « email » signifie « obtention du diplôme ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « email » signifie « courriel », et non « obtention du diplôme ».",
+      "englishTerm": "email",
+      "phonetic": "/ˈiːmeɪl/",
+      "audioText": "email",
+      "exampleEn": "I will send you an email.",
+      "exampleFr": "Je vous enverrai un courriel."
+    },
+    {
+      "id": "en-091-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « courriel » en anglais ?",
+      "choices": [
+        "email",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« courriel » = « email » (/ˈiːmeɪl/). Ex. : « I will send you an email. »",
+      "englishTerm": "email",
+      "phonetic": "/ˈiːmeɪl/",
+      "audioText": "email",
+      "hint": "Message envoyé par voie électronique.",
+      "exampleEn": "I will send you an email.",
+      "exampleFr": "Je vous enverrai un courriel."
+    },
+    {
+      "id": "en-091-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I will send you an ___.",
+      "accepted_answers": [
+        "email"
+      ],
+      "explanation_fr": "« I will send you an email. » — Je vous enverrai un courriel.",
+      "englishTerm": "email",
+      "audioText": "I will send you an email.",
+      "exampleEn": "I will send you an email.",
+      "exampleFr": "Je vous enverrai un courriel.",
+      "hint": "Traduction : « Je vous enverrai un courriel. »"
+    },
+    {
+      "id": "en-091-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "courriel",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "email"
+      ],
+      "explanation_fr": "« courriel » = « email » (/ˈiːmeɪl/). Ex. : « I will send you an email. »",
+      "englishTerm": "email",
+      "phonetic": "/ˈiːmeɪl/",
+      "audioText": "email",
+      "hint": "Exemple : Je vous enverrai un courriel.",
+      "exampleEn": "I will send you an email.",
+      "exampleFr": "Je vous enverrai un courriel."
+    },
+    {
+      "id": "en-092-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « attachment » ?",
+      "choices": [
+        "pièce jointe",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« attachment » (/əˈtætʃmənt/) = pièce jointe. Ex. : « Please open the attachment. » (Veuillez ouvrir la pièce jointe.)",
+      "englishTerm": "attachment",
+      "phonetic": "/əˈtætʃmənt/",
+      "audioText": "attachment",
+      "exampleEn": "Please open the attachment.",
+      "exampleFr": "Veuillez ouvrir la pièce jointe."
+    },
+    {
+      "id": "en-092-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « pièce jointe » en anglais ?",
+      "choices": [
+        "attachment",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« pièce jointe » = « attachment » (/əˈtætʃmənt/). Ex. : « Please open the attachment. »",
+      "englishTerm": "attachment",
+      "phonetic": "/əˈtætʃmənt/",
+      "audioText": "attachment",
+      "hint": "Fichier envoyé avec un message.",
+      "exampleEn": "Please open the attachment.",
+      "exampleFr": "Veuillez ouvrir la pièce jointe."
+    },
+    {
+      "id": "en-092-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Veuillez ouvrir la pièce jointe.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Please open the attachment.",
+        "Please open the attachment"
+      ],
+      "explanation_fr": "« Please open the attachment. » — Veuillez ouvrir la pièce jointe.",
+      "englishTerm": "attachment",
+      "audioText": "Please open the attachment.",
+      "exampleEn": "Please open the attachment.",
+      "exampleFr": "Veuillez ouvrir la pièce jointe."
+    },
+    {
+      "id": "en-092-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "pièce jointe",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "attachment"
+      ],
+      "explanation_fr": "« pièce jointe » = « attachment » (/əˈtætʃmənt/). Ex. : « Please open the attachment. »",
+      "englishTerm": "attachment",
+      "phonetic": "/əˈtætʃmənt/",
+      "audioText": "attachment",
+      "hint": "Exemple : Veuillez ouvrir la pièce jointe.",
+      "exampleEn": "Please open the attachment.",
+      "exampleFr": "Veuillez ouvrir la pièce jointe."
+    },
+    {
+      "id": "en-093-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « reply » ?",
+      "choices": [
+        "répondre",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« reply » (/rɪˈplaɪ/) = répondre. Ex. : « Please reply before Thursday. » (Veuillez répondre avant jeudi.)",
+      "englishTerm": "reply",
+      "phonetic": "/rɪˈplaɪ/",
+      "audioText": "reply",
+      "exampleEn": "Please reply before Thursday.",
+      "exampleFr": "Veuillez répondre avant jeudi."
+    },
+    {
+      "id": "en-093-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « répondre » en anglais ?",
+      "choices": [
+        "reply",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« répondre » = « reply » (/rɪˈplaɪ/). Ex. : « Please reply before Thursday. »",
+      "englishTerm": "reply",
+      "phonetic": "/rɪˈplaɪ/",
+      "audioText": "reply",
+      "hint": "Donner une réponse à un message ou à une question.",
+      "exampleEn": "Please reply before Thursday.",
+      "exampleFr": "Veuillez répondre avant jeudi."
+    },
+    {
+      "id": "en-093-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Please ___ before Thursday.",
+      "accepted_answers": [
+        "reply"
+      ],
+      "explanation_fr": "« Please reply before Thursday. » — Veuillez répondre avant jeudi.",
+      "englishTerm": "reply",
+      "audioText": "Please reply before Thursday.",
+      "exampleEn": "Please reply before Thursday.",
+      "exampleFr": "Veuillez répondre avant jeudi.",
+      "hint": "Traduction : « Veuillez répondre avant jeudi. »"
+    },
+    {
+      "id": "en-093-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "reply",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "répondre"
+      ],
+      "explanation_fr": "« répondre » = « reply » (/rɪˈplaɪ/). Ex. : « Please reply before Thursday. »",
+      "englishTerm": "reply",
+      "phonetic": "/rɪˈplaɪ/",
+      "audioText": "reply",
+      "hint": "Exemple : Veuillez répondre avant jeudi.",
+      "exampleEn": "Please reply before Thursday.",
+      "exampleFr": "Veuillez répondre avant jeudi."
+    },
+    {
+      "id": "en-094-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « request » ?",
+      "choices": [
+        "demande",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« request » (/rɪˈkwest/) = demande. Ex. : « We received your request. » (Nous avons reçu votre demande.)",
+      "englishTerm": "request",
+      "phonetic": "/rɪˈkwest/",
+      "audioText": "request",
+      "exampleEn": "We received your request.",
+      "exampleFr": "Nous avons reçu votre demande."
+    },
+    {
+      "id": "en-094-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « demande » en anglais ?",
+      "choices": [
+        "request",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« demande » = « request » (/rɪˈkwest/). Ex. : « We received your request. »",
+      "englishTerm": "request",
+      "phonetic": "/rɪˈkwest/",
+      "audioText": "request",
+      "hint": "Fait de demander quelque chose poliment ou officiellement.",
+      "exampleEn": "We received your request.",
+      "exampleFr": "Nous avons reçu votre demande."
+    },
+    {
+      "id": "en-094-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "We received your request.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Nous avons reçu votre demande.",
+        "Nous avons reçu votre demande"
+      ],
+      "explanation_fr": "« We received your request. » — Nous avons reçu votre demande.",
+      "englishTerm": "request",
+      "audioText": "We received your request.",
+      "exampleEn": "We received your request.",
+      "exampleFr": "Nous avons reçu votre demande."
+    },
+    {
+      "id": "en-094-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "demande",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "request"
+      ],
+      "explanation_fr": "« demande » = « request » (/rɪˈkwest/). Ex. : « We received your request. »",
+      "englishTerm": "request",
+      "phonetic": "/rɪˈkwest/",
+      "audioText": "request",
+      "hint": "Exemple : Nous avons reçu votre demande.",
+      "exampleEn": "We received your request.",
+      "exampleFr": "Nous avons reçu votre demande."
+    },
+    {
+      "id": "en-095-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « advice » ?",
+      "choices": [
+        "conseils",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« advice » (/ədˈvaɪs/) = conseils. Ex. : « Thank you for your advice. » (Merci pour vos conseils.)",
+      "englishTerm": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "audioText": "advice",
+      "exampleEn": "Thank you for your advice.",
+      "exampleFr": "Merci pour vos conseils."
+    },
+    {
+      "id": "en-095-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « conseils » en anglais ?",
+      "choices": [
+        "advice",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« conseils » = « advice » (/ədˈvaɪs/). Ex. : « Thank you for your advice. »",
+      "englishTerm": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "audioText": "advice",
+      "hint": "Opinion donnée pour aider à décider ; nom indénombrable en anglais.",
+      "exampleEn": "Thank you for your advice.",
+      "exampleFr": "Merci pour vos conseils."
+    },
+    {
+      "id": "en-095-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Thank you for your ___.",
+      "accepted_answers": [
+        "advice"
+      ],
+      "explanation_fr": "« Thank you for your advice. » — Merci pour vos conseils.",
+      "englishTerm": "advice",
+      "audioText": "Thank you for your advice.",
+      "exampleEn": "Thank you for your advice.",
+      "exampleFr": "Merci pour vos conseils.",
+      "hint": "Traduction : « Merci pour vos conseils. »"
+    },
+    {
+      "id": "en-095-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "conseils",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "advice"
+      ],
+      "explanation_fr": "« conseils » = « advice » (/ədˈvaɪs/). Ex. : « Thank you for your advice. »",
+      "englishTerm": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "audioText": "advice",
+      "hint": "Exemple : Merci pour vos conseils.",
+      "exampleEn": "Thank you for your advice.",
+      "exampleFr": "Merci pour vos conseils."
+    },
+    {
+      "id": "en-091-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « email » signifie « courriel ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « email » se traduit bien par « courriel ». (email = courriel · attachment = pièce jointe · reply = répondre · request = demande)",
+      "englishTerm": "email",
+      "audioText": "email"
+    },
+    {
+      "id": "en-096-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « agree » signifie « obtention du diplôme ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « agree » signifie « être d'accord », et non « obtention du diplôme ».",
+      "englishTerm": "agree",
+      "phonetic": "/əˈɡriː/",
+      "audioText": "agree",
+      "exampleEn": "I agree with you.",
+      "exampleFr": "Je suis d'accord avec vous."
+    },
+    {
+      "id": "en-096-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « être d'accord » en anglais ?",
+      "choices": [
+        "agree",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« être d'accord » = « agree » (/əˈɡriː/). Ex. : « I agree with you. »",
+      "englishTerm": "agree",
+      "phonetic": "/əˈɡriː/",
+      "audioText": "agree",
+      "hint": "Avoir le même avis.",
+      "exampleEn": "I agree with you.",
+      "exampleFr": "Je suis d'accord avec vous."
+    },
+    {
+      "id": "en-096-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I ___ with you.",
+      "accepted_answers": [
+        "agree"
+      ],
+      "explanation_fr": "« I agree with you. » — Je suis d'accord avec vous.",
+      "englishTerm": "agree",
+      "audioText": "I agree with you.",
+      "exampleEn": "I agree with you.",
+      "exampleFr": "Je suis d'accord avec vous.",
+      "hint": "Traduction : « Je suis d'accord avec vous. »"
+    },
+    {
+      "id": "en-096-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "agree",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "être d'accord"
+      ],
+      "explanation_fr": "« être d'accord » = « agree » (/əˈɡriː/). Ex. : « I agree with you. »",
+      "englishTerm": "agree",
+      "phonetic": "/əˈɡriː/",
+      "audioText": "agree",
+      "hint": "Exemple : Je suis d'accord avec vous.",
+      "exampleEn": "I agree with you.",
+      "exampleFr": "Je suis d'accord avec vous."
+    },
+    {
+      "id": "en-097-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « explain » ?",
+      "choices": [
+        "expliquer",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« explain » (/ɪkˈspleɪn/) = expliquer. Ex. : « Can you explain this again? » (Pouvez-vous réexpliquer ceci ?)",
+      "englishTerm": "explain",
+      "phonetic": "/ɪkˈspleɪn/",
+      "audioText": "explain",
+      "exampleEn": "Can you explain this again?",
+      "exampleFr": "Pouvez-vous réexpliquer ceci ?"
+    },
+    {
+      "id": "en-097-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « expliquer » en anglais ?",
+      "choices": [
+        "explain",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« expliquer » = « explain » (/ɪkˈspleɪn/). Ex. : « Can you explain this again? »",
+      "englishTerm": "explain",
+      "phonetic": "/ɪkˈspleɪn/",
+      "audioText": "explain",
+      "hint": "Rendre quelque chose clair.",
+      "exampleEn": "Can you explain this again?",
+      "exampleFr": "Pouvez-vous réexpliquer ceci ?"
+    },
+    {
+      "id": "en-097-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Pouvez-vous réexpliquer ceci ?",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Can you explain this again?",
+        "Can you explain this again"
+      ],
+      "explanation_fr": "« Can you explain this again? » — Pouvez-vous réexpliquer ceci ?",
+      "englishTerm": "explain",
+      "audioText": "Can you explain this again?",
+      "exampleEn": "Can you explain this again?",
+      "exampleFr": "Pouvez-vous réexpliquer ceci ?"
+    },
+    {
+      "id": "en-097-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "expliquer",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "explain"
+      ],
+      "explanation_fr": "« expliquer » = « explain » (/ɪkˈspleɪn/). Ex. : « Can you explain this again? »",
+      "englishTerm": "explain",
+      "phonetic": "/ɪkˈspleɪn/",
+      "audioText": "explain",
+      "hint": "Exemple : Pouvez-vous réexpliquer ceci ?",
+      "exampleEn": "Can you explain this again?",
+      "exampleFr": "Pouvez-vous réexpliquer ceci ?"
+    },
+    {
+      "id": "en-098-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « available » ?",
+      "choices": [
+        "disponible",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« available » (/əˈveɪləbl/) = disponible. Ex. : « Are you available tomorrow? » (Êtes-vous disponible demain ?)",
+      "englishTerm": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "audioText": "available",
+      "exampleEn": "Are you available tomorrow?",
+      "exampleFr": "Êtes-vous disponible demain ?"
+    },
+    {
+      "id": "en-098-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « disponible » en anglais ?",
+      "choices": [
+        "available",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« disponible » = « available » (/əˈveɪləbl/). Ex. : « Are you available tomorrow? »",
+      "englishTerm": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "audioText": "available",
+      "hint": "Que l'on peut obtenir ou rencontrer.",
+      "exampleEn": "Are you available tomorrow?",
+      "exampleFr": "Êtes-vous disponible demain ?"
+    },
+    {
+      "id": "en-098-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Are you ___ tomorrow?",
+      "accepted_answers": [
+        "available"
+      ],
+      "explanation_fr": "« Are you available tomorrow? » — Êtes-vous disponible demain ?",
+      "englishTerm": "available",
+      "audioText": "Are you available tomorrow?",
+      "exampleEn": "Are you available tomorrow?",
+      "exampleFr": "Êtes-vous disponible demain ?",
+      "hint": "Traduction : « Êtes-vous disponible demain ? »"
+    },
+    {
+      "id": "en-098-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "disponible",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "available"
+      ],
+      "explanation_fr": "« disponible » = « available » (/əˈveɪləbl/). Ex. : « Are you available tomorrow? »",
+      "englishTerm": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "audioText": "available",
+      "hint": "Exemple : Êtes-vous disponible demain ?",
+      "exampleEn": "Are you available tomorrow?",
+      "exampleFr": "Êtes-vous disponible demain ?"
+    },
+    {
+      "id": "en-099-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « punctual » ?",
+      "choices": [
+        "ponctuel",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« punctual » (/ˈpʌŋktʃuəl/) = ponctuel. Ex. : « Please be punctual. » (Soyez ponctuel, s'il vous plaît.)",
+      "englishTerm": "punctual",
+      "phonetic": "/ˈpʌŋktʃuəl/",
+      "audioText": "punctual",
+      "exampleEn": "Please be punctual.",
+      "exampleFr": "Soyez ponctuel, s'il vous plaît."
+    },
+    {
+      "id": "en-099-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « ponctuel » en anglais ?",
+      "choices": [
+        "punctual",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« ponctuel » = « punctual » (/ˈpʌŋktʃuəl/). Ex. : « Please be punctual. »",
+      "englishTerm": "punctual",
+      "phonetic": "/ˈpʌŋktʃuəl/",
+      "audioText": "punctual",
+      "hint": "Qui arrive à l'heure.",
+      "exampleEn": "Please be punctual.",
+      "exampleFr": "Soyez ponctuel, s'il vous plaît."
+    },
+    {
+      "id": "en-099-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Please be punctual.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Soyez ponctuel, s'il vous plaît.",
+        "Soyez ponctuel, s'il vous plaît"
+      ],
+      "explanation_fr": "« Please be punctual. » — Soyez ponctuel, s'il vous plaît.",
+      "englishTerm": "punctual",
+      "audioText": "Please be punctual.",
+      "exampleEn": "Please be punctual.",
+      "exampleFr": "Soyez ponctuel, s'il vous plaît."
+    },
+    {
+      "id": "en-099-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "punctual",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "ponctuel"
+      ],
+      "explanation_fr": "« ponctuel » = « punctual » (/ˈpʌŋktʃuəl/). Ex. : « Please be punctual. »",
+      "englishTerm": "punctual",
+      "phonetic": "/ˈpʌŋktʃuəl/",
+      "audioText": "punctual",
+      "hint": "Exemple : Soyez ponctuel, s'il vous plaît.",
+      "exampleEn": "Please be punctual.",
+      "exampleFr": "Soyez ponctuel, s'il vous plaît."
+    },
+    {
+      "id": "en-100-en2fr",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « goal » ?",
+      "choices": [
+        "objectif",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« goal » (/ɡoʊl/) = objectif. Ex. : « My goal is to speak English well. » (Mon objectif est de bien parler anglais.)",
+      "englishTerm": "goal",
+      "phonetic": "/ɡoʊl/",
+      "audioText": "goal",
+      "exampleEn": "My goal is to speak English well.",
+      "exampleFr": "Mon objectif est de bien parler anglais."
+    },
+    {
+      "id": "en-100-fr2en",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « objectif » en anglais ?",
+      "choices": [
+        "goal",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« objectif » = « goal » (/ɡoʊl/). Ex. : « My goal is to speak English well. »",
+      "englishTerm": "goal",
+      "phonetic": "/ɡoʊl/",
+      "audioText": "goal",
+      "hint": "Résultat que l'on veut atteindre.",
+      "exampleEn": "My goal is to speak English well.",
+      "exampleFr": "Mon objectif est de bien parler anglais."
+    },
+    {
+      "id": "en-100-sentence",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "My ___ is to speak English well.",
+      "accepted_answers": [
+        "goal"
+      ],
+      "explanation_fr": "« My goal is to speak English well. » — Mon objectif est de bien parler anglais.",
+      "englishTerm": "goal",
+      "audioText": "My goal is to speak English well.",
+      "exampleEn": "My goal is to speak English well.",
+      "exampleFr": "Mon objectif est de bien parler anglais.",
+      "hint": "Traduction : « Mon objectif est de bien parler anglais. »"
+    },
+    {
+      "id": "en-100-typed",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "objectif",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "goal"
+      ],
+      "explanation_fr": "« objectif » = « goal » (/ɡoʊl/). Ex. : « My goal is to speak English well. »",
+      "englishTerm": "goal",
+      "phonetic": "/ɡoʊl/",
+      "audioText": "goal",
+      "hint": "Exemple : Mon objectif est de bien parler anglais.",
+      "exampleEn": "My goal is to speak English well.",
+      "exampleFr": "Mon objectif est de bien parler anglais."
+    },
+    {
+      "id": "en-096-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "communication",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "communication",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « agree » signifie « être d'accord ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « agree » se traduit bien par « être d'accord ». (agree = être d'accord · explain = expliquer · available = disponible · punctual = ponctuel)",
+      "englishTerm": "agree",
+      "audioText": "agree"
+    }
+  ]
+}

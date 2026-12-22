@@ -1,0 +1,3338 @@
+<!-- Tes points faibles — Vide -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tes points faibles — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button + 0 XP Chip -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au parcours" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-lg tabular-nums shrink-0">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span data-design-text-token="label-lg">0 XP</span>
+      </button>
+    </header>
+
+    <!-- Main Content: Empty State -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm pb-gutter-sm">
+      <div class="flex flex-col gap-gutter-xl">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Tes points faibles
+        </h1>
+
+        <!-- Empty State Card -->
+        <!-- COMPONENT: card-base -->
+        <section data-component-id="card-base" data-component-type="card" data-component-variant="base" aria-label="Aucun point faible à revoir" class="rounded-lg bg-card text-on-card p-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+          <!-- Friendly Lightbulb Icon -->
+          <div class="w-20 h-20 rounded-xl bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-11 h-11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6"></path>
+              <path d="M10 22h4"></path>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            </svg>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-on-card text-balance" data-design-text-token="headline-md">
+              Rien à revoir pour l&#39;instant
+            </h2>
+            <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+              Les questions que tu rates apparaîtront ici pour t&#39;aider à les retenir
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Primary Lime CTA -->
+      <!-- COMPONENT: button-primary -->
+      <a href="../parcours/Parcours.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Aller au parcours</span>
+      </a>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Tes points faibles — Avec contenu -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tes points faibles — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button + 0 XP Chip -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au parcours" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-lg tabular-nums shrink-0">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span data-design-text-token="label-lg">0 XP</span>
+      </button>
+    </header>
+
+    <!-- Main Content: Weak Topics List -->
+    <main class="flex-1 flex flex-col gap-gutter-xl pt-gutter-sm pb-gutter-lg">
+
+      <!-- Header + Top Review Actions -->
+      <section aria-label="Actions de révision" class="flex flex-col gap-gutter-md">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Tes points faibles
+        </h1>
+
+        <!-- Primary Lime Button: Réviser -->
+        <!-- COMPONENT: button-with-icon -->
+        <a href="../lesson-question/Question.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          <span data-design-text-token="label-lg">Réviser</span>
+        </a>
+
+        <!-- Full Review Option with Lumo Plus Lock Badge -->
+        <!-- COMPONENT: button-secondary -->
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" aria-label="Révision complète — verrouillé avec Lumo Plus" class="w-full flex items-center justify-between gap-gutter-md min-h-[56px] px-gutter-lg py-gutter-md rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span class="font-label text-label-lg text-on-card text-left" data-design-text-token="label-lg">
+            Révision complète
+          </span>
+
+          <!-- Lock Badge: Lumo Plus -->
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg shrink-0" data-design-text-token="label-lg">
+            <svg class="w-4 h-4 text-accent-lime shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Lumo Plus</span>
+          </span>
+        </button>
+      </section>
+
+      <!-- Weak Topics List -->
+      <section aria-label="Sujets à retravailler" class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          Sujets à retravailler
+        </h2>
+
+        <ul class="flex flex-col gap-gutter-md">
+          <!-- Topic 1: Binaire -->
+          <li>
+            <!-- COMPONENT: card-base -->
+            <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <h3 class="font-title text-title-md text-on-card" data-design-text-token="title-md">
+                  Binaire
+                </h3>
+                <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">
+                  0 %
+                </span>
+              </div>
+
+              <!-- Small Mastery Bar -->
+              <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Maîtrise Binaire : 0 %">
+                <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Topic 2: Boucles Python -->
+          <li>
+            <!-- COMPONENT: card-base -->
+            <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <h3 class="font-title text-title-md text-on-card" data-design-text-token="title-md">
+                  Boucles Python
+                </h3>
+                <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">
+                  0 %
+                </span>
+              </div>
+
+              <!-- Small Mastery Bar -->
+              <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Maîtrise Boucles Python : 0 %">
+                <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Topic 3: Réseaux -->
+          <li>
+            <!-- COMPONENT: card-base -->
+            <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <h3 class="font-title text-title-md text-on-card" data-design-text-token="title-md">
+                  Réseaux
+                </h3>
+                <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">
+                  0 %
+                </span>
+              </div>
+
+              <!-- Small Mastery Bar -->
+              <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Maîtrise Réseaux : 0 %">
+                <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Examen blanc — Intro -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen blanc — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button + 0 XP Chip -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au parcours" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-lg tabular-nums shrink-0">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span data-design-text-token="label-lg">0 XP</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-xl">
+
+        <!-- Lock Icon + Lumo Plus Badge + Title & Explanation -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-14 h-14 rounded-lg bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+
+            <span class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+              <svg class="w-4 h-4 text-accent-lime shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Lumo Plus</span>
+            </span>
+          </div>
+
+          <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Examen blanc
+          </h1>
+
+          <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+            Un examen original composé de questions mélangées, avec chronomètre, note et correction
+          </p>
+        </div>
+
+        <!-- Rules Card -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-on-brand-indigo" data-design-text-token="title-md">
+            Règles de l&#39;examen blanc
+          </h2>
+
+          <ul class="flex flex-col gap-gutter-md" aria-label="Règles de l&#39;examen blanc">
+            <li class="flex items-center gap-gutter-md">
+              <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">20 questions</span>
+            </li>
+
+            <li class="flex items-center gap-gutter-md">
+              <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">20 minutes</span>
+            </li>
+
+            <li class="flex items-center gap-gutter-md">
+              <div class="w-9 h-9 rounded-md bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"></path>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+              <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Sans retour en arrière</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Primary Lime CTA -->
+        <!-- COMPONENT: button-primary -->
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Passer à Lumo Plus</span>
+        </button>
+
+        <!-- Secondary Return Button -->
+        <!-- COMPONENT: button-secondary -->
+        <a href="../parcours/Parcours.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span data-design-text-token="label-lg">Retour</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Examen blanc — En cours -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen blanc — En cours — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar: Progress Bar + Countdown Timer Chip "00:00" -->
+    <header class="flex items-center gap-gutter-md">
+      <!-- Exam Progress Bar -->
+      <div class="flex-1 h-3 rounded-full bg-card border border-border-interactive/40 overflow-hidden" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="20" aria-label="Progression de l&#39;examen blanc">
+        <div class="h-full w-1/12 rounded-full bg-accent-lime"></div>
+      </div>
+
+      <!-- Countdown Timer Chip "00:00" -->
+      <!-- COMPONENT: chip-with-icon -->
+      <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" aria-label="Chronomètre : 00:00" class="inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-card text-accent-lime border border-border-interactive font-mono text-mono-md tabular-nums shrink-0">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <span data-design-text-token="mono-md">00:00</span>
+      </div>
+    </header>
+
+    <!-- Main: Exam Label, Multiple-Choice Question, 4 Answer Cards -->
+    <main class="flex-1 flex flex-col gap-gutter-lg pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-sm">
+        <p class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+          Examen blanc · Informatique
+        </p>
+        <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+          Quel protocole permet d&#39;attribuer automatiquement une adresse IP sur un réseau ?
+        </h1>
+      </div>
+
+      <!-- 4 Multiple-Choice Answer Cards -->
+      <div class="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Choix de réponse">
+
+        <button type="button" role="radio" aria-checked="false" data-answer-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left min-h-[60px] rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">DHCP</span>
+          <span data-radio-circle class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+            <span data-radio-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+          </span>
+        </button>
+
+        <button type="button" role="radio" aria-checked="false" data-answer-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left min-h-[60px] rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">DNS</span>
+          <span data-radio-circle class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+            <span data-radio-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+          </span>
+        </button>
+
+        <button type="button" role="radio" aria-checked="false" data-answer-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left min-h-[60px] rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">HTTP</span>
+          <span data-radio-circle class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+            <span data-radio-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+          </span>
+        </button>
+
+        <button type="button" role="radio" aria-checked="false" data-answer-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left min-h-[60px] rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">FTP</span>
+          <span data-radio-circle class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+            <span data-radio-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+          </span>
+        </button>
+
+      </div>
+    </main>
+
+    <!-- Bottom: "Suivant" Button + "Quitter l'examen" Text Link -->
+    <footer class="flex flex-col items-center gap-gutter-sm pt-gutter-sm">
+      <!-- COMPONENT: button-primary -->
+      <button id="btn-next" type="button" disabled data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change disabled:bg-card disabled:text-dim-text disabled:border disabled:border-border-interactive disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Suivant</span>
+      </button>
+
+      <a href="../mock-exam-intro/ExamenBlancIntro.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+        <span data-design-text-token="body-md">Quitter l&#39;examen</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const cards = document.querySelectorAll('[data-answer-card]');
+      const btnNext = document.getElementById('btn-next');
+
+      cards.forEach((card) => {
+        card.addEventListener('click', () => {
+          cards.forEach((c) => {
+            c.setAttribute('aria-checked', 'false');
+            c.classList.remove('border-2', 'border-accent-lime');
+            c.classList.add('border', 'border-border-interactive');
+            const circle = c.querySelector('[data-radio-circle]');
+            const dot = c.querySelector('[data-radio-dot]');
+            circle.classList.remove('border-accent-lime');
+            circle.classList.add('border-border-interactive');
+            dot.classList.add('hidden');
+          });
+
+          card.setAttribute('aria-checked', 'true');
+          card.classList.remove('border', 'border-border-interactive');
+          card.classList.add('border-2', 'border-accent-lime');
+          const circle = card.querySelector('[data-radio-circle]');
+          const dot = card.querySelector('[data-radio-dot]');
+          circle.classList.remove('border-border-interactive');
+          circle.classList.add('border-accent-lime');
+          dot.classList.remove('hidden');
+
+          btnNext.disabled = false;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Progression -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progression — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-surface text-on-surface max-w-md mx-auto relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Brand Header Band (30% Indigo) — Copied verbatim from Parcours shell -->
+    <header class="sticky top-0 z-30 bg-brand-indigo text-on-brand-indigo px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <!-- Brand Logo: Lightbulb + Lumo -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6"></path>
+              <path d="M10 22h4"></path>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            </svg>
+          </div>
+          <span class="font-headline text-headline-md text-on-brand-indigo tracking-tight" data-design-text-token="headline-md">Lumo</span>
+        </div>
+
+        <!-- Streak & XP Chips (10% Lime accent, 0 counters) -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Série actuelle : 0 jour" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 jour</span>
+          </button>
+
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 XP</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-28 flex flex-col gap-section">
+
+      <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+        Progression
+      </h1>
+
+      <!-- Top Stat Cards: Série, XP total, Niveau -->
+      <section aria-label="Statistiques principales" class="flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <!-- Card 1: Série 0 jour -->
+          <!-- COMPONENT: card-base -->
+          <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-xs border border-border-interactive/40 min-w-0">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Série</span>
+            <p class="font-headline text-headline-md text-accent-lime tabular-nums" data-design-text-token="headline-md">
+              0 jour
+            </p>
+          </article>
+
+          <!-- Card 2: XP total 0 -->
+          <!-- COMPONENT: card-base -->
+          <article data-component-id="card-base" data-component-type="card" data-component-variant="base" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-xs border border-border-interactive/40 min-w-0">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">XP total</span>
+            <p class="font-headline text-headline-md text-accent-lime tabular-nums" data-design-text-token="headline-md">
+              0
+            </p>
+          </article>
+        </div>
+
+        <!-- Card 3: Niveau 1 with XP bar at 0 % -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="font-title text-title-md text-on-brand-indigo" data-design-text-token="title-md">
+              Niveau <span class="tabular-nums">1</span>
+            </span>
+            <span class="font-body text-body-md text-accent-lime tabular-nums" data-design-text-token="body-md">
+              0 %
+            </span>
+          </div>
+
+          <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progression vers le niveau 2 : 0 %">
+            <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Weekly Row: 7 Day Circles (L M M J V S D) -->
+      <section aria-label="Activité de la semaine" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+        <div class="grid grid-cols-7 gap-gutter-xs text-center">
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Lundi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">L</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Mardi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">M</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Mercredi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">M</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Jeudi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">J</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Vendredi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">V</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Samedi : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">S</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-9 h-9 rounded-full border-2 border-border-interactive bg-surface" aria-label="Dimanche : aucune leçon"></div>
+            <span class="font-label text-label-lg text-dim-text" data-design-text-token="label-lg">D</span>
+          </div>
+        </div>
+
+        <p class="font-body text-body-md text-dim-text text-center text-pretty" data-design-text-token="body-md">
+          Ta série commence dès ta première leçon
+        </p>
+      </section>
+
+      <!-- Section: Mes axes -->
+      <section aria-label="Mes axes" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+          Mes axes
+        </h2>
+
+        <div class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-lg border border-border-interactive/40">
+          <!-- Axis 1: Culture informatique -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-body text-body-md text-on-card" data-design-text-token="body-md">Culture informatique</span>
+              <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">0 %</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Culture informatique : 0 %">
+              <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+            </div>
+          </div>
+
+          <!-- Axis 2: Python -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-body text-body-md text-on-card" data-design-text-token="body-md">Python</span>
+              <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">0 %</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Python : 0 %">
+              <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+            </div>
+          </div>
+
+          <!-- Axis 3: Web -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-body text-body-md text-on-card" data-design-text-token="body-md">Web</span>
+              <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">0 %</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Web : 0 %">
+              <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+            </div>
+          </div>
+
+          <!-- Axis 4: Logique et binaire -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-body text-body-md text-on-card" data-design-text-token="body-md">Logique et binaire</span>
+              <span class="font-body text-body-md text-dim-text tabular-nums shrink-0" data-design-text-token="body-md">0 %</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-surface overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Logique et binaire : 0 %">
+              <div class="h-full w-0 rounded-full bg-accent-lime"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Mes badges (3 locked badge placeholders) -->
+      <section aria-label="Mes badges" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+          Mes badges
+        </h2>
+
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <!-- Locked Badge 1 -->
+          <div class="rounded-lg bg-card text-dim-text p-gutter-md flex flex-col items-center text-center gap-gutter-sm border border-border-interactive/40">
+            <div class="w-12 h-12 rounded-full bg-surface border border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-dim-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Premier pas</span>
+          </div>
+
+          <!-- Locked Badge 2 -->
+          <div class="rounded-lg bg-card text-dim-text p-gutter-md flex flex-col items-center text-center gap-gutter-sm border border-border-interactive/40">
+            <div class="w-12 h-12 rounded-full bg-surface border border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-dim-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Série 7 j</span>
+          </div>
+
+          <!-- Locked Badge 3 -->
+          <div class="rounded-lg bg-card text-dim-text p-gutter-md flex flex-col items-center text-center gap-gutter-sm border border-border-interactive/40">
+            <div class="w-12 h-12 rounded-full bg-surface border border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-dim-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Sans faute</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (30% Indigo) — Copied verbatim from Parcours shell, Progression active -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-brand-indigo text-on-brand-indigo border-t border-border-interactive/40 px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <!-- Tab 1: Parcours -->
+        <a href="../parcours/Parcours.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="6" cy="19" r="3"></circle>
+            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+            <circle cx="18" cy="5" r="3"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Parcours</span>
+        </a>
+
+        <!-- Tab 2: Progression (Active) -->
+        <a href="#progression" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg bg-surface text-accent-lime px-gutter-sm py-gutter-xs">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 20V10"></path>
+            <path d="M12 20V4"></path>
+            <path d="M6 20v-6"></path>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Progression</span>
+        </a>
+
+        <!-- Tab 3: Profil -->
+        <a href="#profil" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Profil</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- Lumo Plus — Paywall -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumo Plus — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header: Close Icon -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Fermer" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-section pb-gutter-lg">
+
+      <!-- Title & Subtitle -->
+      <section aria-label="Limite quotidienne atteinte" class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Tu as utilisé tes 2 séances gratuites aujourd&#39;hui
+        </h1>
+        <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+          Reviens demain, ou passe à Lumo Plus pour apprendre sans limite
+        </p>
+      </section>
+
+      <!-- Benefits List -->
+      <section aria-label="Avantages Lumo Plus" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-on-brand-indigo" data-design-text-token="title-md">
+          Avec Lumo Plus
+        </h2>
+
+        <ul class="flex flex-col gap-gutter-md">
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Séances illimitées</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Tous les modules</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Examens blancs</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Quiz chronométrés</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Révision de tes points faibles</span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-surface text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="font-body text-body-lg text-on-brand-indigo" data-design-text-token="body-lg">Fonctionne sans internet</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 3 Plan Cards -->
+      <section aria-label="Formules Lumo Plus" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+          Choisis ta formule
+        </h2>
+
+        <div class="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Formules d&#39;abonnement">
+          <!-- Plan 1: Semaine -->
+          <button type="button" role="radio" aria-checked="false" data-plan-card class="w-full text-left rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Semaine · 300 F</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">soit environ 43 F par jour</span>
+            </div>
+            <span data-plan-radio class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+              <span data-plan-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+            </span>
+          </button>
+
+          <!-- Plan 2: Mois -->
+          <button type="button" role="radio" aria-checked="false" data-plan-card class="w-full text-left rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Mois · 990 F</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">soit 33 F par jour</span>
+            </div>
+            <span data-plan-radio class="w-6 h-6 rounded-full border-2 border-border-interactive flex items-center justify-center shrink-0" aria-hidden="true">
+              <span data-plan-dot class="hidden w-3 h-3 rounded-full bg-accent-lime"></span>
+            </span>
+          </button>
+
+          <!-- Plan 3: 3 mois (Selected by default, tagged "Meilleur prix par jour") -->
+          <button type="button" role="radio" aria-checked="true" data-plan-card class="w-full text-left rounded-lg bg-card text-on-card border-2 border-accent-lime p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-accent-lime text-on-accent-lime font-label text-label-lg" data-design-text-token="label-lg">
+                Meilleur prix par jour
+              </span>
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">3 mois · 2 500 F</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">soit environ 28 F par jour</span>
+            </div>
+            <span data-plan-radio class="w-6 h-6 rounded-full border-2 border-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <span data-plan-dot class="w-3 h-3 rounded-full bg-accent-lime"></span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Comment payer (4 numbered steps + text-only operator chips) -->
+      <section aria-label="Comment payer" class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+        <h2 class="font-title text-title-md text-on-card" data-design-text-token="title-md">
+          Comment payer
+        </h2>
+
+        <!-- Text-only operator chips -->
+        <div class="flex items-center flex-wrap gap-gutter-sm" aria-label="Opérateurs Mobile Money acceptés">
+          <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg" data-design-text-token="label-lg">MTN</span>
+          <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg" data-design-text-token="label-lg">Moov</span>
+          <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg" data-design-text-token="label-lg">Celtiis</span>
+        </div>
+
+        <ol class="flex flex-col gap-gutter-md">
+          <li class="flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-brand-indigo text-accent-lime font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums" aria-hidden="true">1</span>
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Choisis ta formule</span>
+          </li>
+
+          <li class="flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-brand-indigo text-accent-lime font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums" aria-hidden="true">2</span>
+            <span class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">Paie par Mobile Money au [numéro]</span>
+          </li>
+
+          <li class="flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-brand-indigo text-accent-lime font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums" aria-hidden="true">3</span>
+            <span class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">Envoie la preuve de paiement sur WhatsApp</span>
+          </li>
+
+          <li class="flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-brand-indigo text-accent-lime font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums" aria-hidden="true">4</span>
+            <span class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">Reçois ton code et saisis-le</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Action Buttons -->
+      <section aria-label="Actions de paiement" class="flex flex-col items-center gap-gutter-md">
+        <!-- Lime Primary CTA -->
+        <!-- COMPONENT: button-primary -->
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Payer et recevoir mon code</span>
+        </button>
+
+        <!-- Outlined Secondary CTA -->
+        <!-- COMPONENT: button-secondary -->
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span data-design-text-token="label-lg">J&#39;ai déjà un code</span>
+        </button>
+
+        <!-- Text Link: Plus tard -->
+        <a href="../parcours/Parcours.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Plus tard</span>
+        </a>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const planCards = document.querySelectorAll('[data-plan-card]');
+      planCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          planCards.forEach((c) => {
+            c.setAttribute('aria-checked', 'false');
+            c.classList.remove('border-2', 'border-accent-lime');
+            c.classList.add('border', 'border-border-interactive');
+            const radio = c.querySelector('[data-plan-radio]');
+            const dot = c.querySelector('[data-plan-dot]');
+            radio.classList.remove('border-accent-lime');
+            radio.classList.add('border-border-interactive');
+            dot.classList.add('hidden');
+          });
+
+          card.setAttribute('aria-checked', 'true');
+          card.classList.remove('border', 'border-border-interactive');
+          card.classList.add('border-2', 'border-accent-lime');
+          const radio = card.querySelector('[data-plan-radio]');
+          const dot = card.querySelector('[data-plan-dot]');
+          radio.classList.remove('border-border-interactive');
+          radio.classList.add('border-accent-lime');
+          dot.classList.remove('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 1 Défaut -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activer Lumo Plus — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../paywall/LumoPlus.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Saisis ton code
+        </h1>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label for="activation-code" class="sr-only">Code d&#39;activation Lumo Plus</label>
+          <input id="activation-code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Saisis ton code" class="w-full min-h-[60px] px-gutter-lg rounded-lg bg-code-surface text-on-code-surface placeholder:text-dim-text border-2 border-border-interactive font-mono text-mono-lg tracking-wider focus:outline-none focus:border-accent-lime focus-visible:ring-2 focus-visible:ring-accent-lime">
+
+          <!-- Device ID Line with Copy Icon -->
+          <div class="flex items-center justify-between gap-gutter-sm rounded-lg bg-card px-gutter-lg py-gutter-xs border border-border-interactive/40">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Numéro de ton appareil : ••••
+            </span>
+            <button type="button" aria-label="Copier le numéro de ton appareil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg text-accent-lime hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Activer</span>
+        </button>
+
+        <a href="../paywall/LumoPlus.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Comment obtenir un code</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 6 Hors ligne -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activer Lumo Plus — Hors ligne — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../paywall/LumoPlus.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Saisis ton code
+        </h1>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label for="activation-code" class="sr-only">Code d&#39;activation Lumo Plus</label>
+          <input id="activation-code" type="text" value="LUMO-••••" placeholder="Saisis ton code" class="w-full min-h-[60px] px-gutter-lg rounded-lg bg-code-surface text-on-code-surface placeholder:text-dim-text border-2 border-border-interactive font-mono text-mono-lg tracking-wider focus:outline-none focus:border-accent-lime focus-visible:ring-2 focus-visible:ring-accent-lime">
+
+          <!-- Offline Banner: Icon + Word + Explanation + Secondary "Réessayer" -->
+          <div role="alert" class="rounded-lg bg-card text-on-card border border-warning p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-7 h-7 rounded-full bg-warning text-on-warning flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                  <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path>
+                  <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path>
+                  <path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path>
+                  <path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                </svg>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-warning" data-design-text-token="title-md">Hors ligne</span>
+                <p class="font-body text-body-md text-on-card text-pretty" data-design-text-token="body-md">
+                  Connecte-toi à internet une seule fois pour activer ton code. Ensuite, tout marche sans internet.
+                </p>
+              </div>
+            </div>
+
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+              <span data-design-text-token="label-lg">Réessayer</span>
+            </button>
+          </div>
+
+          <!-- Device ID Line with Copy Icon -->
+          <div class="flex items-center justify-between gap-gutter-sm rounded-lg bg-card px-gutter-lg py-gutter-xs border border-border-interactive/40">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Numéro de ton appareil : ••••
+            </span>
+            <button type="button" aria-label="Copier le numéro de ton appareil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg text-accent-lime hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Activer</span>
+        </button>
+
+        <a href="../paywall/LumoPlus.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Comment obtenir un code</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 3 Succès -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumo Plus activé — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../parcours/Parcours.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Fermer" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content: Success State -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm pb-gutter-sm">
+      <section aria-label="Activation réussie" class="rounded-lg bg-success-surface text-on-success-surface border border-success p-gutter-xl flex flex-col items-center text-center gap-gutter-lg my-auto">
+        <!-- Check + Lightbulb Success Icon -->
+        <div class="w-20 h-20 rounded-xl bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-11 h-11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-headline-lg text-on-success-surface text-balance" data-design-text-token="headline-lg">
+            Lumo Plus est activé
+          </h1>
+          <p class="font-body text-body-lg text-success tabular-nums" data-design-text-token="body-lg">
+            Valable jusqu&#39;au jj/mm/aaaa
+          </p>
+        </div>
+      </section>
+
+      <!-- Bottom Primary CTA -->
+      <a href="../parcours/Parcours.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Commencer</span>
+      </a>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 4 Code invalide -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activer Lumo Plus — Code invalide — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../paywall/LumoPlus.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Saisis ton code
+        </h1>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label for="activation-code" class="sr-only">Code d&#39;activation Lumo Plus</label>
+          <input id="activation-code" type="text" value="LUMO-XXXX" aria-invalid="true" placeholder="Saisis ton code" class="w-full min-h-[60px] px-gutter-lg rounded-lg bg-code-surface text-on-code-surface placeholder:text-dim-text border-2 border-error font-mono text-mono-lg tracking-wider focus:outline-none focus:border-error focus-visible:ring-2 focus-visible:ring-error">
+
+          <!-- Error Banner: Icon + Word + Message -->
+          <div role="alert" class="rounded-lg bg-error-surface text-on-error-surface border border-error p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-error text-on-error flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-error" data-design-text-token="title-md">Erreur</span>
+              <p class="font-body text-body-md text-on-error-surface text-pretty" data-design-text-token="body-md">
+                Code invalide, vérifie les caractères
+              </p>
+            </div>
+          </div>
+
+          <!-- Device ID Line with Copy Icon -->
+          <div class="flex items-center justify-between gap-gutter-sm rounded-lg bg-card px-gutter-lg py-gutter-xs border border-border-interactive/40">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Numéro de ton appareil : ••••
+            </span>
+            <button type="button" aria-label="Copier le numéro de ton appareil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg text-accent-lime hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Activer</span>
+        </button>
+
+        <a href="../paywall/LumoPlus.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Comment obtenir un code</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 5 Code utilisé -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activer Lumo Plus — Code déjà utilisé — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../paywall/LumoPlus.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Saisis ton code
+        </h1>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label for="activation-code" class="sr-only">Code d&#39;activation Lumo Plus</label>
+          <input id="activation-code" type="text" value="LUMO-USED" aria-invalid="true" placeholder="Saisis ton code" class="w-full min-h-[60px] px-gutter-lg rounded-lg bg-code-surface text-on-code-surface placeholder:text-dim-text border-2 border-error font-mono text-mono-lg tracking-wider focus:outline-none focus:border-error focus-visible:ring-2 focus-visible:ring-error">
+
+          <!-- Error Banner: Icon + Word + Message -->
+          <div role="alert" class="rounded-lg bg-error-surface text-on-error-surface border border-error p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-7 h-7 rounded-full bg-error text-on-error flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-error" data-design-text-token="title-md">Erreur</span>
+              <p class="font-body text-body-md text-on-error-surface text-pretty" data-design-text-token="body-md">
+                Ce code a déjà été utilisé
+              </p>
+            </div>
+          </div>
+
+          <!-- Device ID Line with Copy Icon -->
+          <div class="flex items-center justify-between gap-gutter-sm rounded-lg bg-card px-gutter-lg py-gutter-xs border border-border-interactive/40">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Numéro de ton appareil : ••••
+            </span>
+            <button type="button" aria-label="Copier le numéro de ton appareil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg text-accent-lime hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Activer</span>
+        </button>
+
+        <a href="../paywall/LumoPlus.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Comment obtenir un code</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Profil -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-surface text-on-surface max-w-md mx-auto relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Brand Header Band (30% Indigo) — Copied verbatim from Parcours shell -->
+    <header class="sticky top-0 z-30 bg-brand-indigo text-on-brand-indigo px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <!-- Brand Logo: Lightbulb + Lumo -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-surface flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6"></path>
+              <path d="M10 22h4"></path>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+            </svg>
+          </div>
+          <span class="font-headline text-headline-md text-on-brand-indigo tracking-tight" data-design-text-token="headline-md">Lumo</span>
+        </div>
+
+        <!-- Streak & XP Chips (10% Lime accent, 0 counters) -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Série actuelle : 0 jour" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 jour</span>
+          </button>
+
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Points d&#39;expérience : 0 XP" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-md tabular-nums">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
+            <span data-design-text-token="label-md">0 XP</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-28 flex flex-col gap-section">
+
+      <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+        Profil
+      </h1>
+
+      <!-- Section 1: Mon profil -->
+      <section aria-label="Mon profil" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          Mon profil
+        </h2>
+
+        <div class="rounded-lg bg-card text-on-card border border-border-interactive/40 divide-y divide-border-interactive/30 overflow-hidden">
+          <a href="../onboarding-track/Filiere.html" class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Filière</span>
+            <span class="inline-flex items-center gap-gutter-sm font-body text-body-md text-dim-text">
+              <span>Informatique</span>
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+
+          <a href="../onboarding-level/Niveau.html" class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Niveau</span>
+            <span class="inline-flex items-center gap-gutter-sm font-body text-body-md text-dim-text">
+              <span>Débutant</span>
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+
+          <a href="../onboarding-goal/Objectif.html" class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Objectif du jour</span>
+            <span class="inline-flex items-center gap-gutter-sm font-body text-body-md text-dim-text tabular-nums">
+              <span>2 leçons</span>
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 2: Abonnement (Gratuit + Lumo Plus variant) -->
+      <section aria-label="Abonnement" class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          Abonnement
+        </h2>
+
+        <!-- Free Status Card -->
+        <article class="rounded-lg bg-card text-on-card p-gutter-lg flex flex-col gap-gutter-md border border-border-interactive/40">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Statut</span>
+            <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg" data-design-text-token="label-lg">
+              Gratuit
+            </span>
+          </div>
+
+          <a href="../paywall/LumoPlus.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+            <span data-design-text-token="label-lg">Découvrir Lumo Plus</span>
+          </a>
+        </article>
+
+        <!-- Plus Variant Card -->
+        <article aria-label="Variante Lumo Plus actif" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-accent-lime border border-border-interactive font-label text-label-lg" data-design-text-token="label-lg">
+              Lumo Plus
+            </span>
+            <span class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+              Valable jusqu&#39;au jj/mm/aaaa
+            </span>
+          </div>
+
+          <a href="../paywall/LumoPlus.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <span data-design-text-token="label-lg">Ajouter du temps</span>
+          </a>
+        </article>
+      </section>
+
+      <!-- Section 3: Données -->
+      <section aria-label="Données" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          Données
+        </h2>
+
+        <div class="rounded-lg bg-card text-on-card border border-border-interactive/40 p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Toggle: Mises à jour en wifi seulement (ON) -->
+          <button id="toggle-wifi" type="button" role="switch" aria-checked="true" class="w-full flex items-center justify-between gap-gutter-md min-h-[48px] text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">
+              Mises à jour en wifi seulement
+            </span>
+            <span data-switch-track class="relative inline-flex items-center w-14 h-8 rounded-full bg-accent-lime transition-colors duration-state-change shrink-0 p-1" aria-hidden="true">
+              <span data-switch-thumb class="w-6 h-6 rounded-full bg-on-accent-lime translate-x-6 transition-transform duration-state-change"></span>
+            </span>
+          </button>
+
+          <!-- Row: Espace utilisé -->
+          <div class="flex items-center justify-between gap-gutter-md min-h-[48px] border-t border-border-interactive/30 pt-gutter-sm">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Espace utilisé</span>
+            <span class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">— Ko</span>
+          </div>
+
+          <!-- Button: Vérifier les mises à jour -->
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+            <span data-design-text-token="label-lg">Vérifier les mises à jour</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 4: Aide -->
+      <section aria-label="Aide" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          Aide
+        </h2>
+
+        <div class="rounded-lg bg-card text-on-card border border-border-interactive/40 divide-y divide-border-interactive/30 overflow-hidden">
+          <a href="../paywall/LumoPlus.html" class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Comment payer</span>
+            <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <a href="../activate-default/ActiverDefaut.html" class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">J&#39;ai un code</span>
+            <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <button type="button" class="w-full flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md text-left hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Signaler un problème</span>
+            <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 5: À propos -->
+      <section aria-label="À propos" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-dim-text" data-design-text-token="title-md">
+          À propos
+        </h2>
+
+        <div class="rounded-lg bg-card text-on-card border border-border-interactive/40 divide-y divide-border-interactive/30 overflow-hidden">
+          <button type="button" class="w-full flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md text-left hover:bg-surface/60 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Mentions et confidentialité</span>
+            <svg class="w-5 h-5 text-dim-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="flex items-center justify-between gap-gutter-md min-h-[52px] px-gutter-lg py-gutter-md">
+            <span class="font-body text-body-lg text-on-card" data-design-text-token="body-lg">Version</span>
+            <span class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">1.0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Note -->
+      <p class="font-body text-body-md text-dim-text text-center text-pretty px-gutter-sm" data-design-text-token="body-md">
+        Contenu éducatif, il ne remplace ni un avis médical ni un conseil financier
+      </p>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (30% Indigo) — Copied verbatim from Parcours shell, Profil active -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-brand-indigo text-on-brand-indigo border-t border-border-interactive/40 px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <!-- Tab 1: Parcours -->
+        <a href="../parcours/Parcours.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="6" cy="19" r="3"></circle>
+            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+            <circle cx="18" cy="5" r="3"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Parcours</span>
+        </a>
+
+        <!-- Tab 2: Progression -->
+        <a href="../progression/Progression.html" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg text-on-brand-indigo hover:bg-surface/40 px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 20V10"></path>
+            <path d="M12 20V4"></path>
+            <path d="M6 20v-6"></path>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Progression</span>
+        </a>
+
+        <!-- Tab 3: Profil (Active) -->
+        <a href="#profil" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs min-h-[52px] rounded-lg bg-surface text-accent-lime px-gutter-sm py-gutter-xs">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Profil</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('toggle-wifi');
+      const track = toggle.querySelector('[data-switch-track]');
+      const thumb = toggle.querySelector('[data-switch-thumb]');
+
+      toggle.addEventListener('click', () => {
+        const isChecked = toggle.getAttribute('aria-checked') === 'true';
+        const next = !isChecked;
+        toggle.setAttribute('aria-checked', String(next));
+
+        if (next) {
+          track.classList.remove('bg-surface', 'border', 'border-border-interactive');
+          track.classList.add('bg-accent-lime');
+          thumb.classList.remove('bg-dim-text', 'translate-x-0');
+          thumb.classList.add('bg-on-accent-lime', 'translate-x-6');
+        } else {
+          track.classList.remove('bg-accent-lime');
+          track.classList.add('bg-surface', 'border', 'border-border-interactive');
+          thumb.classList.remove('bg-on-accent-lime', 'translate-x-6');
+          thumb.classList.add('bg-dim-text', 'translate-x-0');
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Filière Santé — Bientôt -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filière Santé — Bientôt — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../onboarding-track/Filiere.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au choix de filière" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Bientôt disponible
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm pb-gutter-sm">
+      <section aria-label="Filière Santé bientôt disponible" class="rounded-lg bg-card text-on-card p-gutter-xl flex flex-col items-center text-center gap-gutter-lg my-auto border border-border-interactive/40">
+        <!-- Large Simple Icon -->
+        <div class="w-20 h-20 rounded-xl bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-11 h-11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-headline-lg text-on-card text-balance" data-design-text-token="headline-lg">
+            La filière Santé arrive
+          </h1>
+          <p class="font-body text-body-lg text-dim-text text-pretty" data-design-text-token="body-lg">
+            On prépare des leçons sûres et claires. Dis-nous si ça t&#39;intéresse.
+          </p>
+        </div>
+      </section>
+
+      <!-- Bottom Actions -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Lime Button: Préviens-moi -->
+        <!-- COMPONENT: button-primary -->
+        <a href="../coming-soon-b/BientotMerci.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Préviens-moi</span>
+        </a>
+
+        <!-- Secondary Button: Choisir une autre filière -->
+        <!-- COMPONENT: button-secondary -->
+        <a href="../onboarding-track/Filiere.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span data-design-text-token="label-lg">Choisir une autre filière</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Filière Santé — Merci -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filière Santé — Merci — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header: Back Button -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <a href="../onboarding-track/Filiere.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour au choix de filière" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Bientôt disponible
+      </span>
+    </header>
+
+    <!-- Main Content: Confirmation State -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm pb-gutter-sm">
+      <section aria-label="Confirmation anonyme" class="rounded-lg bg-success-surface text-on-success-surface border border-success p-gutter-xl flex flex-col items-center text-center gap-gutter-lg my-auto">
+        <!-- Check Icon -->
+        <div class="w-20 h-20 rounded-xl bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-11 h-11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+
+        <h1 class="font-headline text-headline-md text-on-success-surface text-balance" data-design-text-token="headline-md">
+          Merci ! On te prévient dès l&#39;ouverture
+        </h1>
+      </section>
+
+      <!-- Bottom Button: Retour -->
+      <!-- COMPONENT: button-secondary -->
+      <a href="../onboarding-track/Filiere.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+        <span data-design-text-token="label-lg">Retour</span>
+      </a>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Activer Lumo Plus — 2 Chargement -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activer Lumo Plus — Vérification — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../paywall/LumoPlus.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Retour" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg bg-card text-on-card border border-border-interactive transition-colors duration-state-change ease-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime shrink-0">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+
+      <span class="inline-flex items-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-brand-indigo text-on-brand-indigo font-label text-label-lg" data-design-text-token="label-lg">
+        Lumo Plus
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-xl pt-gutter-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Saisis ton code
+        </h1>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label for="activation-code" class="sr-only">Code d&#39;activation Lumo Plus</label>
+          <input id="activation-code" type="text" value="LUMO-••••" disabled placeholder="Saisis ton code" class="w-full min-h-[60px] px-gutter-lg rounded-lg bg-code-surface text-on-code-surface placeholder:text-dim-text border-2 border-accent-lime font-mono text-mono-lg tracking-wider opacity-80">
+
+          <!-- Device ID Line with Copy Icon -->
+          <div class="flex items-center justify-between gap-gutter-sm rounded-lg bg-card px-gutter-lg py-gutter-xs border border-border-interactive/40">
+            <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+              Numéro de ton appareil : ••••
+            </span>
+            <button type="button" aria-label="Copier le numéro de ton appareil" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] rounded-lg text-accent-lime hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Actions: Loading State -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <button type="button" aria-busy="true" disabled data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg opacity-90 cursor-wait">
+          <svg class="w-5 h-5 animate-spin shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-6.219-8.56"></path>
+          </svg>
+          <span data-design-text-token="label-lg">Vérification…</span>
+        </button>
+
+        <a href="../paywall/LumoPlus.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md font-body text-body-md text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+          <span data-design-text-token="body-md">Comment obtenir un code</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
+
+<!-- Signaler une erreur -->
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signaler une erreur — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-end bg-surface text-on-surface max-w-md mx-auto relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Dimmed Lesson Screen in Background -->
+    <div aria-hidden="true" class="absolute inset-0 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg opacity-30 pointer-events-none select-none">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-12 h-12 rounded-lg bg-card border border-border-interactive"></div>
+        <div class="flex-1 h-3 rounded-full bg-card">
+          <div class="h-full w-1/5 rounded-full bg-accent-lime"></div>
+        </div>
+        <div class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-border-interactive text-accent-lime font-label text-label-md">0 XP</div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+        <p class="font-body text-body-md text-dim-text">Culture informatique · Débutant</p>
+        <p class="font-headline text-headline-md text-on-surface">
+          Quelle est la plus petite unité d&#39;information en informatique ?
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="min-h-[60px] rounded-lg bg-card border border-border-interactive p-gutter-lg flex items-center justify-between">
+          <span class="font-title text-title-md text-on-card">Le bit</span>
+          <span class="w-6 h-6 rounded-full border-2 border-border-interactive"></span>
+        </div>
+        <div class="min-h-[60px] rounded-lg bg-card border border-border-interactive p-gutter-lg flex items-center justify-between">
+          <span class="font-title text-title-md text-on-card">L&#39;octet</span>
+          <span class="w-6 h-6 rounded-full border-2 border-border-interactive"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrim Backdrop -->
+    <div aria-hidden="true" class="absolute inset-0 bg-surface/75"></div>
+
+    <!-- Bottom Sheet: Signaler une erreur -->
+    <section role="dialog" aria-modal="true" aria-labelledby="sheet-title" class="relative z-20 w-full rounded-t-xl bg-card text-on-card border-t-2 border-border-interactive px-page-margin pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-md">
+      <!-- Drag Handle -->
+      <div class="w-12 h-1.5 rounded-full bg-border-interactive/60 mx-auto" aria-hidden="true"></div>
+
+      <!-- Form State -->
+      <div id="report-form" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 id="sheet-title" class="font-headline text-headline-md text-on-card" data-design-text-token="headline-md">
+            Signaler une erreur
+          </h1>
+          <p class="font-body text-body-md text-dim-text" data-design-text-token="body-md">
+            Question n° ••••
+          </p>
+        </div>
+
+        <!-- Selectable Reason Chips -->
+        <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Motif du signalement">
+          <button type="button" aria-pressed="false" data-reason-chip class="min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change hover:border-accent-lime focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            Réponse fausse
+          </button>
+
+          <button type="button" aria-pressed="false" data-reason-chip class="min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change hover:border-accent-lime focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            Question confuse
+          </button>
+
+          <button type="button" aria-pressed="false" data-reason-chip class="min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change hover:border-accent-lime focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            Faute de frappe
+          </button>
+
+          <button type="button" aria-pressed="false" data-reason-chip class="min-h-[48px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change hover:border-accent-lime focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+            Autre
+          </button>
+        </div>
+
+        <!-- Optional Multiline Field + 140-char Counter -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="report-details" class="sr-only">Précisions facultatives</label>
+          <textarea id="report-details" rows="3" maxlength="140" placeholder="Dis-nous ce qui ne va pas (facultatif)" class="w-full p-gutter-md rounded-lg bg-surface text-on-surface placeholder:text-dim-text border border-border-interactive font-body text-body-lg focus:outline-none focus:border-accent-lime focus-visible:ring-2 focus-visible:ring-accent-lime resize-none"></textarea>
+          <div class="flex items-center justify-end">
+            <span id="char-counter" class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+              0 / 140
+            </span>
+          </div>
+        </div>
+
+        <!-- Actions: Envoyer + Annuler + Offline Note -->
+        <div class="flex flex-col items-center gap-gutter-sm pt-gutter-xs">
+          <!-- COMPONENT: button-primary -->
+          <button id="btn-send-report" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+            <span data-design-text-token="label-lg">Envoyer</span>
+          </button>
+
+          <a href="../lesson-question/Question.html" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-md font-label text-label-lg text-dim-text hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime rounded-md">
+            <span data-design-text-token="label-lg">Annuler</span>
+          </a>
+
+          <p class="font-body text-body-md text-dim-text text-center" data-design-text-token="body-md">
+            Envoyé dès que tu as internet
+          </p>
+        </div>
+      </div>
+
+      <!-- Confirmation State (shown after tapping Envoyer) -->
+      <div id="report-confirmation" hidden role="status" aria-live="polite" class="py-gutter-lg flex flex-col items-center text-center gap-gutter-lg">
+        <div class="w-16 h-16 rounded-full bg-success-surface border border-success text-success flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <p class="font-headline text-headline-md text-on-card" data-design-text-token="headline-md">
+          Merci, on vérifie
+        </p>
+
+        <a href="../lesson-question/Question.html" class="w-full inline-flex items-center justify-center min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Continuer</span>
+        </a>
+      </div>
+
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('[data-reason-chip]');
+      const textarea = document.getElementById('report-details');
+      const counter = document.getElementById('char-counter');
+      const btnSend = document.getElementById('btn-send-report');
+      const formEl = document.getElementById('report-form');
+      const confirmEl = document.getElementById('report-confirmation');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const pressed = chip.getAttribute('aria-pressed') === 'true';
+          const next = !pressed;
+          chip.setAttribute('aria-pressed', String(next));
+          if (next) {
+            chip.classList.remove('bg-surface', 'text-on-surface', 'border', 'border-border-interactive');
+            chip.classList.add('bg-brand-indigo', 'text-on-brand-indigo', 'border-2', 'border-accent-lime');
+          } else {
+            chip.classList.remove('bg-brand-indigo', 'text-on-brand-indigo', 'border-2', 'border-accent-lime');
+            chip.classList.add('bg-surface', 'text-on-surface', 'border', 'border-border-interactive');
+          }
+        });
+      });
+
+      textarea.addEventListener('input', () => {
+        counter.textContent = textarea.value.length + ' / 140';
+      });
+
+      btnSend.addEventListener('click', () => {
+        formEl.hidden = true;
+        confirmEl.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

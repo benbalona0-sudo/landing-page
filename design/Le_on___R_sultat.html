@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leçon terminée ! — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between gap-gutter-xl bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+
+    <!-- Top Celebration Header: Lime Glowing Lightbulb + Title -->
+    <header class="flex flex-col items-center text-center gap-gutter-md pt-gutter-sm">
+      <div class="w-20 h-20 rounded-xl bg-brand-indigo flex items-center justify-center shrink-0" aria-hidden="true">
+        <svg class="w-12 h-12 text-accent-lime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18h6"></path>
+          <path d="M10 22h4"></path>
+          <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+          <path d="M12 1v1M4.2 3.2l.8.8M19.8 3.2l-.8.8M1 10h1M22 10h1"></path>
+        </svg>
+      </div>
+      <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+        Leçon terminée !
+      </h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- 3 Stat Cards (0 values, room for up to 3 digits) -->
+      <section aria-label="Résultats de la leçon" class="grid grid-cols-3 gap-gutter-sm items-stretch">
+        <article class="h-full rounded-lg bg-card text-on-card border border-border-interactive p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-xs min-w-0">
+          <span class="font-headline text-headline-md text-accent-lime tabular-nums" data-design-text-token="headline-md">+0</span>
+          <span class="font-body text-body-md text-dim-text text-balance" data-design-text-token="body-md">XP gagnés</span>
+        </article>
+
+        <article class="h-full rounded-lg bg-card text-on-card border border-border-interactive p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-xs min-w-0">
+          <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">0</span>
+          <span class="font-body text-body-md text-dim-text text-balance" data-design-text-token="body-md">Réponses justes</span>
+        </article>
+
+        <article class="h-full rounded-lg bg-card text-on-card border border-border-interactive p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-xs min-w-0">
+          <span class="font-headline text-headline-md text-accent-lime tabular-nums" data-design-text-token="headline-md">0 jour</span>
+          <span class="font-body text-body-md text-dim-text text-balance" data-design-text-token="body-md">Série</span>
+        </article>
+      </section>
+
+      <!-- Daily Goal Card: Ton objectif du jour (0 / 2 ring) -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-brand-indigo text-on-brand-indigo p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-md text-on-brand-indigo" data-design-text-token="title-md">
+            Ton objectif du jour
+          </h2>
+          <p class="font-body text-body-md text-dim-text tabular-nums" data-design-text-token="body-md">
+            0 / 2 leçons aujourd&#39;hui
+          </p>
+        </div>
+
+        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="2" aria-label="Objectif du jour : 0 sur 2">
+          <svg class="w-16 h-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" class="text-surface"></circle>
+            <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="163.36" class="text-accent-lime"></circle>
+          </svg>
+          <span class="absolute font-label text-label-md text-on-brand-indigo tabular-nums" data-design-text-token="label-md">0 / 2</span>
+        </div>
+      </article>
+
+      <!-- Spaced Repetition Note -->
+      <p class="font-body text-body-md text-dim-text text-center text-pretty" data-design-text-token="body-md">
+        Les questions ratées reviendront plus tard
+      </p>
+
+      <!-- Primary & Secondary Actions -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <a href="../parcours/Parcours.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+          <span data-design-text-token="label-lg">Continuer</span>
+        </a>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <span data-design-text-token="label-lg">Revoir mes erreurs</span>
+        </button>
+      </div>
+
+      <!-- Variant Card: Free Daily Limit Reached -->
+      <section aria-label="Variante : limite gratuite atteinte" class="pt-gutter-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-dim-text" data-design-text-token="label-md">
+          Variante · Limite quotidienne atteinte
+        </span>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-md bg-surface text-warning flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <p class="font-body text-body-lg text-on-card text-pretty" data-design-text-token="body-lg">
+              Tu as utilisé tes 2 séances gratuites. Reviens demain ou passe à Lumo Plus
+            </p>
+          </div>
+
+          <footer>
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-lg bg-surface text-on-surface border border-border-interactive font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-brand-indigo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+              <span data-design-text-token="label-lg">Voir Lumo Plus</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

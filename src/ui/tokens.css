@@ -1,0 +1,97 @@
+:root,
+[data-theme="dark"] {
+  --color-surface: #0F172A;
+  --color-on-surface: #F1F5F9;
+  --color-card: #1E293B;
+  --color-on-card: #F1F5F9;
+  --color-brand-indigo: #312E81;
+  --color-on-brand-indigo: #F1F5F9;
+  --color-brand-muted: #CBD5E1;
+  --color-accent-lime: #A3E635;
+  --color-on-accent-lime: #0F172A;
+  --color-accent-text: #A3E635;
+  --color-dim-text: #A8B5C9;
+  --color-border-interactive: #94A3B8;
+  --color-success: #4ADE80;
+  --color-on-success: #0F172A;
+  --color-success-surface: #0F2A1E;
+  --color-on-success-surface: #F1F5F9;
+  --color-error: #F87171;
+  --color-on-error: #0F172A;
+  --color-error-surface: #2A1215;
+  --color-on-error-surface: #F1F5F9;
+  --color-code-surface: #020617;
+  --color-on-code-surface: #F1F5F9;
+  --color-warning: #FBBF24;
+  --color-on-warning: #0F172A;
+}
+
+[data-theme="light"] {
+  --color-surface: #F1F5F9;
+  --color-on-surface: #0F172A;
+  --color-card: #FFFFFF;
+  --color-on-card: #0F172A;
+  --color-brand-indigo: #312E81;
+  --color-on-brand-indigo: #F8FAFC;
+  --color-brand-muted: #CBD5E1;
+  --color-accent-lime: #A3E635;
+  --color-on-accent-lime: #0F172A;
+  --color-accent-text: #3F6212;
+  --color-dim-text: #475569;
+  --color-border-interactive: #94A3B8;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-surface: #DCFCE7;
+  --color-on-success-surface: #14532D;
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+  --color-error-surface: #FEE2E2;
+  --color-on-error-surface: #7F1D1D;
+  --color-code-surface: #0F172A;
+  --color-on-code-surface: #F8FAFC;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+}
+
+@theme inline {
+  --color-surface: var(--color-surface);
+  --color-on-surface: var(--color-on-surface);
+  --color-card: var(--color-card);
+  --color-on-card: var(--color-on-card);
+  --color-brand-indigo: var(--color-brand-indigo);
+  --color-on-brand-indigo: var(--color-on-brand-indigo);
+  --color-brand-muted: var(--color-brand-muted);
+  --color-accent-lime: var(--color-accent-lime);
+  --color-on-accent-lime: var(--color-on-accent-lime);
+  --color-accent-text: var(--color-accent-text);
+  --color-dim-text: var(--color-dim-text);
+  --color-border-interactive: var(--color-border-interactive);
+  --color-success: var(--color-success);
+  --color-on-success: var(--color-on-success);
+  --color-success-surface: var(--color-success-surface);
+  --color-on-success-surface: var(--color-on-success-surface);
+  --color-error: var(--color-error);
+  --color-on-error: var(--color-on-error);
+  --color-error-surface: var(--color-error-surface);
+  --color-on-error-surface: var(--color-on-error-surface);
+  --color-code-surface: var(--color-code-surface);
+  --color-on-code-surface: var(--color-on-code-surface);
+  --color-warning: var(--color-warning);
+  --color-on-warning: var(--color-on-warning);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 16px;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

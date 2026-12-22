@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ton niveau en informatique ? — Lumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78b5a5d2d651c119===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F172A',
+        'on-surface': '#F1F5F9',
+        'card': '#1E293B',
+        'on-card': '#F1F5F9',
+        'brand-indigo': '#312E81',
+        'on-brand-indigo': '#F1F5F9',
+        'accent-lime': '#A3E635',
+        'on-accent-lime': '#0F172A',
+        'dim-text': '#A8B5C9',
+        'border-interactive': '#94A3B8',
+        'success': '#4ADE80',
+        'on-success': '#0F172A',
+        'success-surface': '#0F2A1E',
+        'on-success-surface': '#F1F5F9',
+        'error': '#F87171',
+        'on-error': '#0F172A',
+        'error-surface': '#2A1215',
+        'on-error-surface': '#F1F5F9',
+        'code-surface': '#020617',
+        'on-code-surface': '#F1F5F9',
+        'warning': '#FBBF24',
+        'on-warning': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between gap-gutter-lg bg-surface text-on-surface max-w-md mx-auto px-page-margin py-gutter-xl">
+
+    <!-- Top: 4-dot Progress Indicator (3rd dot active) -->
+    <header class="flex items-center justify-between pt-gutter-xs">
+      <div class="flex items-center gap-gutter-sm" role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="4" aria-label="Étape 3 sur 4">
+        <span class="w-2.5 h-2.5 rounded-full bg-border-interactive"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-border-interactive"></span>
+        <span class="w-8 h-2.5 rounded-full bg-accent-lime" aria-current="step"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-card border border-border-interactive"></span>
+      </div>
+      <span class="font-label text-label-lg text-dim-text tabular-nums" data-design-text-token="label-lg">3 / 4</span>
+    </header>
+
+    <!-- Main: Heading + 3 Level Cards + Secondary Mini-test Button -->
+    <main class="flex-1 flex flex-col gap-gutter-xl pt-gutter-sm">
+      <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+        Ton niveau en informatique ?
+      </h1>
+
+      <div class="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Choix du niveau en informatique">
+
+        <!-- Card 1: Débutant (Selected by default) -->
+        <button type="button" role="radio" aria-checked="true" data-level-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-lg bg-card text-on-card border-2 border-accent-lime p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-brand-indigo text-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+                <line x1="12" y1="20" x2="12" y2="18" opacity="0.35"></line>
+                <line x1="18" y1="20" x2="18" y2="18" opacity="0.35"></line>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Débutant</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Je découvre</span>
+            </div>
+          </div>
+
+          <span data-level-check class="w-7 h-7 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </button>
+
+        <!-- Card 2: Intermédiaire -->
+        <button type="button" role="radio" aria-checked="false" data-level-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-surface text-on-card flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+                <line x1="12" y1="20" x2="12" y2="10"></line>
+                <line x1="18" y1="20" x2="18" y2="18" opacity="0.35"></line>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Intermédiaire</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">J&#39;ai les bases</span>
+            </div>
+          </div>
+
+          <span data-level-check class="hidden w-7 h-7 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </button>
+
+        <!-- Card 3: Avancé -->
+        <button type="button" role="radio" aria-checked="false" data-level-card data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-lg bg-card text-on-card border border-border-interactive p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-surface text-on-card flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+                <line x1="12" y1="20" x2="12" y2="10"></line>
+                <line x1="18" y1="20" x2="18" y2="5"></line>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-card" data-design-text-token="title-md">Avancé</span>
+              <span class="font-body text-body-md text-dim-text" data-design-text-token="body-md">Je veux m&#39;entraîner à fond</span>
+            </div>
+          </div>
+
+          <span data-level-check class="hidden w-7 h-7 rounded-full bg-accent-lime text-on-accent-lime flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </button>
+
+      </div>
+
+      <!-- Secondary Outlined Button: Mini-test de 5 questions -->
+      <!-- COMPONENT: button-secondary -->
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-md rounded-lg bg-card text-on-card border border-border-interactive font-label text-label-lg text-center text-balance transition-colors duration-state-change ease-state-change hover:bg-surface active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime">
+        <span data-design-text-token="label-lg">Faire un mini-test de 5 questions pour m&#39;aider à choisir</span>
+      </button>
+    </main>
+
+    <!-- Bottom: Primary Lime CTA + Retour link -->
+    <footer class="flex flex-col items-center gap-gutter-sm pt-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl rounded-lg bg-accent-lime text-on-accent-lime font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-surface">
+        <span data-design-text-token="label-lg">Continuer</span>
+      </button>
+
+      <a href="../onboarding-track/Filiere.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg font-label text-label-lg text-dim-text hover:text-on-surface underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+        <span data-design-text-token="label-lg">Retour</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('[data-level-card]');
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          cards.forEach(function (other) {
+            other.setAttribute('aria-checked', 'false');
+            other.classList.remove('border-2', 'border-accent-lime');
+            other.classList.add('border', 'border-border-interactive');
+            var otherCheck = other.querySelector('[data-level-check]');
+            if (otherCheck) otherCheck.classList.add('hidden');
+          });
+          card.setAttribute('aria-checked', 'true');
+          card.classList.remove('border', 'border-border-interactive');
+          card.classList.add('border-2', 'border-accent-lime');
+          var check = card.querySelector('[data-level-check]');
+          if (check) check.classList.remove('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,45 @@
+# 40 canary question IDs from public/content/informatique/*.json (IDs only, no content text)
+# culture.json (10)
+info-041-en2fr
+info-053-fr2en
+info-063-fr2en
+info-074-typed
+info-085-typed
+info-094-en2fr
+info-105-order
+info-186-typed
+info-197-order
+info-209-order
+# logique.json (10)
+boole-gate-or-01
+info-004-en2fr
+info-008-en2fr
+info-012-en2fr
+info-015-en2fr
+info-019-en2fr
+info-023-en2fr
+info-015-pairs-module-2
+info-030-en2fr
+info-034-fr2en
+# python.json (10)
+info-143-order
+info-151-en2fr
+info-158-fr2en
+info-164-en2fr
+info-171-fr2en
+info-108-typed
+info-116-en2fr
+info-123-fr2en
+info-129-en2fr
+info-136-fr2en
+# web.json (10)
+info-248-fr2en
+info-256-en2fr
+info-263-en2fr
+info-269-order
+info-277-fr2en
+info-215-fr2en
+info-222-fr2en
+info-276-pairs-module-2
+info-234-fr2en
+info-241-fr2en

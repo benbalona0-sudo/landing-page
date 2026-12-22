@@ -1,0 +1,5721 @@
+{
+  "track": "informatique",
+  "axis": "web",
+  "version": 3,
+  "questions": [
+    {
+      "id": "demo-web-01",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "web",
+        "html",
+        "structure"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "À quoi sert le langage HTML sur le Web ?",
+      "choices": [
+        "À structurer le contenu d'une page",
+        "À chiffrer les mots de passe",
+        "À exécuter des scripts Python",
+        "À administrer une base de données"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "HTML décrit la structure du contenu d'une page web (titres, paragraphes, listes, liens).",
+      "demo": true
+    },
+    {
+      "id": "demo-web-02",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "web",
+        "html",
+        "balises"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quelle est la balise HTML du titre principal d'une page ?",
+      "choices": [
+        "p",
+        "h1",
+        "div",
+        "span"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "La balise h1 représente le titre principal de plus haut niveau dans une page HTML.",
+      "demo": true
+    },
+    {
+      "id": "demo-web-03",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "web",
+        "css",
+        "style"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quel langage décrit l'apparence d'une page web ?",
+      "choices": [
+        "SQL",
+        "CSS",
+        "JSON",
+        "Python"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "CSS définit le style visuel d'une page : couleurs, polices, marges et disposition.",
+      "demo": true
+    },
+    {
+      "id": "info-246-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « computer network » ?",
+      "choices": [
+        "réseau informatique",
+        "modem",
+        "paquet",
+        "adresse IP"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« computer network » = réseau informatique. Ensemble d'appareils reliés pour échanger des données.",
+      "englishTerm": "computer network",
+      "audioText": "computer network"
+    },
+    {
+      "id": "info-246-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réseau informatique » en anglais ?",
+      "choices": [
+        "computer network",
+        "computer science",
+        "byte",
+        "decimal system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « computer network » (réseau informatique). Ensemble d'appareils reliés pour échanger des données.",
+      "englishTerm": "computer network",
+      "audioText": "computer network",
+      "hint": "Ensemble d'appareils reliés pour échanger des données."
+    },
+    {
+      "id": "info-246-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « réseau informatique » se dit : computer ___.",
+      "accepted_answers": [
+        "network",
+        "computer network"
+      ],
+      "explanation_fr": "« réseau informatique » se dit « computer network ». Ensemble d'appareils reliés pour échanger des données.",
+      "englishTerm": "computer network",
+      "audioText": "computer network",
+      "hint": "Ensemble d'appareils reliés pour échanger des données."
+    },
+    {
+      "id": "info-247-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Internet » ?",
+      "choices": [
+        "Internet",
+        "IPv4",
+        "DNS",
+        "TCP"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Internet » = Internet. Réseau mondial formé de réseaux interconnectés qui utilisent les protocoles TCP/IP.",
+      "englishTerm": "Internet",
+      "audioText": "Internet"
+    },
+    {
+      "id": "info-247-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « Internet » en anglais ?",
+      "choices": [
+        "Internet",
+        "hexadecimal system",
+        "most significant bit",
+        "integer"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Internet » (Internet). Réseau mondial formé de réseaux interconnectés qui utilisent les protocoles TCP/IP.",
+      "englishTerm": "Internet",
+      "audioText": "Internet",
+      "hint": "Réseau mondial formé de réseaux interconnectés qui utilisent les protocoles TCP/IP."
+    },
+    {
+      "id": "info-247-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Internet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Internet"
+      ],
+      "explanation_fr": "« Internet » = « Internet ». Réseau mondial formé de réseaux interconnectés qui utilisent les protocoles TCP/IP.",
+      "englishTerm": "Internet",
+      "audioText": "Internet",
+      "hint": "Réseau mondial formé de réseaux interconnectés qui utilisent les protocoles TCP/IP."
+    },
+    {
+      "id": "info-248-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « local area network (LAN) » ?",
+      "choices": [
+        "réseau local",
+        "informatique",
+        "octet",
+        "système décimal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« local area network (LAN) » = réseau local. Réseau couvrant une zone limitée, comme une maison ou un bâtiment.",
+      "englishTerm": "local area network (LAN)",
+      "audioText": "local area network (LAN)"
+    },
+    {
+      "id": "info-248-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réseau local » en anglais ?",
+      "choices": [
+        "local area network (LAN)",
+        "floating-point number",
+        "string",
+        "Unicode"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « local area network (LAN) » (réseau local). Réseau couvrant une zone limitée, comme une maison ou un bâtiment.",
+      "englishTerm": "local area network (LAN)",
+      "audioText": "local area network (LAN)",
+      "hint": "Réseau couvrant une zone limitée, comme une maison ou un bâtiment."
+    },
+    {
+      "id": "info-249-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « wide area network (WAN) » ?",
+      "choices": [
+        "réseau étendu",
+        "système hexadécimal",
+        "bit de poids fort",
+        "nombre entier"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« wide area network (WAN) » = réseau étendu. Réseau couvrant une grande zone géographique.",
+      "englishTerm": "wide area network (WAN)",
+      "audioText": "wide area network (WAN)"
+    },
+    {
+      "id": "info-249-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réseau étendu » en anglais ?",
+      "choices": [
+        "wide area network (WAN)",
+        "UTF-8",
+        "megabyte",
+        "logic gate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « wide area network (WAN) » (réseau étendu). Réseau couvrant une grande zone géographique.",
+      "englishTerm": "wide area network (WAN)",
+      "audioText": "wide area network (WAN)",
+      "hint": "Réseau couvrant une grande zone géographique."
+    },
+    {
+      "id": "info-250-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Wi-Fi » ?",
+      "choices": [
+        "Wi-Fi",
+        "nombre à virgule flottante",
+        "chaîne de caractères",
+        "Unicode"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Wi-Fi » = Wi-Fi. Technologie de réseau local sans fil fondée sur les normes IEEE 802.11.",
+      "englishTerm": "Wi-Fi",
+      "audioText": "Wi-Fi"
+    },
+    {
+      "id": "info-250-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « Wi-Fi » en anglais ?",
+      "choices": [
+        "Wi-Fi",
+        "AND operator",
+        "exclusive OR (XOR)",
+        "data compression"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Wi-Fi » (Wi-Fi). Technologie de réseau local sans fil fondée sur les normes IEEE 802.11.",
+      "englishTerm": "Wi-Fi",
+      "audioText": "Wi-Fi",
+      "hint": "Technologie de réseau local sans fil fondée sur les normes IEEE 802.11."
+    },
+    {
+      "id": "info-250-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Wi-Fi",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Wi-Fi"
+      ],
+      "explanation_fr": "« Wi-Fi » = « Wi-Fi ». Technologie de réseau local sans fil fondée sur les normes IEEE 802.11.",
+      "englishTerm": "Wi-Fi",
+      "audioText": "Wi-Fi",
+      "hint": "Technologie de réseau local sans fil fondée sur les normes IEEE 802.11."
+    },
+    {
+      "id": "info-251-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Ethernet » ?",
+      "choices": [
+        "Ethernet",
+        "UTF-8",
+        "mégaoctet",
+        "porte logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Ethernet » = Ethernet. Famille de technologies de réseau filaire, très utilisée dans les réseaux locaux.",
+      "englishTerm": "Ethernet",
+      "audioText": "Ethernet"
+    },
+    {
+      "id": "info-251-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « Ethernet » en anglais ?",
+      "choices": [
+        "Ethernet",
+        "computer",
+        "core",
+        "register"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Ethernet » (Ethernet). Famille de technologies de réseau filaire, très utilisée dans les réseaux locaux.",
+      "englishTerm": "Ethernet",
+      "audioText": "Ethernet",
+      "hint": "Famille de technologies de réseau filaire, très utilisée dans les réseaux locaux."
+    },
+    {
+      "id": "info-251-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Ethernet",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Ethernet"
+      ],
+      "explanation_fr": "« Ethernet » = « Ethernet ». Famille de technologies de réseau filaire, très utilisée dans les réseaux locaux.",
+      "englishTerm": "Ethernet",
+      "audioText": "Ethernet",
+      "hint": "Famille de technologies de réseau filaire, très utilisée dans les réseaux locaux."
+    },
+    {
+      "id": "info-252-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « router » ?",
+      "choices": [
+        "routeur",
+        "opérateur ET",
+        "OU exclusif",
+        "compression de données"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« router » = routeur. Appareil qui achemine des paquets entre des réseaux.",
+      "englishTerm": "router",
+      "audioText": "router"
+    },
+    {
+      "id": "info-252-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « routeur » en anglais ?",
+      "choices": [
+        "router",
+        "cache memory",
+        "volatile memory",
+        "solid-state drive (SSD)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « router » (routeur). Appareil qui achemine des paquets entre des réseaux.",
+      "englishTerm": "router",
+      "audioText": "router",
+      "hint": "Appareil qui achemine des paquets entre des réseaux."
+    },
+    {
+      "id": "info-252-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "routeur",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "router"
+      ],
+      "explanation_fr": "« routeur » = « router ». Appareil qui achemine des paquets entre des réseaux.",
+      "englishTerm": "router",
+      "audioText": "router",
+      "hint": "Appareil qui achemine des paquets entre des réseaux."
+    },
+    {
+      "id": "info-253-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « network switch » ?",
+      "choices": [
+        "commutateur",
+        "ordinateur",
+        "cœur",
+        "registre"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« network switch » = commutateur. Appareil qui relie des machines d'un réseau local et transmet les trames vers leur destination.",
+      "englishTerm": "network switch",
+      "audioText": "network switch"
+    },
+    {
+      "id": "info-253-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « commutateur » en anglais ?",
+      "choices": [
+        "network switch",
+        "motherboard",
+        "graphics processing unit (GPU)",
+        "peripheral"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « network switch » (commutateur). Appareil qui relie des machines d'un réseau local et transmet les trames vers leur destination.",
+      "englishTerm": "network switch",
+      "audioText": "network switch",
+      "hint": "Appareil qui relie des machines d'un réseau local et transmet les trames vers leur destination."
+    },
+    {
+      "id": "info-253-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "commutateur",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "network switch"
+      ],
+      "explanation_fr": "« commutateur » se dit « network switch ». Appareil qui relie des machines d'un réseau local et transmet les trames vers leur destination.",
+      "englishTerm": "network switch",
+      "audioText": "network switch",
+      "hint": "Appareil qui relie des machines d'un réseau local et transmet les trames vers leur destination."
+    },
+    {
+      "id": "info-254-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « modem » ?",
+      "choices": [
+        "modem",
+        "mémoire cache",
+        "mémoire volatile",
+        "disque SSD"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« modem » = modem. Appareil qui convertit les signaux pour transmettre des données numériques sur une ligne de communication.",
+      "englishTerm": "modem",
+      "audioText": "modem"
+    },
+    {
+      "id": "info-254-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « modem » en anglais ?",
+      "choices": [
+        "modem",
+        "input device",
+        "mouse",
+        "scanner"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « modem » (modem). Appareil qui convertit les signaux pour transmettre des données numériques sur une ligne de communication.",
+      "englishTerm": "modem",
+      "audioText": "modem",
+      "hint": "Appareil qui convertit les signaux pour transmettre des données numériques sur une ligne de communication."
+    },
+    {
+      "id": "info-254-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "modem",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "modem"
+      ],
+      "explanation_fr": "« modem » = « modem ». Appareil qui convertit les signaux pour transmettre des données numériques sur une ligne de communication.",
+      "englishTerm": "modem",
+      "audioText": "modem",
+      "hint": "Appareil qui convertit les signaux pour transmettre des données numériques sur une ligne de communication."
+    },
+    {
+      "id": "info-255-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « bandwidth » ?",
+      "choices": [
+        "bande passante",
+        "carte mère",
+        "processeur graphique",
+        "périphérique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« bandwidth » = bande passante. En réseau, quantité maximale de données transmissibles par unité de temps.",
+      "englishTerm": "bandwidth",
+      "audioText": "bandwidth"
+    },
+    {
+      "id": "info-255-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « bande passante » en anglais ?",
+      "choices": [
+        "bandwidth",
+        "port",
+        "instruction set",
+        "embedded system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « bandwidth » (bande passante). En réseau, quantité maximale de données transmissibles par unité de temps.",
+      "englishTerm": "bandwidth",
+      "audioText": "bandwidth",
+      "hint": "En réseau, quantité maximale de données transmissibles par unité de temps."
+    },
+    {
+      "id": "info-255-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "bandwidth",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "bande passante"
+      ],
+      "explanation_fr": "« bande passante » = « bandwidth ». En réseau, quantité maximale de données transmissibles par unité de temps.",
+      "englishTerm": "bandwidth",
+      "audioText": "bandwidth",
+      "hint": "En réseau, quantité maximale de données transmissibles par unité de temps."
+    },
+    {
+      "id": "info-256-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « latency » ?",
+      "choices": [
+        "latence",
+        "périphérique d'entrée",
+        "souris",
+        "numériseur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« latency » = latence. Délai entre l'émission d'une demande ou d'une donnée et sa réception ou sa réponse.",
+      "englishTerm": "latency",
+      "audioText": "latency"
+    },
+    {
+      "id": "info-256-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « latence » en anglais ?",
+      "choices": [
+        "latency",
+        "operating system",
+        "application",
+        "multitasking"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « latency » (latence). Délai entre l'émission d'une demande ou d'une donnée et sa réception ou sa réponse.",
+      "englishTerm": "latency",
+      "audioText": "latency",
+      "hint": "Délai entre l'émission d'une demande ou d'une donnée et sa réception ou sa réponse."
+    },
+    {
+      "id": "info-256-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "latence",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "latency"
+      ],
+      "explanation_fr": "« latence » = « latency ». Délai entre l'émission d'une demande ou d'une donnée et sa réception ou sa réponse.",
+      "englishTerm": "latency",
+      "audioText": "latency",
+      "hint": "Délai entre l'émission d'une demande ou d'une donnée et sa réception ou sa réponse."
+    },
+    {
+      "id": "info-257-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « packet » ?",
+      "choices": [
+        "paquet",
+        "port",
+        "jeu d'instructions",
+        "système embarqué"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« packet » = paquet. Bloc de données accompagné d'informations d'acheminement, transmis sur un réseau.",
+      "englishTerm": "packet",
+      "audioText": "packet"
+    },
+    {
+      "id": "info-257-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « paquet » en anglais ?",
+      "choices": [
+        "packet",
+        "scheduler",
+        "device driver",
+        "paging"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « packet » (paquet). Bloc de données accompagné d'informations d'acheminement, transmis sur un réseau.",
+      "englishTerm": "packet",
+      "audioText": "packet",
+      "hint": "Bloc de données accompagné d'informations d'acheminement, transmis sur un réseau."
+    },
+    {
+      "id": "info-257-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "paquet",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "packet"
+      ],
+      "explanation_fr": "« paquet » = « packet ». Bloc de données accompagné d'informations d'acheminement, transmis sur un réseau.",
+      "englishTerm": "packet",
+      "audioText": "packet",
+      "hint": "Bloc de données accompagné d'informations d'acheminement, transmis sur un réseau."
+    },
+    {
+      "id": "info-258-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « protocol » ?",
+      "choices": [
+        "protocole",
+        "système d'exploitation",
+        "application",
+        "multitâche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« protocol » = protocole. Ensemble de règles qui régissent la communication entre des machines ou des programmes.",
+      "englishTerm": "protocol",
+      "audioText": "protocol"
+    },
+    {
+      "id": "info-258-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « protocole » en anglais ?",
+      "choices": [
+        "protocol",
+        "deadlock",
+        "directory tree",
+        "file system"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « protocol » (protocole). Ensemble de règles qui régissent la communication entre des machines ou des programmes.",
+      "englishTerm": "protocol",
+      "audioText": "protocol",
+      "hint": "Ensemble de règles qui régissent la communication entre des machines ou des programmes."
+    },
+    {
+      "id": "info-258-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "protocol",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "protocole"
+      ],
+      "explanation_fr": "« protocole » = « protocol ». Ensemble de règles qui régissent la communication entre des machines ou des programmes.",
+      "englishTerm": "protocol",
+      "audioText": "protocol",
+      "hint": "Ensemble de règles qui régissent la communication entre des machines ou des programmes."
+    },
+    {
+      "id": "info-259-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « OSI model » ?",
+      "choices": [
+        "modèle OSI",
+        "ordonnanceur",
+        "pilote",
+        "pagination"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« OSI model » = modèle OSI. Modèle de référence qui décrit les communications en réseau en sept couches.",
+      "englishTerm": "OSI model",
+      "audioText": "OSI model"
+    },
+    {
+      "id": "info-259-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « modèle OSI » en anglais ?",
+      "choices": [
+        "OSI model",
+        "partition",
+        "command-line interface (CLI)",
+        "administrator"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « OSI model » (modèle OSI). Modèle de référence qui décrit les communications en réseau en sept couches.",
+      "englishTerm": "OSI model",
+      "audioText": "OSI model",
+      "hint": "Modèle de référence qui décrit les communications en réseau en sept couches."
+    },
+    {
+      "id": "info-259-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « modèle OSI » se dit : OSI ___.",
+      "accepted_answers": [
+        "model",
+        "OSI model"
+      ],
+      "explanation_fr": "« modèle OSI » se dit « OSI model ». Modèle de référence qui décrit les communications en réseau en sept couches.",
+      "englishTerm": "OSI model",
+      "audioText": "OSI model",
+      "hint": "Modèle de référence qui décrit les communications en réseau en sept couches."
+    },
+    {
+      "id": "info-260-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « IP address » ?",
+      "choices": [
+        "adresse IP",
+        "interblocage",
+        "arborescence",
+        "système de fichiers"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« IP address » = adresse IP. Adresse numérique qui identifie une interface sur un réseau utilisant le protocole IP.",
+      "englishTerm": "IP address",
+      "audioText": "IP address"
+    },
+    {
+      "id": "info-260-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « adresse IP » en anglais ?",
+      "choices": [
+        "IP address",
+        "permissions",
+        "backup",
+        "package manager"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « IP address » (adresse IP). Adresse numérique qui identifie une interface sur un réseau utilisant le protocole IP.",
+      "englishTerm": "IP address",
+      "audioText": "IP address",
+      "hint": "Adresse numérique qui identifie une interface sur un réseau utilisant le protocole IP."
+    },
+    {
+      "id": "info-260-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "adresse IP",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "IP address"
+      ],
+      "explanation_fr": "« adresse IP » se dit « IP address ». Adresse numérique qui identifie une interface sur un réseau utilisant le protocole IP.",
+      "englishTerm": "IP address",
+      "audioText": "IP address",
+      "hint": "Adresse numérique qui identifie une interface sur un réseau utilisant le protocole IP."
+    },
+    {
+      "id": "info-261-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « IPv4 » ?",
+      "choices": [
+        "IPv4",
+        "partition",
+        "interface en ligne de commande",
+        "administrateur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« IPv4 » = IPv4. Version du protocole IP dont les adresses comptent 32 bits.",
+      "englishTerm": "IPv4",
+      "audioText": "IPv4"
+    },
+    {
+      "id": "info-261-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « IPv4 » en anglais ?",
+      "choices": [
+        "IPv4",
+        "algorithm",
+        "data structure",
+        "linked list"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « IPv4 » (IPv4). Version du protocole IP dont les adresses comptent 32 bits.",
+      "englishTerm": "IPv4",
+      "audioText": "IPv4",
+      "hint": "Version du protocole IP dont les adresses comptent 32 bits."
+    },
+    {
+      "id": "info-261-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "IPv4",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "IPv4"
+      ],
+      "explanation_fr": "« IPv4 » = « IPv4 ». Version du protocole IP dont les adresses comptent 32 bits.",
+      "englishTerm": "IPv4",
+      "audioText": "IPv4",
+      "hint": "Version du protocole IP dont les adresses comptent 32 bits."
+    },
+    {
+      "id": "info-262-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « IPv6 » ?",
+      "choices": [
+        "IPv6",
+        "droits d'accès",
+        "sauvegarde",
+        "gestionnaire de paquets"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« IPv6 » = IPv6. Version du protocole IP dont les adresses comptent 128 bits.",
+      "englishTerm": "IPv6",
+      "audioText": "IPv6"
+    },
+    {
+      "id": "info-262-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « IPv6 » en anglais ?",
+      "choices": [
+        "IPv6",
+        "stack",
+        "hash table",
+        "node"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « IPv6 » (IPv6). Version du protocole IP dont les adresses comptent 128 bits.",
+      "englishTerm": "IPv6",
+      "audioText": "IPv6",
+      "hint": "Version du protocole IP dont les adresses comptent 128 bits."
+    },
+    {
+      "id": "info-262-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "IPv6",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "IPv6"
+      ],
+      "explanation_fr": "« IPv6 » = « IPv6 ». Version du protocole IP dont les adresses comptent 128 bits.",
+      "englishTerm": "IPv6",
+      "audioText": "IPv6",
+      "hint": "Version du protocole IP dont les adresses comptent 128 bits."
+    },
+    {
+      "id": "info-263-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « MAC address » ?",
+      "choices": [
+        "adresse MAC",
+        "algorithme",
+        "structure de données",
+        "liste chaînée"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« MAC address » = adresse MAC. Identifiant d'une interface réseau, utilisé au niveau de la liaison de données, souvent sur 48 bits.",
+      "englishTerm": "MAC address",
+      "audioText": "MAC address"
+    },
+    {
+      "id": "info-263-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « adresse MAC » en anglais ?",
+      "choices": [
+        "MAC address",
+        "root",
+        "binary search tree",
+        "breadth-first search (BFS)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « MAC address » (adresse MAC). Identifiant d'une interface réseau, utilisé au niveau de la liaison de données, souvent sur 48 bits.",
+      "englishTerm": "MAC address",
+      "audioText": "MAC address",
+      "hint": "Identifiant d'une interface réseau, utilisé au niveau de la liaison de données, souvent sur 48 bits."
+    },
+    {
+      "id": "info-263-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « adresse MAC » se dit : MAC ___.",
+      "accepted_answers": [
+        "address",
+        "MAC address"
+      ],
+      "explanation_fr": "« adresse MAC » se dit « MAC address ». Identifiant d'une interface réseau, utilisé au niveau de la liaison de données, souvent sur 48 bits.",
+      "englishTerm": "MAC address",
+      "audioText": "MAC address",
+      "hint": "Identifiant d'une interface réseau, utilisé au niveau de la liaison de données, souvent sur 48 bits."
+    },
+    {
+      "id": "info-264-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Domain Name System (DNS) » ?",
+      "choices": [
+        "DNS",
+        "pile",
+        "table de hachage",
+        "nœud"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Domain Name System (DNS) » = DNS. Système qui associe des noms de domaine à des informations comme des adresses IP.",
+      "englishTerm": "Domain Name System (DNS)",
+      "audioText": "Domain Name System (DNS)"
+    },
+    {
+      "id": "info-264-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « DNS » en anglais ?",
+      "choices": [
+        "Domain Name System (DNS)",
+        "depth-first search (DFS)",
+        "sorting",
+        "selection sort"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Domain Name System (DNS) » (DNS). Système qui associe des noms de domaine à des informations comme des adresses IP.",
+      "englishTerm": "Domain Name System (DNS)",
+      "audioText": "Domain Name System (DNS)",
+      "hint": "Système qui associe des noms de domaine à des informations comme des adresses IP."
+    },
+    {
+      "id": "info-265-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « domain name » ?",
+      "choices": [
+        "nom de domaine",
+        "racine",
+        "arbre binaire de recherche",
+        "parcours en largeur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« domain name » = nom de domaine. Nom lisible qui identifie un domaine sur Internet.",
+      "englishTerm": "domain name",
+      "audioText": "domain name"
+    },
+    {
+      "id": "info-265-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « nom de domaine » en anglais ?",
+      "choices": [
+        "domain name",
+        "merge sort",
+        "divide and conquer",
+        "computational complexity"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « domain name » (nom de domaine). Nom lisible qui identifie un domaine sur Internet.",
+      "englishTerm": "domain name",
+      "audioText": "domain name",
+      "hint": "Nom lisible qui identifie un domaine sur Internet."
+    },
+    {
+      "id": "info-265-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "nom de domaine",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "domain name"
+      ],
+      "explanation_fr": "« nom de domaine » se dit « domain name ». Nom lisible qui identifie un domaine sur Internet.",
+      "englishTerm": "domain name",
+      "audioText": "domain name",
+      "hint": "Nom lisible qui identifie un domaine sur Internet."
+    },
+    {
+      "id": "info-266-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Dynamic Host Configuration Protocol (DHCP) » ?",
+      "choices": [
+        "DHCP",
+        "parcours en profondeur",
+        "tri",
+        "tri par sélection"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Dynamic Host Configuration Protocol (DHCP) » = DHCP. Protocole qui attribue automatiquement des paramètres réseau, dont l'adresse IP.",
+      "englishTerm": "Dynamic Host Configuration Protocol (DHCP)",
+      "audioText": "Dynamic Host Configuration Protocol (DHCP)"
+    },
+    {
+      "id": "info-266-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « DHCP » en anglais ?",
+      "choices": [
+        "Dynamic Host Configuration Protocol (DHCP)",
+        "program",
+        "syntax",
+        "variable"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Dynamic Host Configuration Protocol (DHCP) » (DHCP). Protocole qui attribue automatiquement des paramètres réseau, dont l'adresse IP.",
+      "englishTerm": "Dynamic Host Configuration Protocol (DHCP)",
+      "audioText": "Dynamic Host Configuration Protocol (DHCP)",
+      "hint": "Protocole qui attribue automatiquement des paramètres réseau, dont l'adresse IP."
+    },
+    {
+      "id": "info-267-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Transmission Control Protocol (TCP) » ?",
+      "choices": [
+        "TCP",
+        "tri fusion",
+        "diviser pour régner",
+        "complexité algorithmique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Transmission Control Protocol (TCP) » = TCP. Protocole de transport orienté connexion, qui assure une transmission fiable et ordonnée.",
+      "englishTerm": "Transmission Control Protocol (TCP)",
+      "audioText": "Transmission Control Protocol (TCP)"
+    },
+    {
+      "id": "info-267-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « TCP » en anglais ?",
+      "choices": [
+        "Transmission Control Protocol (TCP)",
+        "constant",
+        "operator",
+        "for loop"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Transmission Control Protocol (TCP) » (TCP). Protocole de transport orienté connexion, qui assure une transmission fiable et ordonnée.",
+      "englishTerm": "Transmission Control Protocol (TCP)",
+      "audioText": "Transmission Control Protocol (TCP)",
+      "hint": "Protocole de transport orienté connexion, qui assure une transmission fiable et ordonnée."
+    },
+    {
+      "id": "info-246-pairs-module-1",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « computer network » signifie « Internet ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « computer network » signifie « réseau informatique », alors que « Internet » se dit « Internet ».",
+      "englishTerm": "computer network",
+      "audioText": "computer network"
+    },
+    {
+      "id": "info-250-pairs-module-1",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « Wi-Fi » signifie « Wi-Fi ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « Wi-Fi » se traduit bien par « Wi-Fi ». (Wi-Fi = Wi-Fi · Ethernet = Ethernet · router = routeur · network switch = commutateur)",
+      "englishTerm": "Wi-Fi",
+      "audioText": "Wi-Fi"
+    },
+    {
+      "id": "info-254-pairs-module-1",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « modem » signifie « bande passante ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « modem » signifie « modem », alors que « bande passante » se dit « bandwidth ».",
+      "englishTerm": "modem",
+      "audioText": "modem"
+    },
+    {
+      "id": "info-258-pairs-module-1",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « protocol » signifie « protocole ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « protocol » se traduit bien par « protocole ». (protocol = protocole · OSI model = modèle OSI · IP address = adresse IP · IPv4 = IPv4)",
+      "englishTerm": "protocol",
+      "audioText": "protocol"
+    },
+    {
+      "id": "info-262-pairs-module-1",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « IPv6 » signifie « adresse MAC ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « IPv6 » signifie « IPv6 », alors que « adresse MAC » se dit « MAC address ».",
+      "englishTerm": "IPv6",
+      "audioText": "IPv6"
+    },
+    {
+      "id": "info-268-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « User Datagram Protocol (UDP) » ?",
+      "choices": [
+        "UDP",
+        "code d'état HTTP",
+        "JavaScript",
+        "système de gestion de base de données"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« User Datagram Protocol (UDP) » = UDP. Protocole de transport sans connexion, qui ne garantit ni la livraison ni l'ordre.",
+      "englishTerm": "User Datagram Protocol (UDP)",
+      "audioText": "User Datagram Protocol (UDP)"
+    },
+    {
+      "id": "info-268-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « UDP » en anglais ?",
+      "choices": [
+        "User Datagram Protocol (UDP)",
+        "integrity constraint",
+        "query",
+        "ORDER BY clause"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « User Datagram Protocol (UDP) » (UDP). Protocole de transport sans connexion, qui ne garantit ni la livraison ni l'ordre.",
+      "englishTerm": "User Datagram Protocol (UDP)",
+      "audioText": "User Datagram Protocol (UDP)",
+      "hint": "Protocole de transport sans connexion, qui ne garantit ni la livraison ni l'ordre."
+    },
+    {
+      "id": "info-269-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « port number » ?",
+      "choices": [
+        "numéro de port",
+        "modèle relationnel",
+        "colonne",
+        "clé étrangère"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« port number » = numéro de port. Nombre qui permet de diriger des données vers le bon service sur une machine.",
+      "englishTerm": "port number",
+      "audioText": "port number"
+    },
+    {
+      "id": "info-269-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « numéro de port » en anglais ?",
+      "choices": [
+        "port number",
+        "GROUP BY clause",
+        "data",
+        "nibble"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « port number » (numéro de port). Nombre qui permet de diriger des données vers le bon service sur une machine.",
+      "englishTerm": "port number",
+      "audioText": "port number",
+      "hint": "Nombre qui permet de diriger des données vers le bon service sur une machine."
+    },
+    {
+      "id": "info-269-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « numéro de port » se dit : port ___.",
+      "accepted_answers": [
+        "number",
+        "port number"
+      ],
+      "explanation_fr": "« numéro de port » se dit « port number ». Nombre qui permet de diriger des données vers le bon service sur une machine.",
+      "englishTerm": "port number",
+      "audioText": "port number",
+      "hint": "Nombre qui permet de diriger des données vers le bon service sur une machine."
+    },
+    {
+      "id": "info-270-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « World Wide Web » ?",
+      "choices": [
+        "Web",
+        "contrainte d'intégrité",
+        "requête",
+        "tri des résultats (ORDER BY)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« World Wide Web » = Web. Ensemble de ressources reliées par des liens et accessibles par Internet ; ce n'est qu'un des services d'Internet.",
+      "englishTerm": "World Wide Web",
+      "audioText": "World Wide Web"
+    },
+    {
+      "id": "info-270-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « Web » en anglais ?",
+      "choices": [
+        "World Wide Web",
+        "binary system",
+        "octal system",
+        "least significant bit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « World Wide Web » (Web). Ensemble de ressources reliées par des liens et accessibles par Internet ; ce n'est qu'un des services d'Internet.",
+      "englishTerm": "World Wide Web",
+      "audioText": "World Wide Web",
+      "hint": "Ensemble de ressources reliées par des liens et accessibles par Internet ; ce n'est qu'un des services d'Internet."
+    },
+    {
+      "id": "info-270-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Web",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "World Wide Web"
+      ],
+      "explanation_fr": "« Web » se dit « World Wide Web ». Ensemble de ressources reliées par des liens et accessibles par Internet ; ce n'est qu'un des services d'Internet.",
+      "englishTerm": "World Wide Web",
+      "audioText": "World Wide Web",
+      "hint": "Ensemble de ressources reliées par des liens et accessibles par Internet ; ce n'est qu'un des services d'Internet."
+    },
+    {
+      "id": "info-271-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « web browser » ?",
+      "choices": [
+        "navigateur",
+        "regroupement (GROUP BY)",
+        "donnée",
+        "quartet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« web browser » = navigateur. Logiciel qui permet de consulter des pages Web.",
+      "englishTerm": "web browser",
+      "audioText": "web browser"
+    },
+    {
+      "id": "info-271-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « navigateur » en anglais ?",
+      "choices": [
+        "web browser",
+        "two's complement",
+        "boolean",
+        "character encoding"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « web browser » (navigateur). Logiciel qui permet de consulter des pages Web.",
+      "englishTerm": "web browser",
+      "audioText": "web browser",
+      "hint": "Logiciel qui permet de consulter des pages Web."
+    },
+    {
+      "id": "info-271-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « navigateur » se dit : web ___.",
+      "accepted_answers": [
+        "browser",
+        "web browser"
+      ],
+      "explanation_fr": "« navigateur » se dit « web browser ». Logiciel qui permet de consulter des pages Web.",
+      "englishTerm": "web browser",
+      "audioText": "web browser",
+      "hint": "Logiciel qui permet de consulter des pages Web."
+    },
+    {
+      "id": "info-272-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « server » ?",
+      "choices": [
+        "serveur",
+        "système binaire",
+        "système octal",
+        "bit de poids faible"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« server » = serveur. Programme ou machine qui fournit des services à d'autres.",
+      "englishTerm": "server",
+      "audioText": "server"
+    },
+    {
+      "id": "info-272-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « serveur » en anglais ?",
+      "choices": [
+        "server",
+        "ASCII",
+        "kilobyte",
+        "gigabyte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « server » (serveur). Programme ou machine qui fournit des services à d'autres.",
+      "englishTerm": "server",
+      "audioText": "server",
+      "hint": "Programme ou machine qui fournit des services à d'autres."
+    },
+    {
+      "id": "info-272-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "server",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "serveur"
+      ],
+      "explanation_fr": "« serveur » = « server ». Programme ou machine qui fournit des services à d'autres.",
+      "englishTerm": "server",
+      "audioText": "server",
+      "hint": "Programme ou machine qui fournit des services à d'autres."
+    },
+    {
+      "id": "info-273-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « client » ?",
+      "choices": [
+        "client",
+        "complément à deux",
+        "booléen",
+        "encodage de caractères"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« client » = client. Programme ou machine qui demande un service à un serveur.",
+      "englishTerm": "client",
+      "audioText": "client"
+    },
+    {
+      "id": "info-273-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « client » en anglais ?",
+      "choices": [
+        "client",
+        "Boolean algebra",
+        "OR operator",
+        "truth table"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « client » (client). Programme ou machine qui demande un service à un serveur.",
+      "englishTerm": "client",
+      "audioText": "client",
+      "hint": "Programme ou machine qui demande un service à un serveur."
+    },
+    {
+      "id": "info-273-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "client",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "client"
+      ],
+      "explanation_fr": "« client » = « client ». Programme ou machine qui demande un service à un serveur.",
+      "englishTerm": "client",
+      "audioText": "client",
+      "hint": "Programme ou machine qui demande un service à un serveur."
+    },
+    {
+      "id": "info-274-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Uniform Resource Locator (URL) » ?",
+      "choices": [
+        "URL",
+        "ASCII",
+        "kilooctet",
+        "gigaoctet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Uniform Resource Locator (URL) » = URL. Adresse qui indique où trouver une ressource et comment y accéder.",
+      "englishTerm": "Uniform Resource Locator (URL)",
+      "audioText": "Uniform Resource Locator (URL)"
+    },
+    {
+      "id": "info-274-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « URL » en anglais ?",
+      "choices": [
+        "Uniform Resource Locator (URL)",
+        "bit shift",
+        "hardware",
+        "arithmetic logic unit (ALU)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Uniform Resource Locator (URL) » (URL). Adresse qui indique où trouver une ressource et comment y accéder.",
+      "englishTerm": "Uniform Resource Locator (URL)",
+      "audioText": "Uniform Resource Locator (URL)",
+      "hint": "Adresse qui indique où trouver une ressource et comment y accéder."
+    },
+    {
+      "id": "info-275-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Hypertext Transfer Protocol (HTTP) » ?",
+      "choices": [
+        "HTTP",
+        "algèbre de Boole",
+        "opérateur OU",
+        "table de vérité"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Hypertext Transfer Protocol (HTTP) » = HTTP. Protocole d'échange de requêtes et de réponses utilisé sur le Web.",
+      "englishTerm": "Hypertext Transfer Protocol (HTTP)",
+      "audioText": "Hypertext Transfer Protocol (HTTP)"
+    },
+    {
+      "id": "info-275-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « HTTP » en anglais ?",
+      "choices": [
+        "Hypertext Transfer Protocol (HTTP)",
+        "control unit",
+        "random access memory (RAM)",
+        "flash memory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Hypertext Transfer Protocol (HTTP) » (HTTP). Protocole d'échange de requêtes et de réponses utilisé sur le Web.",
+      "englishTerm": "Hypertext Transfer Protocol (HTTP)",
+      "audioText": "Hypertext Transfer Protocol (HTTP)",
+      "hint": "Protocole d'échange de requêtes et de réponses utilisé sur le Web."
+    },
+    {
+      "id": "info-276-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « HTTP status code » ?",
+      "choices": [
+        "code d'état HTTP",
+        "décalage de bits",
+        "matériel",
+        "unité arithmétique et logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« HTTP status code » = code d'état HTTP. Nombre à trois chiffres qui indique le résultat d'une requête HTTP.",
+      "englishTerm": "HTTP status code",
+      "audioText": "HTTP status code"
+    },
+    {
+      "id": "info-276-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « code d'état HTTP » en anglais ?",
+      "choices": [
+        "HTTP status code",
+        "hard disk drive (HDD)",
+        "bus",
+        "power supply unit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « HTTP status code » (code d'état HTTP). Nombre à trois chiffres qui indique le résultat d'une requête HTTP.",
+      "englishTerm": "HTTP status code",
+      "audioText": "HTTP status code",
+      "hint": "Nombre à trois chiffres qui indique le résultat d'une requête HTTP."
+    },
+    {
+      "id": "info-276-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "code d'état HTTP",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "HTTP status code"
+      ],
+      "explanation_fr": "« code d'état HTTP » se dit « HTTP status code ». Nombre à trois chiffres qui indique le résultat d'une requête HTTP.",
+      "englishTerm": "HTTP status code",
+      "audioText": "HTTP status code",
+      "hint": "Nombre à trois chiffres qui indique le résultat d'une requête HTTP."
+    },
+    {
+      "id": "info-277-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « HyperText Markup Language (HTML) » ?",
+      "choices": [
+        "HTML",
+        "unité de contrôle",
+        "mémoire vive",
+        "mémoire flash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« HyperText Markup Language (HTML) » = HTML. Langage de balisage qui décrit la structure et le contenu des pages Web.",
+      "englishTerm": "HyperText Markup Language (HTML)",
+      "audioText": "HyperText Markup Language (HTML)"
+    },
+    {
+      "id": "info-277-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « HTML » en anglais ?",
+      "choices": [
+        "HyperText Markup Language (HTML)",
+        "heat sink",
+        "output device",
+        "monitor"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « HyperText Markup Language (HTML) » (HTML). Langage de balisage qui décrit la structure et le contenu des pages Web.",
+      "englishTerm": "HyperText Markup Language (HTML)",
+      "audioText": "HyperText Markup Language (HTML)",
+      "hint": "Langage de balisage qui décrit la structure et le contenu des pages Web."
+    },
+    {
+      "id": "info-278-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Cascading Style Sheets (CSS) » ?",
+      "choices": [
+        "CSS",
+        "disque dur",
+        "bus",
+        "bloc d'alimentation"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Cascading Style Sheets (CSS) » = CSS. Langage qui décrit la présentation des pages Web.",
+      "englishTerm": "Cascading Style Sheets (CSS)",
+      "audioText": "Cascading Style Sheets (CSS)"
+    },
+    {
+      "id": "info-278-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « CSS » en anglais ?",
+      "choices": [
+        "Cascading Style Sheets (CSS)",
+        "printer",
+        "Universal Serial Bus (USB)",
+        "von Neumann architecture"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Cascading Style Sheets (CSS) » (CSS). Langage qui décrit la présentation des pages Web.",
+      "englishTerm": "Cascading Style Sheets (CSS)",
+      "audioText": "Cascading Style Sheets (CSS)",
+      "hint": "Langage qui décrit la présentation des pages Web."
+    },
+    {
+      "id": "info-279-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « JavaScript » ?",
+      "choices": [
+        "JavaScript",
+        "dissipateur thermique",
+        "périphérique de sortie",
+        "écran"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« JavaScript » = JavaScript. Langage de programmation très utilisé pour rendre les pages Web interactives.",
+      "englishTerm": "JavaScript",
+      "audioText": "JavaScript"
+    },
+    {
+      "id": "info-279-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « JavaScript » en anglais ?",
+      "choices": [
+        "JavaScript",
+        "firmware",
+        "kernel",
+        "process"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « JavaScript » (JavaScript). Langage de programmation très utilisé pour rendre les pages Web interactives.",
+      "englishTerm": "JavaScript",
+      "audioText": "JavaScript",
+      "hint": "Langage de programmation très utilisé pour rendre les pages Web interactives."
+    },
+    {
+      "id": "info-279-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "JavaScript",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "JavaScript"
+      ],
+      "explanation_fr": "« JavaScript » = « JavaScript ». Langage de programmation très utilisé pour rendre les pages Web interactives.",
+      "englishTerm": "JavaScript",
+      "audioText": "JavaScript",
+      "hint": "Langage de programmation très utilisé pour rendre les pages Web interactives."
+    },
+    {
+      "id": "info-280-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « HTTP cookie » ?",
+      "choices": [
+        "témoin (cookie)",
+        "imprimante",
+        "USB",
+        "architecture de von Neumann"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« HTTP cookie » = témoin (cookie). Petite donnée qu'un site demande au navigateur de conserver et de lui renvoyer.",
+      "englishTerm": "HTTP cookie",
+      "audioText": "HTTP cookie"
+    },
+    {
+      "id": "info-280-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « témoin (cookie) » en anglais ?",
+      "choices": [
+        "HTTP cookie",
+        "thread",
+        "interrupt",
+        "boot"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « HTTP cookie » (témoin (cookie)). Petite donnée qu'un site demande au navigateur de conserver et de lui renvoyer.",
+      "englishTerm": "HTTP cookie",
+      "audioText": "HTTP cookie",
+      "hint": "Petite donnée qu'un site demande au navigateur de conserver et de lui renvoyer."
+    },
+    {
+      "id": "info-280-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « témoin (cookie) » se dit : HTTP ___.",
+      "accepted_answers": [
+        "cookie",
+        "HTTP cookie"
+      ],
+      "explanation_fr": "« témoin (cookie) » se dit « HTTP cookie ». Petite donnée qu'un site demande au navigateur de conserver et de lui renvoyer.",
+      "englishTerm": "HTTP cookie",
+      "audioText": "HTTP cookie",
+      "hint": "Petite donnée qu'un site demande au navigateur de conserver et de lui renvoyer."
+    },
+    {
+      "id": "info-211-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « database » ?",
+      "choices": [
+        "base de données",
+        "micrologiciel",
+        "noyau",
+        "processus"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« database » = base de données. Ensemble organisé de données enregistrées de façon à pouvoir être consultées et modifiées.",
+      "englishTerm": "database",
+      "audioText": "database"
+    },
+    {
+      "id": "info-211-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « base de données » en anglais ?",
+      "choices": [
+        "database",
+        "virtual memory",
+        "file",
+        "path"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « database » (base de données). Ensemble organisé de données enregistrées de façon à pouvoir être consultées et modifiées.",
+      "englishTerm": "database",
+      "audioText": "database",
+      "hint": "Ensemble organisé de données enregistrées de façon à pouvoir être consultées et modifiées."
+    },
+    {
+      "id": "info-211-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "database",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "base de données"
+      ],
+      "explanation_fr": "« base de données » = « database ». Ensemble organisé de données enregistrées de façon à pouvoir être consultées et modifiées.",
+      "englishTerm": "database",
+      "audioText": "database",
+      "hint": "Ensemble organisé de données enregistrées de façon à pouvoir être consultées et modifiées."
+    },
+    {
+      "id": "info-212-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « database management system (DBMS) » ?",
+      "choices": [
+        "système de gestion de base de données",
+        "fil d'exécution",
+        "interruption",
+        "démarrage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« database management system (DBMS) » = système de gestion de base de données. Logiciel qui permet de créer, d'interroger et d'administrer des bases de données.",
+      "englishTerm": "database management system (DBMS)",
+      "audioText": "database management system (DBMS)"
+    },
+    {
+      "id": "info-212-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « système de gestion de base de données » en anglais ?",
+      "choices": [
+        "database management system (DBMS)",
+        "file extension",
+        "formatting",
+        "shell"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « database management system (DBMS) » (système de gestion de base de données). Logiciel qui permet de créer, d'interroger et d'administrer des bases de données.",
+      "englishTerm": "database management system (DBMS)",
+      "audioText": "database management system (DBMS)",
+      "hint": "Logiciel qui permet de créer, d'interroger et d'administrer des bases de données."
+    },
+    {
+      "id": "info-213-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « relational model » ?",
+      "choices": [
+        "modèle relationnel",
+        "mémoire virtuelle",
+        "fichier",
+        "chemin d'accès"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« relational model » = modèle relationnel. Modèle qui organise les données en relations, généralement présentées comme des tables.",
+      "englishTerm": "relational model",
+      "audioText": "relational model"
+    },
+    {
+      "id": "info-213-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « modèle relationnel » en anglais ?",
+      "choices": [
+        "relational model",
+        "user account",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « relational model » (modèle relationnel). Modèle qui organise les données en relations, généralement présentées comme des tables.",
+      "englishTerm": "relational model",
+      "audioText": "relational model",
+      "hint": "Modèle qui organise les données en relations, généralement présentées comme des tables."
+    },
+    {
+      "id": "info-213-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "modèle relationnel",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "relational model"
+      ],
+      "explanation_fr": "« modèle relationnel » se dit « relational model ». Modèle qui organise les données en relations, généralement présentées comme des tables.",
+      "englishTerm": "relational model",
+      "audioText": "relational model",
+      "hint": "Modèle qui organise les données en relations, généralement présentées comme des tables."
+    },
+    {
+      "id": "info-214-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « table » ?",
+      "choices": [
+        "table",
+        "extension de fichier",
+        "formatage",
+        "interpréteur de commandes"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« table » = table. Ensemble de données organisé en lignes et en colonnes.",
+      "englishTerm": "table",
+      "audioText": "table"
+    },
+    {
+      "id": "info-214-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « table » en anglais ?",
+      "choices": [
+        "table",
+        "Linux distribution",
+        "pseudocode",
+        "array"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « table » (table). Ensemble de données organisé en lignes et en colonnes.",
+      "englishTerm": "table",
+      "audioText": "table",
+      "hint": "Ensemble de données organisé en lignes et en colonnes."
+    },
+    {
+      "id": "info-214-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "table",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "table"
+      ],
+      "explanation_fr": "« table » = « table ». Ensemble de données organisé en lignes et en colonnes.",
+      "englishTerm": "table",
+      "audioText": "table",
+      "hint": "Ensemble de données organisé en lignes et en colonnes."
+    },
+    {
+      "id": "info-215-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « row » ?",
+      "choices": [
+        "enregistrement",
+        "compte utilisateur",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« row » = enregistrement. Ligne d'une table, qui regroupe les valeurs relatives à un élément.",
+      "englishTerm": "row",
+      "audioText": "row"
+    },
+    {
+      "id": "info-215-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « enregistrement » en anglais ?",
+      "choices": [
+        "row",
+        "index",
+        "queue",
+        "set"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « row » (enregistrement). Ligne d'une table, qui regroupe les valeurs relatives à un élément.",
+      "englishTerm": "row",
+      "audioText": "row",
+      "hint": "Ligne d'une table, qui regroupe les valeurs relatives à un élément."
+    },
+    {
+      "id": "info-215-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "enregistrement",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "row"
+      ],
+      "explanation_fr": "« enregistrement » = « row ». Ligne d'une table, qui regroupe les valeurs relatives à un élément.",
+      "englishTerm": "row",
+      "audioText": "row",
+      "hint": "Ligne d'une table, qui regroupe les valeurs relatives à un élément."
+    },
+    {
+      "id": "info-216-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « column » ?",
+      "choices": [
+        "colonne",
+        "distribution Linux",
+        "pseudo-code",
+        "tableau"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« column » = colonne. Attribut d'une table, avec un nom et un type de données.",
+      "englishTerm": "column",
+      "audioText": "column"
+    },
+    {
+      "id": "info-216-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « colonne » en anglais ?",
+      "choices": [
+        "column",
+        "tree",
+        "leaf",
+        "graph"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « column » (colonne). Attribut d'une table, avec un nom et un type de données.",
+      "englishTerm": "column",
+      "audioText": "column",
+      "hint": "Attribut d'une table, avec un nom et un type de données."
+    },
+    {
+      "id": "info-216-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "column",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "colonne"
+      ],
+      "explanation_fr": "« colonne » = « column ». Attribut d'une table, avec un nom et un type de données.",
+      "englishTerm": "column",
+      "audioText": "column",
+      "hint": "Attribut d'une table, avec un nom et un type de données."
+    },
+    {
+      "id": "info-217-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « database schema » ?",
+      "choices": [
+        "schéma de base de données",
+        "indice",
+        "file d'attente",
+        "ensemble"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« database schema » = schéma de base de données. Description de la structure d'une base : tables, colonnes, relations et contraintes.",
+      "englishTerm": "database schema",
+      "audioText": "database schema"
+    },
+    {
+      "id": "info-217-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « schéma de base de données » en anglais ?",
+      "choices": [
+        "database schema",
+        "edge",
+        "linear search",
+        "bubble sort"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « database schema » (schéma de base de données). Description de la structure d'une base : tables, colonnes, relations et contraintes.",
+      "englishTerm": "database schema",
+      "audioText": "database schema",
+      "hint": "Description de la structure d'une base : tables, colonnes, relations et contraintes."
+    },
+    {
+      "id": "info-217-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « schéma de base de données » se dit : database ___.",
+      "accepted_answers": [
+        "schema",
+        "database schema"
+      ],
+      "explanation_fr": "« schéma de base de données » se dit « database schema ». Description de la structure d'une base : tables, colonnes, relations et contraintes.",
+      "englishTerm": "database schema",
+      "audioText": "database schema",
+      "hint": "Description de la structure d'une base : tables, colonnes, relations et contraintes."
+    },
+    {
+      "id": "info-218-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « primary key » ?",
+      "choices": [
+        "clé primaire",
+        "arbre",
+        "feuille",
+        "graphe"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« primary key » = clé primaire. Colonne ou groupe de colonnes qui identifie de façon unique chaque ligne d'une table.",
+      "englishTerm": "primary key",
+      "audioText": "primary key"
+    },
+    {
+      "id": "info-218-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « clé primaire » en anglais ?",
+      "choices": [
+        "primary key",
+        "insertion sort",
+        "quicksort",
+        "greedy algorithm"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « primary key » (clé primaire). Colonne ou groupe de colonnes qui identifie de façon unique chaque ligne d'une table.",
+      "englishTerm": "primary key",
+      "audioText": "primary key",
+      "hint": "Colonne ou groupe de colonnes qui identifie de façon unique chaque ligne d'une table."
+    },
+    {
+      "id": "info-218-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "clé primaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "primary key"
+      ],
+      "explanation_fr": "« clé primaire » se dit « primary key ». Colonne ou groupe de colonnes qui identifie de façon unique chaque ligne d'une table.",
+      "englishTerm": "primary key",
+      "audioText": "primary key",
+      "hint": "Colonne ou groupe de colonnes qui identifie de façon unique chaque ligne d'une table."
+    },
+    {
+      "id": "info-219-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « foreign key » ?",
+      "choices": [
+        "clé étrangère",
+        "arête",
+        "recherche linéaire",
+        "tri à bulles"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« foreign key » = clé étrangère. Colonne ou groupe de colonnes qui fait référence à une clé unique, souvent primaire, d'une table.",
+      "englishTerm": "foreign key",
+      "audioText": "foreign key"
+    },
+    {
+      "id": "info-219-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « clé étrangère » en anglais ?",
+      "choices": [
+        "foreign key",
+        "dynamic programming",
+        "programming language",
+        "statement"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « foreign key » (clé étrangère). Colonne ou groupe de colonnes qui fait référence à une clé unique, souvent primaire, d'une table.",
+      "englishTerm": "foreign key",
+      "audioText": "foreign key",
+      "hint": "Colonne ou groupe de colonnes qui fait référence à une clé unique, souvent primaire, d'une table."
+    },
+    {
+      "id": "info-219-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « clé étrangère » se dit : foreign ___.",
+      "accepted_answers": [
+        "key",
+        "foreign key"
+      ],
+      "explanation_fr": "« clé étrangère » se dit « foreign key ». Colonne ou groupe de colonnes qui fait référence à une clé unique, souvent primaire, d'une table.",
+      "englishTerm": "foreign key",
+      "audioText": "foreign key",
+      "hint": "Colonne ou groupe de colonnes qui fait référence à une clé unique, souvent primaire, d'une table."
+    },
+    {
+      "id": "info-220-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « integrity constraint » ?",
+      "choices": [
+        "contrainte d'intégrité",
+        "tri par insertion",
+        "tri rapide",
+        "algorithme glouton"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« integrity constraint » = contrainte d'intégrité. Règle que les données doivent respecter pour rester cohérentes.",
+      "englishTerm": "integrity constraint",
+      "audioText": "integrity constraint"
+    },
+    {
+      "id": "info-220-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « contrainte d'intégrité » en anglais ?",
+      "choices": [
+        "integrity constraint",
+        "expression",
+        "assignment",
+        "conditional statement"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « integrity constraint » (contrainte d'intégrité). Règle que les données doivent respecter pour rester cohérentes.",
+      "englishTerm": "integrity constraint",
+      "audioText": "integrity constraint",
+      "hint": "Règle que les données doivent respecter pour rester cohérentes."
+    },
+    {
+      "id": "info-220-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "contrainte d'intégrité",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "integrity constraint"
+      ],
+      "explanation_fr": "« contrainte d'intégrité » se dit « integrity constraint ». Règle que les données doivent respecter pour rester cohérentes.",
+      "englishTerm": "integrity constraint",
+      "audioText": "integrity constraint",
+      "hint": "Règle que les données doivent respecter pour rester cohérentes."
+    },
+    {
+      "id": "info-221-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « null value » ?",
+      "choices": [
+        "valeur NULL",
+        "programmation dynamique",
+        "langage de programmation",
+        "instruction"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« null value » = valeur NULL. Marqueur d'une valeur absente ou inconnue, différent de zéro et d'une chaîne vide en SQL standard.",
+      "englishTerm": "null value",
+      "audioText": "null value"
+    },
+    {
+      "id": "info-221-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « valeur NULL » en anglais ?",
+      "choices": [
+        "null value",
+        "loop",
+        "iteration",
+        "argument"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « null value » (valeur NULL). Marqueur d'une valeur absente ou inconnue, différent de zéro et d'une chaîne vide en SQL standard.",
+      "englishTerm": "null value",
+      "audioText": "null value",
+      "hint": "Marqueur d'une valeur absente ou inconnue, différent de zéro et d'une chaîne vide en SQL standard."
+    },
+    {
+      "id": "info-221-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « valeur NULL » se dit : null ___.",
+      "accepted_answers": [
+        "value",
+        "null value"
+      ],
+      "explanation_fr": "« valeur NULL » se dit « null value ». Marqueur d'une valeur absente ou inconnue, différent de zéro et d'une chaîne vide en SQL standard.",
+      "englishTerm": "null value",
+      "audioText": "null value",
+      "hint": "Marqueur d'une valeur absente ou inconnue, différent de zéro et d'une chaîne vide en SQL standard."
+    },
+    {
+      "id": "info-222-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « Structured Query Language (SQL) » ?",
+      "choices": [
+        "SQL",
+        "expression",
+        "affectation",
+        "condition"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« Structured Query Language (SQL) » = SQL. Langage utilisé pour définir, interroger et modifier des bases de données relationnelles.",
+      "englishTerm": "Structured Query Language (SQL)",
+      "audioText": "Structured Query Language (SQL)"
+    },
+    {
+      "id": "info-222-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « SQL » en anglais ?",
+      "choices": [
+        "Structured Query Language (SQL)",
+        "return value",
+        "library",
+        "interpreter"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « Structured Query Language (SQL) » (SQL). Langage utilisé pour définir, interroger et modifier des bases de données relationnelles.",
+      "englishTerm": "Structured Query Language (SQL)",
+      "audioText": "Structured Query Language (SQL)",
+      "hint": "Langage utilisé pour définir, interroger et modifier des bases de données relationnelles."
+    },
+    {
+      "id": "info-223-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « query » ?",
+      "choices": [
+        "requête",
+        "boucle",
+        "itération",
+        "argument"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« query » = requête. Demande adressée à une base de données pour consulter ou manipuler des données.",
+      "englishTerm": "query",
+      "audioText": "query"
+    },
+    {
+      "id": "info-223-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « requête » en anglais ?",
+      "choices": [
+        "query",
+        "machine code",
+        "object",
+        "inheritance"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « query » (requête). Demande adressée à une base de données pour consulter ou manipuler des données.",
+      "englishTerm": "query",
+      "audioText": "query",
+      "hint": "Demande adressée à une base de données pour consulter ou manipuler des données."
+    },
+    {
+      "id": "info-223-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "requête",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "query"
+      ],
+      "explanation_fr": "« requête » = « query ». Demande adressée à une base de données pour consulter ou manipuler des données.",
+      "englishTerm": "query",
+      "audioText": "query",
+      "hint": "Demande adressée à une base de données pour consulter ou manipuler des données."
+    },
+    {
+      "id": "info-224-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « SELECT statement » ?",
+      "choices": [
+        "sélection (SELECT)",
+        "valeur de retour",
+        "bibliothèque",
+        "interpréteur"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« SELECT statement » = sélection (SELECT). Instruction SQL qui lit des données.",
+      "englishTerm": "SELECT statement",
+      "audioText": "SELECT statement"
+    },
+    {
+      "id": "info-224-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « sélection (SELECT) » en anglais ?",
+      "choices": [
+        "SELECT statement",
+        "encapsulation",
+        "software development life cycle",
+        "software design"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « SELECT statement » (sélection (SELECT)). Instruction SQL qui lit des données.",
+      "englishTerm": "SELECT statement",
+      "audioText": "SELECT statement",
+      "hint": "Instruction SQL qui lit des données."
+    },
+    {
+      "id": "info-224-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "sélection (SELECT)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "SELECT statement"
+      ],
+      "explanation_fr": "« sélection (SELECT) » se dit « SELECT statement ». Instruction SQL qui lit des données.",
+      "englishTerm": "SELECT statement",
+      "audioText": "SELECT statement",
+      "hint": "Instruction SQL qui lit des données."
+    },
+    {
+      "id": "info-225-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « WHERE clause » ?",
+      "choices": [
+        "filtre (WHERE)",
+        "langage machine",
+        "objet",
+        "héritage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« WHERE clause » = filtre (WHERE). Clause SQL qui limite les lignes concernées selon une condition.",
+      "englishTerm": "WHERE clause",
+      "audioText": "WHERE clause"
+    },
+    {
+      "id": "info-225-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « filtre (WHERE) » en anglais ?",
+      "choices": [
+        "WHERE clause",
+        "software architecture",
+        "Scrum",
+        "version control"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « WHERE clause » (filtre (WHERE)). Clause SQL qui limite les lignes concernées selon une condition.",
+      "englishTerm": "WHERE clause",
+      "audioText": "WHERE clause",
+      "hint": "Clause SQL qui limite les lignes concernées selon une condition."
+    },
+    {
+      "id": "info-225-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « filtre (WHERE) » se dit : WHERE ___.",
+      "accepted_answers": [
+        "clause",
+        "WHERE clause"
+      ],
+      "explanation_fr": "« filtre (WHERE) » se dit « WHERE clause ». Clause SQL qui limite les lignes concernées selon une condition.",
+      "englishTerm": "WHERE clause",
+      "audioText": "WHERE clause",
+      "hint": "Clause SQL qui limite les lignes concernées selon une condition."
+    },
+    {
+      "id": "info-226-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « ORDER BY clause » ?",
+      "choices": [
+        "tri des résultats (ORDER BY)",
+        "encapsulation",
+        "cycle de vie du logiciel",
+        "conception logicielle"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« ORDER BY clause » = tri des résultats (ORDER BY). Clause SQL qui ordonne les lignes du résultat.",
+      "englishTerm": "ORDER BY clause",
+      "audioText": "ORDER BY clause"
+    },
+    {
+      "id": "info-226-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « tri des résultats (ORDER BY) » en anglais ?",
+      "choices": [
+        "ORDER BY clause",
+        "Git",
+        "branch",
+        "bug"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « ORDER BY clause » (tri des résultats (ORDER BY)). Clause SQL qui ordonne les lignes du résultat.",
+      "englishTerm": "ORDER BY clause",
+      "audioText": "ORDER BY clause",
+      "hint": "Clause SQL qui ordonne les lignes du résultat."
+    },
+    {
+      "id": "info-226-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "tri des résultats (ORDER BY)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "ORDER BY clause"
+      ],
+      "explanation_fr": "« tri des résultats (ORDER BY) » se dit « ORDER BY clause ». Clause SQL qui ordonne les lignes du résultat.",
+      "englishTerm": "ORDER BY clause",
+      "audioText": "ORDER BY clause",
+      "hint": "Clause SQL qui ordonne les lignes du résultat."
+    },
+    {
+      "id": "info-227-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « GROUP BY clause » ?",
+      "choices": [
+        "regroupement (GROUP BY)",
+        "architecture logicielle",
+        "Scrum",
+        "gestion de versions"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« GROUP BY clause » = regroupement (GROUP BY). Clause SQL qui rassemble les lignes ayant les mêmes valeurs pour calculer des résultats par groupe.",
+      "englishTerm": "GROUP BY clause",
+      "audioText": "GROUP BY clause"
+    },
+    {
+      "id": "info-227-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « regroupement (GROUP BY) » en anglais ?",
+      "choices": [
+        "GROUP BY clause",
+        "debugging",
+        "integration test",
+        "refactoring"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « GROUP BY clause » (regroupement (GROUP BY)). Clause SQL qui rassemble les lignes ayant les mêmes valeurs pour calculer des résultats par groupe.",
+      "englishTerm": "GROUP BY clause",
+      "audioText": "GROUP BY clause",
+      "hint": "Clause SQL qui rassemble les lignes ayant les mêmes valeurs pour calculer des résultats par groupe."
+    },
+    {
+      "id": "info-227-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « regroupement (GROUP BY) » se dit : GROUP BY ___.",
+      "accepted_answers": [
+        "clause",
+        "GROUP BY clause"
+      ],
+      "explanation_fr": "« regroupement (GROUP BY) » se dit « GROUP BY clause ». Clause SQL qui rassemble les lignes ayant les mêmes valeurs pour calculer des résultats par groupe.",
+      "englishTerm": "GROUP BY clause",
+      "audioText": "GROUP BY clause",
+      "hint": "Clause SQL qui rassemble les lignes ayant les mêmes valeurs pour calculer des résultats par groupe."
+    },
+    {
+      "id": "info-228-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « HAVING clause » ?",
+      "choices": [
+        "filtre de groupes (HAVING)",
+        "Git",
+        "branche",
+        "bogue"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« HAVING clause » = filtre de groupes (HAVING). Clause SQL qui filtre les groupes selon une condition.",
+      "englishTerm": "HAVING clause",
+      "audioText": "HAVING clause"
+    },
+    {
+      "id": "info-228-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « filtre de groupes (HAVING) » en anglais ?",
+      "choices": [
+        "HAVING clause",
+        "documentation",
+        "continuous integration",
+        "Unified Modeling Language (UML)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « HAVING clause » (filtre de groupes (HAVING)). Clause SQL qui filtre les groupes selon une condition.",
+      "englishTerm": "HAVING clause",
+      "audioText": "HAVING clause",
+      "hint": "Clause SQL qui filtre les groupes selon une condition."
+    },
+    {
+      "id": "info-228-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "filtre de groupes (HAVING)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "HAVING clause"
+      ],
+      "explanation_fr": "« filtre de groupes (HAVING) » se dit « HAVING clause ». Clause SQL qui filtre les groupes selon une condition.",
+      "englishTerm": "HAVING clause",
+      "audioText": "HAVING clause",
+      "hint": "Clause SQL qui filtre les groupes selon une condition."
+    },
+    {
+      "id": "info-268-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « User Datagram Protocol (UDP) » signifie « UDP ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « User Datagram Protocol (UDP) » se traduit bien par « UDP ». (User Datagram Protocol (UDP) = UDP · port number = numéro de port · World Wide Web = Web · web browser = navigateur)",
+      "englishTerm": "User Datagram Protocol (UDP)",
+      "audioText": "User Datagram Protocol (UDP)"
+    },
+    {
+      "id": "info-272-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « server » signifie « client ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « server » signifie « serveur », alors que « client » se dit « client ».",
+      "englishTerm": "server",
+      "audioText": "server"
+    },
+    {
+      "id": "info-276-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « HTTP status code » signifie « code d'état HTTP ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « HTTP status code » se traduit bien par « code d'état HTTP ». (HTTP status code = code d'état HTTP · HyperText Markup Language (HTML) = HTML · Cascading Style Sheets (CSS) = CSS · JavaScript = JavaScript)",
+      "englishTerm": "HTTP status code",
+      "audioText": "HTTP status code"
+    },
+    {
+      "id": "info-280-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « HTTP cookie » signifie « base de données ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « HTTP cookie » signifie « témoin (cookie) », alors que « base de données » se dit « database ».",
+      "englishTerm": "HTTP cookie",
+      "audioText": "HTTP cookie"
+    },
+    {
+      "id": "info-214-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « table » signifie « table ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « table » se traduit bien par « table ». (table = table · row = enregistrement · column = colonne · database schema = schéma de base de données)",
+      "englishTerm": "table",
+      "audioText": "table"
+    },
+    {
+      "id": "info-218-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « primary key » signifie « clé étrangère ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « primary key » signifie « clé primaire », alors que « clé étrangère » se dit « foreign key ».",
+      "englishTerm": "primary key",
+      "audioText": "primary key"
+    },
+    {
+      "id": "info-222-pairs-module-2",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « Structured Query Language (SQL) » signifie « SQL ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « Structured Query Language (SQL) » se traduit bien par « SQL ». (Structured Query Language (SQL) = SQL · query = requête · SELECT statement = sélection (SELECT) · WHERE clause = filtre (WHERE))",
+      "englishTerm": "Structured Query Language (SQL)",
+      "audioText": "Structured Query Language (SQL)"
+    },
+    {
+      "id": "info-229-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « aggregate function » ?",
+      "choices": [
+        "fonction d'agrégation",
+        "index",
+        "normalisation",
+        "cardinalité"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« aggregate function » = fonction d'agrégation. Fonction qui calcule un résultat à partir de plusieurs lignes, comme un total ou une moyenne.",
+      "englishTerm": "aggregate function",
+      "audioText": "aggregate function"
+    },
+    {
+      "id": "info-229-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « fonction d'agrégation » en anglais ?",
+      "choices": [
+        "aggregate function",
+        "binary system",
+        "octal system",
+        "least significant bit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « aggregate function » (fonction d'agrégation). Fonction qui calcule un résultat à partir de plusieurs lignes, comme un total ou une moyenne.",
+      "englishTerm": "aggregate function",
+      "audioText": "aggregate function",
+      "hint": "Fonction qui calcule un résultat à partir de plusieurs lignes, comme un total ou une moyenne."
+    },
+    {
+      "id": "info-229-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « fonction d'agrégation » se dit : aggregate ___.",
+      "accepted_answers": [
+        "function",
+        "aggregate function"
+      ],
+      "explanation_fr": "« fonction d'agrégation » se dit « aggregate function ». Fonction qui calcule un résultat à partir de plusieurs lignes, comme un total ou une moyenne.",
+      "englishTerm": "aggregate function",
+      "audioText": "aggregate function",
+      "hint": "Fonction qui calcule un résultat à partir de plusieurs lignes, comme un total ou une moyenne."
+    },
+    {
+      "id": "info-230-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « INSERT statement » ?",
+      "choices": [
+        "insertion (INSERT)",
+        "NoSQL",
+        "donnée",
+        "quartet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« INSERT statement » = insertion (INSERT). Instruction SQL qui ajoute des lignes dans une table.",
+      "englishTerm": "INSERT statement",
+      "audioText": "INSERT statement"
+    },
+    {
+      "id": "info-230-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « insertion (INSERT) » en anglais ?",
+      "choices": [
+        "INSERT statement",
+        "two's complement",
+        "boolean",
+        "character encoding"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « INSERT statement » (insertion (INSERT)). Instruction SQL qui ajoute des lignes dans une table.",
+      "englishTerm": "INSERT statement",
+      "audioText": "INSERT statement",
+      "hint": "Instruction SQL qui ajoute des lignes dans une table."
+    },
+    {
+      "id": "info-230-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "insertion (INSERT)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "INSERT statement"
+      ],
+      "explanation_fr": "« insertion (INSERT) » se dit « INSERT statement ». Instruction SQL qui ajoute des lignes dans une table.",
+      "englishTerm": "INSERT statement",
+      "audioText": "INSERT statement",
+      "hint": "Instruction SQL qui ajoute des lignes dans une table."
+    },
+    {
+      "id": "info-231-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « UPDATE statement » ?",
+      "choices": [
+        "modification (UPDATE)",
+        "système binaire",
+        "système octal",
+        "bit de poids faible"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« UPDATE statement » = modification (UPDATE). Instruction SQL qui change des valeurs dans des lignes existantes ; sans WHERE, toutes les lignes sont modifiées.",
+      "englishTerm": "UPDATE statement",
+      "audioText": "UPDATE statement"
+    },
+    {
+      "id": "info-231-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « modification (UPDATE) » en anglais ?",
+      "choices": [
+        "UPDATE statement",
+        "ASCII",
+        "kilobyte",
+        "gigabyte"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « UPDATE statement » (modification (UPDATE)). Instruction SQL qui change des valeurs dans des lignes existantes ; sans WHERE, toutes les lignes sont modifiées.",
+      "englishTerm": "UPDATE statement",
+      "audioText": "UPDATE statement",
+      "hint": "Instruction SQL qui change des valeurs dans des lignes existantes ; sans WHERE, toutes les lignes sont modifiées."
+    },
+    {
+      "id": "info-231-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « modification (UPDATE) » se dit : UPDATE ___.",
+      "accepted_answers": [
+        "statement",
+        "UPDATE statement"
+      ],
+      "explanation_fr": "« modification (UPDATE) » se dit « UPDATE statement ». Instruction SQL qui change des valeurs dans des lignes existantes ; sans WHERE, toutes les lignes sont modifiées.",
+      "englishTerm": "UPDATE statement",
+      "audioText": "UPDATE statement",
+      "hint": "Instruction SQL qui change des valeurs dans des lignes existantes ; sans WHERE, toutes les lignes sont modifiées."
+    },
+    {
+      "id": "info-232-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « DELETE statement » ?",
+      "choices": [
+        "suppression (DELETE)",
+        "complément à deux",
+        "booléen",
+        "encodage de caractères"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« DELETE statement » = suppression (DELETE). Instruction SQL qui retire des lignes ; sans WHERE, toutes les lignes sont supprimées.",
+      "englishTerm": "DELETE statement",
+      "audioText": "DELETE statement"
+    },
+    {
+      "id": "info-232-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « suppression (DELETE) » en anglais ?",
+      "choices": [
+        "DELETE statement",
+        "Boolean algebra",
+        "OR operator",
+        "truth table"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « DELETE statement » (suppression (DELETE)). Instruction SQL qui retire des lignes ; sans WHERE, toutes les lignes sont supprimées.",
+      "englishTerm": "DELETE statement",
+      "audioText": "DELETE statement",
+      "hint": "Instruction SQL qui retire des lignes ; sans WHERE, toutes les lignes sont supprimées."
+    },
+    {
+      "id": "info-232-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "suppression (DELETE)",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "DELETE statement"
+      ],
+      "explanation_fr": "« suppression (DELETE) » se dit « DELETE statement ». Instruction SQL qui retire des lignes ; sans WHERE, toutes les lignes sont supprimées.",
+      "englishTerm": "DELETE statement",
+      "audioText": "DELETE statement",
+      "hint": "Instruction SQL qui retire des lignes ; sans WHERE, toutes les lignes sont supprimées."
+    },
+    {
+      "id": "info-233-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « join » ?",
+      "choices": [
+        "jointure",
+        "ASCII",
+        "kilooctet",
+        "gigaoctet"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« join » = jointure. Opération qui combine des lignes de plusieurs tables selon une condition.",
+      "englishTerm": "join",
+      "audioText": "join"
+    },
+    {
+      "id": "info-233-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « jointure » en anglais ?",
+      "choices": [
+        "join",
+        "bit shift",
+        "hardware",
+        "arithmetic logic unit (ALU)"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « join » (jointure). Opération qui combine des lignes de plusieurs tables selon une condition.",
+      "englishTerm": "join",
+      "audioText": "join",
+      "hint": "Opération qui combine des lignes de plusieurs tables selon une condition."
+    },
+    {
+      "id": "info-233-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "jointure",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "join"
+      ],
+      "explanation_fr": "« jointure » = « join ». Opération qui combine des lignes de plusieurs tables selon une condition.",
+      "englishTerm": "join",
+      "audioText": "join",
+      "hint": "Opération qui combine des lignes de plusieurs tables selon une condition."
+    },
+    {
+      "id": "info-234-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « inner join » ?",
+      "choices": [
+        "jointure interne",
+        "algèbre de Boole",
+        "opérateur OU",
+        "table de vérité"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« inner join » = jointure interne. Jointure qui ne garde que les combinaisons de lignes vérifiant la condition.",
+      "englishTerm": "inner join",
+      "audioText": "inner join"
+    },
+    {
+      "id": "info-234-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « jointure interne » en anglais ?",
+      "choices": [
+        "inner join",
+        "control unit",
+        "random access memory (RAM)",
+        "flash memory"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « inner join » (jointure interne). Jointure qui ne garde que les combinaisons de lignes vérifiant la condition.",
+      "englishTerm": "inner join",
+      "audioText": "inner join",
+      "hint": "Jointure qui ne garde que les combinaisons de lignes vérifiant la condition."
+    },
+    {
+      "id": "info-234-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « jointure interne » se dit : inner ___.",
+      "accepted_answers": [
+        "join",
+        "inner join"
+      ],
+      "explanation_fr": "« jointure interne » se dit « inner join ». Jointure qui ne garde que les combinaisons de lignes vérifiant la condition.",
+      "englishTerm": "inner join",
+      "audioText": "inner join",
+      "hint": "Jointure qui ne garde que les combinaisons de lignes vérifiant la condition."
+    },
+    {
+      "id": "info-235-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « left outer join » ?",
+      "choices": [
+        "jointure externe gauche",
+        "décalage de bits",
+        "matériel",
+        "unité arithmétique et logique"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« left outer join » = jointure externe gauche. Jointure qui conserve toutes les lignes de la table de gauche, même sans correspondance.",
+      "englishTerm": "left outer join",
+      "audioText": "left outer join"
+    },
+    {
+      "id": "info-235-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « jointure externe gauche » en anglais ?",
+      "choices": [
+        "left outer join",
+        "hard disk drive (HDD)",
+        "bus",
+        "power supply unit"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « left outer join » (jointure externe gauche). Jointure qui conserve toutes les lignes de la table de gauche, même sans correspondance.",
+      "englishTerm": "left outer join",
+      "audioText": "left outer join",
+      "hint": "Jointure qui conserve toutes les lignes de la table de gauche, même sans correspondance."
+    },
+    {
+      "id": "info-235-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "jointure externe gauche",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "left outer join"
+      ],
+      "explanation_fr": "« jointure externe gauche » se dit « left outer join ». Jointure qui conserve toutes les lignes de la table de gauche, même sans correspondance.",
+      "englishTerm": "left outer join",
+      "audioText": "left outer join",
+      "hint": "Jointure qui conserve toutes les lignes de la table de gauche, même sans correspondance."
+    },
+    {
+      "id": "info-236-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « view » ?",
+      "choices": [
+        "vue",
+        "unité de contrôle",
+        "mémoire vive",
+        "mémoire flash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« view » = vue. Table virtuelle définie par une requête.",
+      "englishTerm": "view",
+      "audioText": "view"
+    },
+    {
+      "id": "info-236-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « vue » en anglais ?",
+      "choices": [
+        "view",
+        "heat sink",
+        "output device",
+        "monitor"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « view » (vue). Table virtuelle définie par une requête.",
+      "englishTerm": "view",
+      "audioText": "view",
+      "hint": "Table virtuelle définie par une requête."
+    },
+    {
+      "id": "info-236-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "view",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "vue"
+      ],
+      "explanation_fr": "« vue » = « view ». Table virtuelle définie par une requête.",
+      "englishTerm": "view",
+      "audioText": "view",
+      "hint": "Table virtuelle définie par une requête."
+    },
+    {
+      "id": "info-237-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « database index » ?",
+      "choices": [
+        "index",
+        "disque dur",
+        "bus",
+        "bloc d'alimentation"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« database index » = index. Structure qui accélère certaines recherches, au prix d'espace et d'un coût lors des écritures.",
+      "englishTerm": "database index",
+      "audioText": "database index"
+    },
+    {
+      "id": "info-237-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « index » en anglais ?",
+      "choices": [
+        "database index",
+        "printer",
+        "Universal Serial Bus (USB)",
+        "von Neumann architecture"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « database index » (index). Structure qui accélère certaines recherches, au prix d'espace et d'un coût lors des écritures.",
+      "englishTerm": "database index",
+      "audioText": "database index",
+      "hint": "Structure qui accélère certaines recherches, au prix d'espace et d'un coût lors des écritures."
+    },
+    {
+      "id": "info-237-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « index » se dit : database ___.",
+      "accepted_answers": [
+        "index",
+        "database index"
+      ],
+      "explanation_fr": "« index » se dit « database index ». Structure qui accélère certaines recherches, au prix d'espace et d'un coût lors des écritures.",
+      "englishTerm": "database index",
+      "audioText": "database index",
+      "hint": "Structure qui accélère certaines recherches, au prix d'espace et d'un coût lors des écritures."
+    },
+    {
+      "id": "info-238-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « transaction » ?",
+      "choices": [
+        "transaction",
+        "dissipateur thermique",
+        "périphérique de sortie",
+        "écran"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« transaction » = transaction. Ensemble d'opérations traité comme un tout : il est validé en entier ou annulé.",
+      "englishTerm": "transaction",
+      "audioText": "transaction"
+    },
+    {
+      "id": "info-238-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « transaction » en anglais ?",
+      "choices": [
+        "transaction",
+        "firmware",
+        "kernel",
+        "process"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « transaction » (transaction). Ensemble d'opérations traité comme un tout : il est validé en entier ou annulé.",
+      "englishTerm": "transaction",
+      "audioText": "transaction",
+      "hint": "Ensemble d'opérations traité comme un tout : il est validé en entier ou annulé."
+    },
+    {
+      "id": "info-238-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "transaction",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "transaction"
+      ],
+      "explanation_fr": "« transaction » = « transaction ». Ensemble d'opérations traité comme un tout : il est validé en entier ou annulé.",
+      "englishTerm": "transaction",
+      "audioText": "transaction",
+      "hint": "Ensemble d'opérations traité comme un tout : il est validé en entier ou annulé."
+    },
+    {
+      "id": "info-239-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « ACID properties » ?",
+      "choices": [
+        "propriétés ACID",
+        "imprimante",
+        "USB",
+        "architecture de von Neumann"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« ACID properties » = propriétés ACID. Atomicité, cohérence, isolation et durabilité : les quatre garanties attendues d'une transaction.",
+      "englishTerm": "ACID properties",
+      "audioText": "ACID properties"
+    },
+    {
+      "id": "info-239-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « propriétés ACID » en anglais ?",
+      "choices": [
+        "ACID properties",
+        "thread",
+        "interrupt",
+        "boot"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « ACID properties » (propriétés ACID). Atomicité, cohérence, isolation et durabilité : les quatre garanties attendues d'une transaction.",
+      "englishTerm": "ACID properties",
+      "audioText": "ACID properties",
+      "hint": "Atomicité, cohérence, isolation et durabilité : les quatre garanties attendues d'une transaction."
+    },
+    {
+      "id": "info-239-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "propriétés ACID",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "ACID properties"
+      ],
+      "explanation_fr": "« propriétés ACID » se dit « ACID properties ». Atomicité, cohérence, isolation et durabilité : les quatre garanties attendues d'une transaction.",
+      "englishTerm": "ACID properties",
+      "audioText": "ACID properties",
+      "hint": "Atomicité, cohérence, isolation et durabilité : les quatre garanties attendues d'une transaction."
+    },
+    {
+      "id": "info-240-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « database normalization » ?",
+      "choices": [
+        "normalisation",
+        "micrologiciel",
+        "noyau",
+        "processus"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« database normalization » = normalisation. Organisation des tables visant à réduire la redondance et les anomalies de mise à jour.",
+      "englishTerm": "database normalization",
+      "audioText": "database normalization"
+    },
+    {
+      "id": "info-240-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « normalisation » en anglais ?",
+      "choices": [
+        "database normalization",
+        "virtual memory",
+        "file",
+        "path"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « database normalization » (normalisation). Organisation des tables visant à réduire la redondance et les anomalies de mise à jour.",
+      "englishTerm": "database normalization",
+      "audioText": "database normalization",
+      "hint": "Organisation des tables visant à réduire la redondance et les anomalies de mise à jour."
+    },
+    {
+      "id": "info-240-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « normalisation » se dit : database ___.",
+      "accepted_answers": [
+        "normalization",
+        "database normalization"
+      ],
+      "explanation_fr": "« normalisation » se dit « database normalization ». Organisation des tables visant à réduire la redondance et les anomalies de mise à jour.",
+      "englishTerm": "database normalization",
+      "audioText": "database normalization",
+      "hint": "Organisation des tables visant à réduire la redondance et les anomalies de mise à jour."
+    },
+    {
+      "id": "info-241-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data redundancy » ?",
+      "choices": [
+        "redondance des données",
+        "fil d'exécution",
+        "interruption",
+        "démarrage"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data redundancy » = redondance des données. Répétition d'une même information à plusieurs endroits.",
+      "englishTerm": "data redundancy",
+      "audioText": "data redundancy"
+    },
+    {
+      "id": "info-241-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « redondance des données » en anglais ?",
+      "choices": [
+        "data redundancy",
+        "file extension",
+        "formatting",
+        "shell"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data redundancy » (redondance des données). Répétition d'une même information à plusieurs endroits.",
+      "englishTerm": "data redundancy",
+      "audioText": "data redundancy",
+      "hint": "Répétition d'une même information à plusieurs endroits."
+    },
+    {
+      "id": "info-241-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "redondance des données",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "data redundancy"
+      ],
+      "explanation_fr": "« redondance des données » se dit « data redundancy ». Répétition d'une même information à plusieurs endroits.",
+      "englishTerm": "data redundancy",
+      "audioText": "data redundancy",
+      "hint": "Répétition d'une même information à plusieurs endroits."
+    },
+    {
+      "id": "info-242-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « entity-relationship model » ?",
+      "choices": [
+        "modèle entité-association",
+        "mémoire virtuelle",
+        "fichier",
+        "chemin d'accès"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« entity-relationship model » = modèle entité-association. Modèle qui décrit les données par des entités, leurs attributs et les liens entre elles.",
+      "englishTerm": "entity-relationship model",
+      "audioText": "entity-relationship model"
+    },
+    {
+      "id": "info-242-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « modèle entité-association » en anglais ?",
+      "choices": [
+        "entity-relationship model",
+        "user account",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « entity-relationship model » (modèle entité-association). Modèle qui décrit les données par des entités, leurs attributs et les liens entre elles.",
+      "englishTerm": "entity-relationship model",
+      "audioText": "entity-relationship model",
+      "hint": "Modèle qui décrit les données par des entités, leurs attributs et les liens entre elles."
+    },
+    {
+      "id": "info-242-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "En anglais, « modèle entité-association » se dit : entity-relationship ___.",
+      "accepted_answers": [
+        "model",
+        "entity-relationship model"
+      ],
+      "explanation_fr": "« modèle entité-association » se dit « entity-relationship model ». Modèle qui décrit les données par des entités, leurs attributs et les liens entre elles.",
+      "englishTerm": "entity-relationship model",
+      "audioText": "entity-relationship model",
+      "hint": "Modèle qui décrit les données par des entités, leurs attributs et les liens entre elles."
+    },
+    {
+      "id": "info-243-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « cardinality » ?",
+      "choices": [
+        "cardinalité",
+        "extension de fichier",
+        "formatage",
+        "interpréteur de commandes"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cardinality » = cardinalité. Dans un modèle de données, indication du nombre d'éléments pouvant être liés entre eux.",
+      "englishTerm": "cardinality",
+      "audioText": "cardinality"
+    },
+    {
+      "id": "info-243-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « cardinalité » en anglais ?",
+      "choices": [
+        "cardinality",
+        "Linux distribution",
+        "pseudocode",
+        "array"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « cardinality » (cardinalité). Dans un modèle de données, indication du nombre d'éléments pouvant être liés entre eux.",
+      "englishTerm": "cardinality",
+      "audioText": "cardinality",
+      "hint": "Dans un modèle de données, indication du nombre d'éléments pouvant être liés entre eux."
+    },
+    {
+      "id": "info-243-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "cardinalité",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "cardinality"
+      ],
+      "explanation_fr": "« cardinalité » = « cardinality ». Dans un modèle de données, indication du nombre d'éléments pouvant être liés entre eux.",
+      "englishTerm": "cardinality",
+      "audioText": "cardinality",
+      "hint": "Dans un modèle de données, indication du nombre d'éléments pouvant être liés entre eux."
+    },
+    {
+      "id": "info-244-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « NoSQL » ?",
+      "choices": [
+        "NoSQL",
+        "compte utilisateur",
+        "installation",
+        "Linux"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« NoSQL » = NoSQL. Famille de bases de données qui utilisent d'autres modèles que le seul modèle relationnel.",
+      "englishTerm": "NoSQL",
+      "audioText": "NoSQL"
+    },
+    {
+      "id": "info-244-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « NoSQL » en anglais ?",
+      "choices": [
+        "NoSQL",
+        "index",
+        "queue",
+        "set"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « NoSQL » (NoSQL). Famille de bases de données qui utilisent d'autres modèles que le seul modèle relationnel.",
+      "englishTerm": "NoSQL",
+      "audioText": "NoSQL",
+      "hint": "Famille de bases de données qui utilisent d'autres modèles que le seul modèle relationnel."
+    },
+    {
+      "id": "info-244-typed",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "NoSQL",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "NoSQL"
+      ],
+      "explanation_fr": "« NoSQL » = « NoSQL ». Famille de bases de données qui utilisent d'autres modèles que le seul modèle relationnel.",
+      "englishTerm": "NoSQL",
+      "audioText": "NoSQL",
+      "hint": "Famille de bases de données qui utilisent d'autres modèles que le seul modèle relationnel."
+    },
+    {
+      "id": "info-245-en2fr",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie l’expression anglaise « data warehouse » ?",
+      "choices": [
+        "entrepôt de données",
+        "distribution Linux",
+        "pseudo-code",
+        "tableau"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« data warehouse » = entrepôt de données. Base qui rassemble des données de plusieurs sources pour l'analyse.",
+      "englishTerm": "data warehouse",
+      "audioText": "data warehouse"
+    },
+    {
+      "id": "info-245-fr2en",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "cours"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « entrepôt de données » en anglais ?",
+      "choices": [
+        "data warehouse",
+        "tree",
+        "leaf",
+        "graph"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "En anglais : « data warehouse » (entrepôt de données). Base qui rassemble des données de plusieurs sources pour l'analyse.",
+      "englishTerm": "data warehouse",
+      "audioText": "data warehouse",
+      "hint": "Base qui rassemble des données de plusieurs sources pour l'analyse."
+    },
+    {
+      "id": "info-245-order",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-blocs"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "entrepôt de données",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "data warehouse"
+      ],
+      "explanation_fr": "« entrepôt de données » se dit « data warehouse ». Base qui rassemble des données de plusieurs sources pour l'analyse.",
+      "englishTerm": "data warehouse",
+      "audioText": "data warehouse",
+      "hint": "Base qui rassemble des données de plusieurs sources pour l'analyse."
+    },
+    {
+      "id": "info-229-pairs-module-3",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « aggregate function » signifie « insertion (INSERT) ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « aggregate function » signifie « fonction d'agrégation », alors que « insertion (INSERT) » se dit « INSERT statement ».",
+      "englishTerm": "aggregate function",
+      "audioText": "aggregate function"
+    },
+    {
+      "id": "info-233-pairs-module-3",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « join » signifie « jointure ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « join » se traduit bien par « jointure ». (join = jointure · inner join = jointure interne · left outer join = jointure externe gauche · view = vue)",
+      "englishTerm": "join",
+      "audioText": "join"
+    },
+    {
+      "id": "info-237-pairs-module-3",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « database index » signifie « transaction ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « database index » signifie « index », alors que « transaction » se dit « transaction ».",
+      "englishTerm": "database index",
+      "audioText": "database index"
+    },
+    {
+      "id": "info-241-pairs-module-3",
+      "track": "informatique",
+      "axis": "web",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-specialite",
+        "web",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « data redundancy » signifie « redondance des données ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « data redundancy » se traduit bien par « redondance des données ». (data redundancy = redondance des données · entity-relationship model = modèle entité-association · cardinality = cardinalité · NoSQL = NoSQL)",
+      "englishTerm": "data redundancy",
+      "audioText": "data redundancy"
+    }
+  ]
+}

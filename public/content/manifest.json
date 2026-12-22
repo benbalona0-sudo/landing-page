@@ -1,0 +1,217 @@
+{
+  "version": 3,
+  "tracks": [
+    {
+      "id": "informatique",
+      "title": "Anglais · Informatique",
+      "axes": [
+        {
+          "id": "culture",
+          "title": "Culture informatique",
+          "file": "informatique/culture.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Matériel et architecture",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Systèmes d'exploitation et fichiers",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Génie logiciel et gestion de versions",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "python",
+          "title": "Programmation et algorithmique",
+          "file": "informatique/python.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Bases de la programmation",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Structures de données",
+              "durationMin": 5,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Tris, recherche et récursivité",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "web",
+          "title": "Réseaux, Web et SQL",
+          "file": "informatique/web.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Web, HTML, CSS et JavaScript",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Réseaux, IP, DNS et SQL",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Bases de données et requêtes avancées",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "logique",
+          "title": "Logique et binaire",
+          "file": "informatique/logique.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Bits, octets et bases numériques",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Algèbre de Boole et portes logiques",
+              "durationMin": 5,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Encodage et conversions avancées",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anglais-general",
+      "title": "Anglais général",
+      "axes": [
+        {
+          "id": "universite",
+          "title": "Vie universitaire",
+          "file": "anglais-general/universite.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Cours, matières et campus",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Examens, notes et recherche",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Expressions universitaires en contexte",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "quotidien",
+          "title": "Vie quotidienne",
+          "file": "anglais-general/quotidien.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Logement, achats et budget",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Repas, trajets et santé",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Situations du quotidien en contexte",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "travail",
+          "title": "Travail et stages",
+          "file": "anglais-general/travail.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Emploi, stage et candidature",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Compétences et vie au bureau",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Vocabulaire en contexte (travail)",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        },
+        {
+          "id": "communication",
+          "title": "Communication professionnelle",
+          "file": "anglais-general/communication.json",
+          "modules": [
+            {
+              "id": "module-1",
+              "title": "Équipe, e-mails et demandes",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-2",
+              "title": "Conseils, accord et ponctualité",
+              "durationMin": 4,
+              "locked": false
+            },
+            {
+              "id": "module-3",
+              "title": "Mises en situation professionnelles",
+              "durationMin": 5,
+              "locked": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

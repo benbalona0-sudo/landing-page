@@ -1,0 +1,1832 @@
+{
+  "track": "anglais-general",
+  "axis": "travail",
+  "version": 3,
+  "questions": [
+    {
+      "id": "en-travail-quiz-1",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « internship » ?",
+      "choices": [
+        "Stage",
+        "Salaire",
+        "Réunion",
+        "Entretien"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "Bonne réponse : « Stage »."
+    },
+    {
+      "id": "en-travail-quiz-2",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « lettre de motivation » en anglais ?",
+      "choices": [
+        "résumé",
+        "cover letter",
+        "report",
+        "attachment"
+      ],
+      "answer_index": 1,
+      "explanation_fr": "Bonne réponse : « cover letter »."
+    },
+    {
+      "id": "en-travail-quiz-3",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "quiz"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Quel verbe veut dire « postuler » ?",
+      "choices": [
+        "reply",
+        "agree",
+        "apply",
+        "explain"
+      ],
+      "answer_index": 2,
+      "explanation_fr": "Bonne réponse : « apply »."
+    },
+    {
+      "id": "en-071-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « job » signifie « étudiant de premier cycle ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « job » signifie « emploi », et non « étudiant de premier cycle ».",
+      "englishTerm": "job",
+      "phonetic": "/dʒɑːb/",
+      "audioText": "job",
+      "exampleEn": "She is looking for a job.",
+      "exampleFr": "Elle cherche un emploi."
+    },
+    {
+      "id": "en-071-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « emploi » en anglais ?",
+      "choices": [
+        "job",
+        "research",
+        "knowledge",
+        "landlord"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« emploi » = « job » (/dʒɑːb/). Ex. : « She is looking for a job. »",
+      "englishTerm": "job",
+      "phonetic": "/dʒɑːb/",
+      "audioText": "job",
+      "hint": "Travail rémunéré.",
+      "exampleEn": "She is looking for a job.",
+      "exampleFr": "Elle cherche un emploi."
+    },
+    {
+      "id": "en-071-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "She is looking for a ___.",
+      "accepted_answers": [
+        "job"
+      ],
+      "explanation_fr": "« She is looking for a job. » — Elle cherche un emploi.",
+      "englishTerm": "job",
+      "audioText": "She is looking for a job.",
+      "exampleEn": "She is looking for a job.",
+      "exampleFr": "Elle cherche un emploi.",
+      "hint": "Traduction : « Elle cherche un emploi. »"
+    },
+    {
+      "id": "en-071-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "job",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "emploi"
+      ],
+      "explanation_fr": "« emploi » = « job » (/dʒɑːb/). Ex. : « She is looking for a job. »",
+      "englishTerm": "job",
+      "phonetic": "/dʒɑːb/",
+      "audioText": "job",
+      "hint": "Exemple : Elle cherche un emploi.",
+      "exampleEn": "She is looking for a job.",
+      "exampleFr": "Elle cherche un emploi."
+    },
+    {
+      "id": "en-072-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « internship » ?",
+      "choices": [
+        "stage",
+        "emprunter",
+        "emploi du temps",
+        "assister à"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« internship » (/ˈɪntɜːrnʃɪp/) = stage. Ex. : « I am doing an internship this summer. » (Je fais un stage cet été.)",
+      "englishTerm": "internship",
+      "phonetic": "/ˈɪntɜːrnʃɪp/",
+      "audioText": "internship",
+      "exampleEn": "I am doing an internship this summer.",
+      "exampleFr": "Je fais un stage cet été."
+    },
+    {
+      "id": "en-072-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « stage » en anglais ?",
+      "choices": [
+        "internship",
+        "roommate",
+        "receipt",
+        "cheap"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« stage » = « internship » (/ˈɪntɜːrnʃɪp/). Ex. : « I am doing an internship this summer. »",
+      "englishTerm": "internship",
+      "phonetic": "/ˈɪntɜːrnʃɪp/",
+      "audioText": "internship",
+      "hint": "Période de travail en entreprise pour apprendre un métier.",
+      "exampleEn": "I am doing an internship this summer.",
+      "exampleFr": "Je fais un stage cet été."
+    },
+    {
+      "id": "en-072-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Je fais un stage cet été.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "I am doing an internship this summer.",
+        "I am doing an internship this summer"
+      ],
+      "explanation_fr": "« I am doing an internship this summer. » — Je fais un stage cet été.",
+      "englishTerm": "internship",
+      "audioText": "I am doing an internship this summer.",
+      "exampleEn": "I am doing an internship this summer.",
+      "exampleFr": "Je fais un stage cet été."
+    },
+    {
+      "id": "en-072-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "stage",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "internship"
+      ],
+      "explanation_fr": "« stage » = « internship » (/ˈɪntɜːrnʃɪp/). Ex. : « I am doing an internship this summer. »",
+      "englishTerm": "internship",
+      "phonetic": "/ˈɪntɜːrnʃɪp/",
+      "audioText": "internship",
+      "hint": "Exemple : Je fais un stage cet été.",
+      "exampleEn": "I am doing an internship this summer.",
+      "exampleFr": "Je fais un stage cet été."
+    },
+    {
+      "id": "en-073-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « application » ?",
+      "choices": [
+        "candidature",
+        "examen",
+        "échouer",
+        "mémoire ou thèse"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« application » (/ˌæplɪˈkeɪʃn/) = candidature. Ex. : « I sent my application yesterday. » (J'ai envoyé ma candidature hier.)",
+      "englishTerm": "application",
+      "phonetic": "/ˌæplɪˈkeɪʃn/",
+      "audioText": "application",
+      "exampleEn": "I sent my application yesterday.",
+      "exampleFr": "J'ai envoyé ma candidature hier."
+    },
+    {
+      "id": "en-073-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « candidature » en anglais ?",
+      "choices": [
+        "application",
+        "expensive",
+        "save",
+        "groceries"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« candidature » = « application » (/ˌæplɪˈkeɪʃn/). Ex. : « I sent my application yesterday. »",
+      "englishTerm": "application",
+      "phonetic": "/ˌæplɪˈkeɪʃn/",
+      "audioText": "application",
+      "hint": "Demande écrite pour obtenir un poste ou une place.",
+      "exampleEn": "I sent my application yesterday.",
+      "exampleFr": "J'ai envoyé ma candidature hier."
+    },
+    {
+      "id": "en-073-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "I sent my ___ yesterday.",
+      "accepted_answers": [
+        "application"
+      ],
+      "explanation_fr": "« I sent my application yesterday. » — J'ai envoyé ma candidature hier.",
+      "englishTerm": "application",
+      "audioText": "I sent my application yesterday.",
+      "exampleEn": "I sent my application yesterday.",
+      "exampleFr": "J'ai envoyé ma candidature hier.",
+      "hint": "Traduction : « J'ai envoyé ma candidature hier. »"
+    },
+    {
+      "id": "en-073-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "candidature",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "application"
+      ],
+      "explanation_fr": "« candidature » = « application » (/ˌæplɪˈkeɪʃn/). Ex. : « I sent my application yesterday. »",
+      "englishTerm": "application",
+      "phonetic": "/ˌæplɪˈkeɪʃn/",
+      "audioText": "application",
+      "hint": "Exemple : J'ai envoyé ma candidature hier.",
+      "exampleEn": "I sent my application yesterday.",
+      "exampleFr": "J'ai envoyé ma candidature hier."
+    },
+    {
+      "id": "en-074-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « apply » ?",
+      "choices": [
+        "postuler",
+        "recherche",
+        "connaissances",
+        "propriétaire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« apply » (/əˈplaɪ/) = postuler. Ex. : « You can apply online. » (Vous pouvez postuler en ligne.)",
+      "englishTerm": "apply",
+      "phonetic": "/əˈplaɪ/",
+      "audioText": "apply",
+      "exampleEn": "You can apply online.",
+      "exampleFr": "Vous pouvez postuler en ligne."
+    },
+    {
+      "id": "en-074-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « postuler » en anglais ?",
+      "choices": [
+        "apply",
+        "meal",
+        "clean",
+        "address"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« postuler » = « apply » (/əˈplaɪ/). Ex. : « You can apply online. »",
+      "englishTerm": "apply",
+      "phonetic": "/əˈplaɪ/",
+      "audioText": "apply",
+      "hint": "Présenter une demande pour un poste ou une place.",
+      "exampleEn": "You can apply online.",
+      "exampleFr": "Vous pouvez postuler en ligne."
+    },
+    {
+      "id": "en-074-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "You can apply online.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Vous pouvez postuler en ligne.",
+        "Vous pouvez postuler en ligne"
+      ],
+      "explanation_fr": "« You can apply online. » — Vous pouvez postuler en ligne.",
+      "englishTerm": "apply",
+      "audioText": "You can apply online.",
+      "exampleEn": "You can apply online.",
+      "exampleFr": "Vous pouvez postuler en ligne."
+    },
+    {
+      "id": "en-074-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "apply",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "postuler"
+      ],
+      "explanation_fr": "« postuler » = « apply » (/əˈplaɪ/). Ex. : « You can apply online. »",
+      "englishTerm": "apply",
+      "phonetic": "/əˈplaɪ/",
+      "audioText": "apply",
+      "hint": "Exemple : Vous pouvez postuler en ligne.",
+      "exampleEn": "You can apply online.",
+      "exampleFr": "Vous pouvez postuler en ligne."
+    },
+    {
+      "id": "en-075-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « résumé » ?",
+      "choices": [
+        "curriculum vitae",
+        "colocataire",
+        "reçu",
+        "bon marché"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« résumé » (/ˈrezəmeɪ/) = curriculum vitae. Ex. : « Please attach your résumé. » (Veuillez joindre votre CV.)",
+      "englishTerm": "résumé",
+      "phonetic": "/ˈrezəmeɪ/",
+      "audioText": "résumé",
+      "exampleEn": "Please attach your résumé.",
+      "exampleFr": "Veuillez joindre votre CV."
+    },
+    {
+      "id": "en-075-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « curriculum vitae » en anglais ?",
+      "choices": [
+        "résumé",
+        "journey",
+        "crowded",
+        "headache"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« curriculum vitae » = « résumé » (/ˈrezəmeɪ/). Ex. : « Please attach your résumé. »",
+      "englishTerm": "résumé",
+      "phonetic": "/ˈrezəmeɪ/",
+      "audioText": "résumé",
+      "hint": "Document qui présente la formation et l'expérience (« CV » en anglais britannique).",
+      "exampleEn": "Please attach your résumé.",
+      "exampleFr": "Veuillez joindre votre CV."
+    },
+    {
+      "id": "en-075-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Please attach your ___.",
+      "accepted_answers": [
+        "résumé"
+      ],
+      "explanation_fr": "« Please attach your résumé. » — Veuillez joindre votre CV.",
+      "englishTerm": "résumé",
+      "audioText": "Please attach your résumé.",
+      "exampleEn": "Please attach your résumé.",
+      "exampleFr": "Veuillez joindre votre CV.",
+      "hint": "Traduction : « Veuillez joindre votre CV. »"
+    },
+    {
+      "id": "en-076-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « cover letter » ?",
+      "choices": [
+        "lettre de motivation",
+        "cher",
+        "économiser",
+        "courses alimentaires"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« cover letter » (/ˈkʌvər ˌletər/) = lettre de motivation. Ex. : « Write a short cover letter. » (Rédigez une courte lettre de motivation.)",
+      "englishTerm": "cover letter",
+      "phonetic": "/ˈkʌvər ˌletər/",
+      "audioText": "cover letter",
+      "exampleEn": "Write a short cover letter.",
+      "exampleFr": "Rédigez une courte lettre de motivation."
+    },
+    {
+      "id": "en-076-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « lettre de motivation » en anglais ?",
+      "choices": [
+        "cover letter",
+        "pharmacy",
+        "library card",
+        "internship"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« lettre de motivation » = « cover letter » (/ˈkʌvər ˌletər/). Ex. : « Write a short cover letter. »",
+      "englishTerm": "cover letter",
+      "phonetic": "/ˈkʌvər ˌletər/",
+      "audioText": "cover letter",
+      "hint": "Lettre qui accompagne un CV et explique la candidature.",
+      "exampleEn": "Write a short cover letter.",
+      "exampleFr": "Rédigez une courte lettre de motivation."
+    },
+    {
+      "id": "en-076-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Rédigez une courte lettre de motivation.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Write a short cover letter.",
+        "Write a short cover letter"
+      ],
+      "explanation_fr": "« Write a short cover letter. » — Rédigez une courte lettre de motivation.",
+      "englishTerm": "cover letter",
+      "audioText": "Write a short cover letter.",
+      "exampleEn": "Write a short cover letter.",
+      "exampleFr": "Rédigez une courte lettre de motivation."
+    },
+    {
+      "id": "en-076-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "lettre de motivation",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "cover letter"
+      ],
+      "explanation_fr": "« lettre de motivation » = « cover letter » (/ˈkʌvər ˌletər/). Ex. : « Write a short cover letter. »",
+      "englishTerm": "cover letter",
+      "phonetic": "/ˈkʌvər ˌletər/",
+      "audioText": "cover letter",
+      "hint": "Exemple : Rédigez une courte lettre de motivation.",
+      "exampleEn": "Write a short cover letter.",
+      "exampleFr": "Rédigez une courte lettre de motivation."
+    },
+    {
+      "id": "en-071-pairs-module-1",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-1",
+      "level": "debutant",
+      "difficulty": 1,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « job » signifie « emploi ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « job » se traduit bien par « emploi ». (job = emploi · internship = stage · application = candidature · apply = postuler)",
+      "englishTerm": "job",
+      "audioText": "job"
+    },
+    {
+      "id": "en-077-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « interview » signifie « obtention du diplôme ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « interview » signifie « entretien », et non « obtention du diplôme ».",
+      "englishTerm": "interview",
+      "phonetic": "/ˈɪntərvjuː/",
+      "audioText": "interview",
+      "exampleEn": "My interview is on Monday.",
+      "exampleFr": "Mon entretien est lundi."
+    },
+    {
+      "id": "en-077-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « entretien » en anglais ?",
+      "choices": [
+        "interview",
+        "summary",
+        "classmate",
+        "roommate"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« entretien » = « interview » (/ˈɪntərvjuː/). Ex. : « My interview is on Monday. »",
+      "englishTerm": "interview",
+      "phonetic": "/ˈɪntərvjuː/",
+      "audioText": "interview",
+      "hint": "Rencontre au cours de laquelle on interroge un candidat.",
+      "exampleEn": "My interview is on Monday.",
+      "exampleFr": "Mon entretien est lundi."
+    },
+    {
+      "id": "en-077-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "My ___ is on Monday.",
+      "accepted_answers": [
+        "interview"
+      ],
+      "explanation_fr": "« My interview is on Monday. » — Mon entretien est lundi.",
+      "englishTerm": "interview",
+      "audioText": "My interview is on Monday.",
+      "exampleEn": "My interview is on Monday.",
+      "exampleFr": "Mon entretien est lundi.",
+      "hint": "Traduction : « Mon entretien est lundi. »"
+    },
+    {
+      "id": "en-077-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "entretien",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "interview"
+      ],
+      "explanation_fr": "« entretien » = « interview » (/ˈɪntərvjuː/). Ex. : « My interview is on Monday. »",
+      "englishTerm": "interview",
+      "phonetic": "/ˈɪntərvjuː/",
+      "audioText": "interview",
+      "hint": "Exemple : Mon entretien est lundi.",
+      "exampleEn": "My interview is on Monday.",
+      "exampleFr": "Mon entretien est lundi."
+    },
+    {
+      "id": "en-078-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « employer » ?",
+      "choices": [
+        "employeur",
+        "manuel",
+        "semestre",
+        "examen"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« employer » (/ɪmˈplɔɪər/) = employeur. Ex. : « Her employer is very fair. » (Son employeur est très juste.)",
+      "englishTerm": "employer",
+      "phonetic": "/ɪmˈplɔɪər/",
+      "audioText": "employer",
+      "exampleEn": "Her employer is very fair.",
+      "exampleFr": "Son employeur est très juste."
+    },
+    {
+      "id": "en-078-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « employeur » en anglais ?",
+      "choices": [
+        "employer",
+        "neighbour",
+        "bill",
+        "expensive"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« employeur » = « employer » (/ɪmˈplɔɪər/). Ex. : « Her employer is very fair. »",
+      "englishTerm": "employer",
+      "phonetic": "/ɪmˈplɔɪər/",
+      "audioText": "employer",
+      "hint": "Personne ou entreprise qui emploie des salariés.",
+      "exampleEn": "Her employer is very fair.",
+      "exampleFr": "Son employeur est très juste."
+    },
+    {
+      "id": "en-078-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Son employeur est très juste.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "Her employer is very fair.",
+        "Her employer is very fair"
+      ],
+      "explanation_fr": "« Her employer is very fair. » — Son employeur est très juste.",
+      "englishTerm": "employer",
+      "audioText": "Her employer is very fair.",
+      "exampleEn": "Her employer is very fair.",
+      "exampleFr": "Son employeur est très juste."
+    },
+    {
+      "id": "en-078-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "employer",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "employeur"
+      ],
+      "explanation_fr": "« employeur » = « employer » (/ɪmˈplɔɪər/). Ex. : « Her employer is very fair. »",
+      "englishTerm": "employer",
+      "phonetic": "/ɪmˈplɔɪər/",
+      "audioText": "employer",
+      "hint": "Exemple : Son employeur est très juste.",
+      "exampleEn": "Her employer is very fair.",
+      "exampleFr": "Son employeur est très juste."
+    },
+    {
+      "id": "en-079-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « employee » ?",
+      "choices": [
+        "employé",
+        "réviser",
+        "note",
+        "recherche"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« employee » (/ɪmˈplɔɪiː/) = employé. Ex. : « The company has fifty employees. » (L'entreprise compte cinquante employés.)",
+      "englishTerm": "employee",
+      "phonetic": "/ɪmˈplɔɪiː/",
+      "audioText": "employee",
+      "exampleEn": "The company has fifty employees.",
+      "exampleFr": "L'entreprise compte cinquante employés."
+    },
+    {
+      "id": "en-079-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « employé » en anglais ?",
+      "choices": [
+        "employee",
+        "cash",
+        "spend",
+        "meal"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« employé » = « employee » (/ɪmˈplɔɪiː/). Ex. : « The company has fifty employees. »",
+      "englishTerm": "employee",
+      "phonetic": "/ɪmˈplɔɪiː/",
+      "audioText": "employee",
+      "hint": "Personne qui travaille pour un employeur.",
+      "exampleEn": "The company has fifty employees.",
+      "exampleFr": "L'entreprise compte cinquante employés."
+    },
+    {
+      "id": "en-079-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The company has fifty ___.",
+      "accepted_answers": [
+        "employees",
+        "employee"
+      ],
+      "explanation_fr": "« The company has fifty employees. » — L'entreprise compte cinquante employés.",
+      "englishTerm": "employee",
+      "audioText": "The company has fifty employees.",
+      "exampleEn": "The company has fifty employees.",
+      "exampleFr": "L'entreprise compte cinquante employés.",
+      "hint": "Traduction : « L'entreprise compte cinquante employés. »"
+    },
+    {
+      "id": "en-079-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "employé",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "employee"
+      ],
+      "explanation_fr": "« employé » = « employee » (/ɪmˈplɔɪiː/). Ex. : « The company has fifty employees. »",
+      "englishTerm": "employee",
+      "phonetic": "/ɪmˈplɔɪiː/",
+      "audioText": "employee",
+      "hint": "Exemple : L'entreprise compte cinquante employés.",
+      "exampleEn": "The company has fifty employees.",
+      "exampleFr": "L'entreprise compte cinquante employés."
+    },
+    {
+      "id": "en-080-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « salary » ?",
+      "choices": [
+        "salaire",
+        "résumé",
+        "camarade de classe",
+        "colocataire"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« salary » (/ˈsæləri/) = salaire. Ex. : « The salary is paid monthly. » (Le salaire est versé chaque mois.)",
+      "englishTerm": "salary",
+      "phonetic": "/ˈsæləri/",
+      "audioText": "salary",
+      "exampleEn": "The salary is paid monthly.",
+      "exampleFr": "Le salaire est versé chaque mois."
+    },
+    {
+      "id": "en-080-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « salaire » en anglais ?",
+      "choices": [
+        "salary",
+        "cook",
+        "furniture",
+        "journey"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« salaire » = « salary » (/ˈsæləri/). Ex. : « The salary is paid monthly. »",
+      "englishTerm": "salary",
+      "phonetic": "/ˈsæləri/",
+      "audioText": "salary",
+      "hint": "Somme fixe versée régulièrement pour un travail.",
+      "exampleEn": "The salary is paid monthly.",
+      "exampleFr": "Le salaire est versé chaque mois."
+    },
+    {
+      "id": "en-080-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "The salary is paid monthly.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Le salaire est versé chaque mois.",
+        "Le salaire est versé chaque mois"
+      ],
+      "explanation_fr": "« The salary is paid monthly. » — Le salaire est versé chaque mois.",
+      "englishTerm": "salary",
+      "audioText": "The salary is paid monthly.",
+      "exampleEn": "The salary is paid monthly.",
+      "exampleFr": "Le salaire est versé chaque mois."
+    },
+    {
+      "id": "en-080-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "salaire",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "salary"
+      ],
+      "explanation_fr": "« salaire » = « salary » (/ˈsæləri/). Ex. : « The salary is paid monthly. »",
+      "englishTerm": "salary",
+      "phonetic": "/ˈsæləri/",
+      "audioText": "salary",
+      "hint": "Exemple : Le salaire est versé chaque mois.",
+      "exampleEn": "The salary is paid monthly.",
+      "exampleFr": "Le salaire est versé chaque mois."
+    },
+    {
+      "id": "en-081-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « skill » ?",
+      "choices": [
+        "compétence",
+        "voisin",
+        "facture",
+        "cher"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« skill » (/skɪl/) = compétence. Ex. : « Communication is an important skill. » (La communication est une compétence importante.)",
+      "englishTerm": "skill",
+      "phonetic": "/skɪl/",
+      "audioText": "skill",
+      "exampleEn": "Communication is an important skill.",
+      "exampleFr": "La communication est une compétence importante."
+    },
+    {
+      "id": "en-081-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « compétence » en anglais ?",
+      "choices": [
+        "skill",
+        "ticket",
+        "weather",
+        "pharmacy"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« compétence » = « skill » (/skɪl/). Ex. : « Communication is an important skill. »",
+      "englishTerm": "skill",
+      "phonetic": "/skɪl/",
+      "audioText": "skill",
+      "hint": "Capacité à bien faire quelque chose.",
+      "exampleEn": "Communication is an important skill.",
+      "exampleFr": "La communication est une compétence importante."
+    },
+    {
+      "id": "en-081-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Communication is an important ___.",
+      "accepted_answers": [
+        "skill"
+      ],
+      "explanation_fr": "« Communication is an important skill. » — La communication est une compétence importante.",
+      "englishTerm": "skill",
+      "audioText": "Communication is an important skill.",
+      "exampleEn": "Communication is an important skill.",
+      "exampleFr": "La communication est une compétence importante.",
+      "hint": "Traduction : « La communication est une compétence importante. »"
+    },
+    {
+      "id": "en-081-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "skill",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "compétence"
+      ],
+      "explanation_fr": "« compétence » = « skill » (/skɪl/). Ex. : « Communication is an important skill. »",
+      "englishTerm": "skill",
+      "phonetic": "/skɪl/",
+      "audioText": "skill",
+      "hint": "Exemple : La communication est une compétence importante.",
+      "exampleEn": "Communication is an important skill.",
+      "exampleFr": "La communication est une compétence importante."
+    },
+    {
+      "id": "en-077-pairs-module-2",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-2",
+      "level": "intermediaire",
+      "difficulty": 2,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « interview » signifie « entretien ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « interview » se traduit bien par « entretien ». (interview = entretien · employer = employeur · employee = employé · salary = salaire)",
+      "englishTerm": "interview",
+      "audioText": "interview"
+    },
+    {
+      "id": "en-082-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « experience » signifie « s'inscrire ».",
+      "answer": false,
+      "explanation_fr": "Faux ! « experience » signifie « expérience », et non « s'inscrire ».",
+      "englishTerm": "experience",
+      "phonetic": "/ɪkˈspɪriəns/",
+      "audioText": "experience",
+      "exampleEn": "Do you have any work experience?",
+      "exampleFr": "Avez-vous une expérience professionnelle ?"
+    },
+    {
+      "id": "en-082-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « expérience » en anglais ?",
+      "choices": [
+        "experience",
+        "improve",
+        "rent",
+        "neighbour"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« expérience » = « experience » (/ɪkˈspɪriəns/). Ex. : « Do you have any work experience? »",
+      "englishTerm": "experience",
+      "phonetic": "/ɪkˈspɪriəns/",
+      "audioText": "experience",
+      "hint": "Savoir acquis par la pratique.",
+      "exampleEn": "Do you have any work experience?",
+      "exampleFr": "Avez-vous une expérience professionnelle ?"
+    },
+    {
+      "id": "en-082-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "Do you have any work ___?",
+      "accepted_answers": [
+        "experience"
+      ],
+      "explanation_fr": "« Do you have any work experience? » — Avez-vous une expérience professionnelle ?",
+      "englishTerm": "experience",
+      "audioText": "Do you have any work experience?",
+      "exampleEn": "Do you have any work experience?",
+      "exampleFr": "Avez-vous une expérience professionnelle ?",
+      "hint": "Traduction : « Avez-vous une expérience professionnelle ? »"
+    },
+    {
+      "id": "en-082-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "expérience",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "experience"
+      ],
+      "explanation_fr": "« expérience » = « experience » (/ɪkˈspɪriəns/). Ex. : « Do you have any work experience? »",
+      "englishTerm": "experience",
+      "phonetic": "/ɪkˈspɪriəns/",
+      "audioText": "experience",
+      "hint": "Exemple : Avez-vous une expérience professionnelle ?",
+      "exampleEn": "Do you have any work experience?",
+      "exampleFr": "Avez-vous une expérience professionnelle ?"
+    },
+    {
+      "id": "en-083-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « training » ?",
+      "choices": [
+        "formation",
+        "notes de cours",
+        "assiduité",
+        "réviser"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« training » (/ˈtreɪnɪŋ/) = formation. Ex. : « New staff receive training. » (Le nouveau personnel reçoit une formation.)",
+      "englishTerm": "training",
+      "phonetic": "/ˈtreɪnɪŋ/",
+      "audioText": "training",
+      "exampleEn": "New staff receive training.",
+      "exampleFr": "Le nouveau personnel reçoit une formation."
+    },
+    {
+      "id": "en-083-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « formation » en anglais ?",
+      "choices": [
+        "training",
+        "appointment",
+        "price",
+        "cash"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« formation » = « training » (/ˈtreɪnɪŋ/). Ex. : « New staff receive training. »",
+      "englishTerm": "training",
+      "phonetic": "/ˈtreɪnɪŋ/",
+      "audioText": "training",
+      "hint": "Apprentissage pratique d'une activité.",
+      "exampleEn": "New staff receive training.",
+      "exampleFr": "Le nouveau personnel reçoit une formation."
+    },
+    {
+      "id": "en-083-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "Le nouveau personnel reçoit une formation.",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "New staff receive training.",
+        "New staff receive training"
+      ],
+      "explanation_fr": "« New staff receive training. » — Le nouveau personnel reçoit une formation.",
+      "englishTerm": "training",
+      "audioText": "New staff receive training.",
+      "exampleEn": "New staff receive training.",
+      "exampleFr": "Le nouveau personnel reçoit une formation."
+    },
+    {
+      "id": "en-083-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "formation",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "training"
+      ],
+      "explanation_fr": "« formation » = « training » (/ˈtreɪnɪŋ/). Ex. : « New staff receive training. »",
+      "englishTerm": "training",
+      "phonetic": "/ˈtreɪnɪŋ/",
+      "audioText": "training",
+      "hint": "Exemple : Le nouveau personnel reçoit une formation.",
+      "exampleEn": "New staff receive training.",
+      "exampleFr": "Le nouveau personnel reçoit une formation."
+    },
+    {
+      "id": "en-084-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « meeting » ?",
+      "choices": [
+        "réunion",
+        "réussir",
+        "dissertation",
+        "résumé"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« meeting » (/ˈmiːtɪŋ/) = réunion. Ex. : « The meeting starts at ten. » (La réunion commence à dix heures.)",
+      "englishTerm": "meeting",
+      "phonetic": "/ˈmiːtɪŋ/",
+      "audioText": "meeting",
+      "exampleEn": "The meeting starts at ten.",
+      "exampleFr": "La réunion commence à dix heures."
+    },
+    {
+      "id": "en-084-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « réunion » en anglais ?",
+      "choices": [
+        "meeting",
+        "change",
+        "lend",
+        "cook"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« réunion » = « meeting » (/ˈmiːtɪŋ/). Ex. : « The meeting starts at ten. »",
+      "englishTerm": "meeting",
+      "phonetic": "/ˈmiːtɪŋ/",
+      "audioText": "meeting",
+      "hint": "Rassemblement de personnes pour discuter.",
+      "exampleEn": "The meeting starts at ten.",
+      "exampleFr": "La réunion commence à dix heures."
+    },
+    {
+      "id": "en-084-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "completer",
+      "sentence": "The ___ starts at ten.",
+      "accepted_answers": [
+        "meeting"
+      ],
+      "explanation_fr": "« The meeting starts at ten. » — La réunion commence à dix heures.",
+      "englishTerm": "meeting",
+      "audioText": "The meeting starts at ten.",
+      "exampleEn": "The meeting starts at ten.",
+      "exampleFr": "La réunion commence à dix heures.",
+      "hint": "Traduction : « La réunion commence à dix heures. »"
+    },
+    {
+      "id": "en-084-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "meeting",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "réunion"
+      ],
+      "explanation_fr": "« réunion » = « meeting » (/ˈmiːtɪŋ/). Ex. : « The meeting starts at ten. »",
+      "englishTerm": "meeting",
+      "phonetic": "/ˈmiːtɪŋ/",
+      "audioText": "meeting",
+      "hint": "Exemple : La réunion commence à dix heures.",
+      "exampleEn": "The meeting starts at ten.",
+      "exampleFr": "La réunion commence à dix heures."
+    },
+    {
+      "id": "en-085-en2fr",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Que signifie « schedule » ?",
+      "choices": [
+        "planning",
+        "améliorer",
+        "loyer",
+        "voisin"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« schedule » (/ˈskedʒuːl/) = planning. Ex. : « My schedule is full. » (Mon planning est complet.)",
+      "englishTerm": "schedule",
+      "phonetic": "/ˈskedʒuːl/",
+      "audioText": "schedule",
+      "exampleEn": "My schedule is full.",
+      "exampleFr": "Mon planning est complet."
+    },
+    {
+      "id": "en-085-fr2en",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "vocabulaire"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "qcm",
+      "question": "Comment dit-on « planning » en anglais ?",
+      "choices": [
+        "schedule",
+        "laundry",
+        "key",
+        "ticket"
+      ],
+      "answer_index": 0,
+      "explanation_fr": "« planning » = « schedule » (/ˈskedʒuːl/). Ex. : « My schedule is full. »",
+      "englishTerm": "schedule",
+      "phonetic": "/ˈskedʒuːl/",
+      "audioText": "schedule",
+      "hint": "Programme des tâches et de leurs horaires.",
+      "exampleEn": "My schedule is full.",
+      "exampleFr": "Mon planning est complet."
+    },
+    {
+      "id": "en-085-sentence",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-phrase"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "My schedule is full.",
+      "direction": "en_fr",
+      "accepted_answers": [
+        "Mon planning est complet.",
+        "Mon planning est complet"
+      ],
+      "explanation_fr": "« My schedule is full. » — Mon planning est complet.",
+      "englishTerm": "schedule",
+      "audioText": "My schedule is full.",
+      "exampleEn": "My schedule is full.",
+      "exampleFr": "Mon planning est complet."
+    },
+    {
+      "id": "en-085-typed",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-saisie"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "traduction",
+      "prompt": "planning",
+      "direction": "fr_en",
+      "accepted_answers": [
+        "schedule"
+      ],
+      "explanation_fr": "« planning » = « schedule » (/ˈskedʒuːl/). Ex. : « My schedule is full. »",
+      "englishTerm": "schedule",
+      "phonetic": "/ˈskedʒuːl/",
+      "audioText": "schedule",
+      "hint": "Exemple : Mon planning est complet.",
+      "exampleEn": "My schedule is full.",
+      "exampleFr": "Mon planning est complet."
+    },
+    {
+      "id": "en-082-pairs-module-3",
+      "track": "anglais-general",
+      "axis": "travail",
+      "module": "module-3",
+      "level": "avance",
+      "difficulty": 3,
+      "tags": [
+        "anglais-general",
+        "travail",
+        "duolingo-paires"
+      ],
+      "status": "validated",
+      "version": 3,
+      "type": "vrai_faux",
+      "statement": "En anglais, « experience » signifie « expérience ».",
+      "answer": true,
+      "explanation_fr": "Vrai ! « experience » se traduit bien par « expérience ». (experience = expérience · training = formation · meeting = réunion · schedule = planning)",
+      "englishTerm": "experience",
+      "audioText": "experience"
+    }
+  ]
+}
